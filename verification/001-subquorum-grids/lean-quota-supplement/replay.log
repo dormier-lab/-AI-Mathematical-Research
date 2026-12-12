@@ -1,0 +1,188 @@
+2026-12-12T11:36:17.810548+00:00 optional supplement only
+mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d Sahbi/Crossing.lean
+d0f64d25f84afe8730fcbdbcce9975b96e9247a198cb619e0cccf9015ee41fb4 Sahbi/PortGeometry.lean
+231f809f264c53fa9c2e1a3da9801426e574f38648f55260bc6e9082770c74ef Sahbi/PortCut.lean
+653718804ba321c4a5aa5ab5c652f0af727dc993ab76862ad8ba26f5887f0d0b Sahbi/Incidences.lean
+c38cf373d88bd54d7f249a7f9ad95a0152de59d973fd8cbf2023fa50d5fa9fbc Sahbi/Model.lean
+cc64fcbdf1656f0a84ceabd97839f1dcbe02e93f42cb2fa66c73513477c72974 Sahbi/Reduction.lean
+17e7016c8ee986f72fad9723871517d58a83c5d4f621e974cda520b76cb31eca Sahbi/Degrees.lean
+707d25c616891a4d7eccbd4bd15d9b696cd1f417fbedbf67a501e1de09b964bb Sahbi/Matching.lean
+4bab4e9b9e76b62da72c061ca8d628ba264d0f92793bf170ff43f46788633386 Sahbi/Lower.lean
+d7f5bb321261c50926c1d8aa69b865cfa8d03f3b96e13ed04b22f0329707fa14 Sahbi/Paths.lean
+e3a9e70a5e126f1b0efed39bd9dba8d98a0b988a047a8a33a3a9c8d0ab77bd8e Sahbi/Count.lean
+7e919d1900fd40e9731037d091960ce3341ee19e6e17267882eaf7880659fedb Sahbi/Local.lean
+f92145156aa7785eed498308e40f9dd2f783dcf12319dde75aefd75be6d81930 Sahbi/LiftGrid.lean
+de878d5ffb1eceb6ad529657287d8740a49cb0f10cc97ae891f830a75554dd58 Sahbi/PacketAssembly.lean
+7d2ac053a89e4c20da98bf02e11a7cba4bb42ef8d03c1b6e0d3f2c08573e2af2 Sahbi/SiteCounts.lean
+db6438460c899e7b3601051e5bf16974ff52c1897927e52e0f7a68da88558d0a Sahbi/Ladder.lean
+115c910c72dae776fd80e28119a4097c874218673a337e2e498fd4cac785c04b Sahbi/Ends.lean
+a43149999338f74aa0410575b4f96391f752c893173ba41b2a4d9588fbe6cfa2 Sahbi/Strips.lean
+cfe23d96510c61cf7a592b99763cda63e93b47bfc3e191f16a2b87926ba01cdc Sahbi/Board.lean
+1c85df69526b4e6efb96bb910e32a1d73e9a07330694cafd8853f4324ee2582a Sahbi/NearMate.lean
+59b2e19825e51043335682fea32cdbc284a45ffe284069601a00bcf1cb08a202 Sahbi/LocalPatch.lean
+f68d88e124bf37ff1c19ea5f0e86496253dd2cfdc4c932e2ce861a6c8b141d1c Sahbi/BoundaryRun.lean
+d457607487fd258333bc68806cd06d27945c48e8ea3d9deda5355cf7aa4799af Sahbi/CornerRequest.lean
+883d80c59915707d0fe211aa6680ae52f4cf3691275a40403199c9cea912d965 Sahbi/ReverseFlux.lean
+a7571425fb4c1b5f670e9b806b62b4c84fc89f132a1349de147c49e1e8974c6d Sahbi/Cancellation.lean
+1cb8d6bcc61827ac851f14e3e1a030abba4e93287e2a3a63180b89f9d498b726 Sahbi/Budget.lean
+b5a26e2aad98446e782f0a3a3ec7702f53bc2823fc74e4e4fdf23b85147af82f Sahbi/RequestUnit.lean
+a4e82a6c884a6232518d8910930618e92dafdc7bd4ecfd07dc1e684abf2aec69 Sahbi/CornerConflict.lean
+83a76e5085c8aacd46128aff5029a546af5bed0a2241b18a64ab6d954ec4b42e Sahbi/SideCount.lean
+581d2defa0832653d78c10c81ed23199557b6e38e0378ea4147ec3be09eb3457 Sahbi/SignedCorner.lean
+6b55aa7ff71bb3c5d0abb63be708b70068a0098a60959f15576ff98950ffb54d Sahbi/QuotaSum.lean
+a46f20ba7958cf7b39883bd9107594f86839f78376eca6d2c127de9519b614b7 Sahbi/RequestPayment.lean
+6147ede802fb57a666ce06d43ab65e2d50e8c092243ad625df51f34167cae45e Sahbi/ExactSigns.lean
+1ac599956a8295497a03892b8aea8ab4326aaae4781a17529e7fde40d32351b9 Sahbi/CoreDegree.lean
+cc879772eaf661a0e846f48ba675b069f77fdbbacbc815b68986f4f557acb798 Sahbi/JointExcess.lean
+a22088afb67a9699c0eab175916f1def5f6432a8f02441340f1546c760fcfab9 Sahbi/ExactBudget.lean
+d15bc8a72c911666b98ff2c397fd2b3791304a78af080ee4332776597e39de68 AuditExact.lean
+def Sahbi.Crossing.unitFace : (Point → Prop) → Point → Point → Prop :=
+fun P z c =>
+  (c.1 = 1 ∨ c.1 = -1) ∧ (c.2 = 1 ∨ c.2 = -1) ∧ P z ∧ P (z.1 + c.1, z.2) ∧ P (z.1, z.2 + c.2) ∧ P (z.1 + c.1, z.2 + c.2)
+def Sahbi.Crossing.loneFace : (Point → Prop) → Point → Prop :=
+fun P z => ∃! c, unitFace P z c
+def Sahbi.Crossing.faceEdge : (Point → Prop) → (Point → Point) → Point → Prop :=
+fun P M z => ∃ c, unitFace P z c ∧ (M z = (z.1 + c.1, z.2) ∨ M z = (z.1, z.2 + c.2))
+def Sahbi.Crossing.vDeg : (Point → Prop) → Point → ℤ :=
+fun P z => bit (P (north z)) + bit (P (south z))
+Sahbi.Crossing.Board.corner_formula {O P : Point → Prop} {M : Point → Point} {w h : ℤ} {z : Point} (B : Board O P M w h)
+  (hz : P z) : cornerValue O P M z = if loneFace P z then vacancy O z * if faceEdge P M z then 1 else -1 else 0
+Sahbi.Crossing.Board.candidate_signs {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (kn : ∀ (z : Point), K z → ∀ (u : Point), P u → Step z u → K u) :
+  ↑(candidates O P K w h (-1)).card - ↑(candidates O P K w h 1).card =
+    ∑ z ∈ mass K w h with (loneFace P) z, vacancy O z * if faceEdge P M z then 1 else -1
+Sahbi.Crossing.Board.budget_formulas {O P : Point → Prop} {M : Point → Point} {w h : ℤ} {z : Point}
+  (B : Board O P M w h) (hz : P z) :
+  budget O P w h z = (if vacancy O z = 0 then vDeg P z else 0) - bit (rimH h z) ∧
+    budget O P w h z = bit (UnitSite O P h z)
+Sahbi.Crossing.Board.excess_exact {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) :
+  excess O P K w h =
+    ↑(candidates O P K w h (-1)).card + ↑(candidates O P K w h 1).card -
+      (∑ z ∈ mass K w h with vacancy O z = 0, vDeg P z - ↑(Finset.filter (rimH h) (mass K w h)).card)
+Sahbi.Crossing.Board.excess_units {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) :
+  excess O P K w h =
+    ↑(candidates O P K w h (-1)).card + ↑(candidates O P K w h 1).card -
+      ↑(Finset.filter (UnitSite O P h) (mass K w h)).card
+Sahbi.Crossing.Board.signed_unit_bound {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (kn : ∀ (z : Point), K z → ∀ (u : Point), P u → Step z u → K u) :
+  |∑ z ∈ mass K w h with (loneFace P) z, vacancy O z * if faceEdge P M z then 1 else -1| ≤
+    ↑(Finset.filter (UnitSite O P h) (mass K w h)).card
+'Sahbi.Crossing.Board.corner_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.candidate_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.budget_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.excess_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.excess_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.signed_unit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+3e49d4f9014e8808a7467d0603b6b6b1b7078a7f04b314a94e2fb68b6b7b5bea Sahbi/FaceQuota.lean
+7fac6ec118f73b9fa715b61d66c5060ac72ab7123d82cf21ba28502f5a9f0bb3 AuditFaceQuota.lean
+def Sahbi.Crossing.FaceClosed : (Point → Prop) → (Point → Prop) → Prop :=
+fun P K =>
+  ∀ (z : Point),
+    K z → ∀ (c : Point), unitFace P z c → K (z.1 + c.1, z.2) ∧ K (z.1, z.2 + c.2) ∧ K (z.1 + c.1, z.2 + c.2)
+def Sahbi.Crossing.fullBlock : (Point → Prop) → Point → Point → Prop :=
+fun P a z => ∀ (K : Point → Prop), FaceClosed P K → K a → K z
+def Sahbi.Crossing.Recipient : (Point → Prop) → (Point → Prop) → (Point → Point) → ℤ → Point → Point → Prop :=
+fun O P M s a v =>
+  CornerRequest O P M s a v ∧ (a = west v ∨ ¬CornerRequest O P M s (west v) v) ∨
+    ∃ u, DoubleAt O P M s u ∧ a = east u ∧ Ver u v ∧ P v
+Sahbi.Crossing.Board.recipient_unique {O P : Point → Prop} {M : Point → Point} {w h s : ℤ} {a b v : Point}
+  (B : Board O P M w h) (ra : Recipient O P M s a v) (rb : Recipient O P M s b v) : a = b
+Sahbi.Crossing.Board.recipient_exists {O P K : Point → Prop} {M : Point → Point} {w h s : ℤ} {a v : Point}
+  (B : Board O P M w h) (hk : FaceClosed P K) (ha : K a) (r : CornerRequest O P M s a v) :
+  ∃ u ∈ Finset.filter (UnitSite O P h) (mass K w h), Recipient O P M s a u
+Sahbi.Crossing.Board.face_injection {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (hk : FaceClosed P K) (s : ℤ) :
+  {z ∈ mass K w h | ∃ v, CornerRequest O P M s z v}.card ≤ (Finset.filter (UnitSite O P h) (mass K w h)).card
+Sahbi.Crossing.Board.local_payment {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (hk : FaceClosed P K) (s : ℤ) :
+  ∑ z ∈ mass K w h, bit (∃ v, CornerRequest O P M s z v) ≤ ↑(Finset.filter (UnitSite O P h) (mass K w h)).card
+Sahbi.Crossing.Board.site_payment {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (hk : FaceClosed P K) :
+  |∑ z ∈ mass K w h, cornerValue O P M z| ≤ ↑(Finset.filter (UnitSite O P h) (mass K w h)).card
+Sahbi.Crossing.Board.face_quota {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (hk : FaceClosed P K) :
+  |∑ z ∈ mass K w h with (loneFace P) z, vacancy O z * if faceEdge P M z then 1 else -1| ≤
+    ∑ z ∈ mass K w h with vacancy O z = 0, vDeg P z - ↑(Finset.filter (rimH h) (mass K w h)).card
+Sahbi.Crossing.Board.block_quota {O P : Point → Prop} {M : Point → Point} {w h : ℤ} {a : Point} (B : Board O P M w h)
+  (ha : P a) :
+  |∑ z ∈ mass (fullBlock P a) w h with (loneFace P) z, vacancy O z * if faceEdge P M z then 1 else -1| ≤
+    ∑ z ∈ mass (fullBlock P a) w h with vacancy O z = 0, vDeg P z -
+      ↑(Finset.filter (rimH h) (mass (fullBlock P a) w h)).card
+'Sahbi.Crossing.Board.recipient_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.recipient_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.face_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.local_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.site_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.face_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.block_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+e9e1976133cd63e297a49ac24a433435ff832ce7c8f17ba5897d528d0c9e36e1 Sahbi/LadderQuota.lean
+3653cb7baab6b9e28ac497a45d88f5455bf2e9ea593f1696fd6a415ab340a362 AuditLadderQuota.lean
+def Sahbi.Crossing.CoveredByFaces : (Point → Prop) → (Point → Prop) → Prop :=
+fun P K => ∀ (z : Point), K z → ∃ c, unitFace P z c ∧ K (z.1 + c.1, z.2) ∧ K (z.1, z.2 + c.2) ∧ K (z.1 + c.1, z.2 + c.2)
+def Sahbi.Crossing.EdgeSaturated : (Point → Prop) → (Point → Prop) → Prop :=
+fun P K =>
+  ∀ (z : Point),
+    K z →
+      ∀ (c : Point),
+        unitFace P z c →
+          K (z.1 + c.1, z.2) →
+            K (z.1, z.2 + c.2) →
+              K (z.1 + c.1, z.2 + c.2) →
+                ∀ (d : Point),
+                  unitFace P z d →
+                    c.1 = d.1 ∨ c.2 = d.2 → K (z.1 + d.1, z.2) ∧ K (z.1, z.2 + d.2) ∧ K (z.1 + d.1, z.2 + d.2)
+Sahbi.Crossing.Board.faces_share_edge {O P : Point → Prop} {M : Point → Point} {w h : ℤ} {c d z : Point}
+  (B : Board O P M w h) (hc : unitFace P z c) (hd : unitFace P z d) : c.1 = d.1 ∨ c.2 = d.2
+Sahbi.Crossing.Board.closed_of_saturated {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (cov : CoveredByFaces P K) (sat : EdgeSaturated P K) : FaceClosed P K
+Sahbi.Crossing.Board.ladder_quota {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (cov : CoveredByFaces P K) (sat : EdgeSaturated P K) :
+  |∑ z ∈ mass K w h with (loneFace P) z, vacancy O z * if faceEdge P M z then 1 else -1| ≤
+    ∑ z ∈ mass K w h with vacancy O z = 0, vDeg P z - ↑(Finset.filter (rimH h) (mass K w h)).card
+'Sahbi.Crossing.Board.faces_share_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.closed_of_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.ladder_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sahbi.PacketAssembly
+replaying Sahbi.SiteCounts
+replaying Sahbi.NearMate
+replaying Sahbi.CornerRequest
+replaying Sahbi.PortCut
+replaying Sahbi.Cancellation
+replaying Sahbi.Paths
+replaying Sahbi.Local
+replaying Sahbi.CoreDegree
+replaying Sahbi.CornerConflict
+replaying Sahbi.Lower
+replaying Sahbi.Crossing
+replaying Sahbi.Ladder
+replaying Sahbi.Count
+replaying Sahbi.LocalPatch
+replaying Sahbi.Incidences
+replaying Sahbi.Ends
+replaying Sahbi.Budget
+replaying Sahbi.PortGeometry
+replaying Sahbi.RequestUnit
+replaying Sahbi.ExactBudget
+replaying Sahbi.RequestPayment
+replaying Sahbi.QuotaSum
+replaying Sahbi.LiftGrid
+replaying Sahbi.Model
+replaying Sahbi.ExactSigns
+replaying Sahbi.LadderQuota
+replaying Sahbi.FaceQuota
+replaying Sahbi.Matching
+replaying Sahbi.JointExcess
+replaying Sahbi.ReverseFlux
+replaying Sahbi.SideCount
+replaying Sahbi.Reduction
+replaying Sahbi.BoundaryRun
+replaying Sahbi.SignedCorner
+replaying Sahbi.Strips
+replaying Sahbi.Board
+replaying Sahbi.Degrees
+38 modules rebuilt and replayed; 16 axiom reports checked; elapsed=78.67s
+2026-12-12T11:37:36.476880+00:00 PASS (local supplement only)
