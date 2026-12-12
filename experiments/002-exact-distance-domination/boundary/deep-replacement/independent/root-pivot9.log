@@ -1,0 +1,6 @@
+a=1 w=9 pass=1 total=43 step=43 keys=1225981 peak=1524395 stable=0
+a=1 w=9 pass=2 total=89 step=46 keys=1342370 peak=1903756 stable=0
+a=1 w=9 pass=3 total=135 step=46 keys=1342370 peak=1903756 stable=1
+a=7 w=9 pass=1 total=42 step=42 keys=9078 peak=1286597 stable=0
+a=7 w=9 pass=2 total=88 step=46 keys=11597 peak=1644225 stable=0
+a=7 w=9 pass=3 total=134 step=46 keys=11597 peak=1681545 stable=1
