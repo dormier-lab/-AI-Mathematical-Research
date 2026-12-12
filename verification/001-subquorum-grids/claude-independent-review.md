@@ -1,6 +1,6 @@
 # Claude's independent review of Project 001
 
-**Status: AI-REVIEWED candidate, not full formal verification.** The text below is a complete English rendering of the reviewer messages supplied by the project owner. No narrower model build or independent execution logs came with these messages. “Logical review” here describes reasoning by a separate AI reviewer, not human verification. Computational runs and results are attributed to the reviewer; they are not new independent reruns by the archive maintainer.
+**Status: AI-REVIEWED candidate, not full formal verification.** The text below is a complete English rendering of the reviewer messages supplied by the project owner. Yueyang Hu, the project lead and actual operator of the review session, confirms the model as Claude Opus 5.5. This is operator attestation, not automatic runtime verification. An exact build identifier and independent execution logs were not supplied. “Logical review” here describes reasoning by a separate AI reviewer, not human verification. Computational runs and results are attributed to the reviewer; they are not new independent reruns by the archive maintainer.
 
 ## First-stage report: source, reduction, transfers and even-side cases
 
