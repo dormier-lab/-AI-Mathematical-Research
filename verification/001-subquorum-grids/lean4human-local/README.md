@@ -50,3 +50,11 @@ For the latest replay, in the same pinned environment build the modules in order
 - `Ladder` and `Ends`: with an abstract straight sequence of rungs and the specified corner hypotheses, uniqueness forces external matching and gives the matching cases at the two ends. These lemmas do not themselves prove that all concrete maximal square chains meet those hypotheses.
 
 Build `Incidences` and `LiftGrid` after `PortCut` (the latter also imports `Local`), and `Ladder` and `Ends` after `Local` in that order. The three external drivers are `CheckIncidences`, `CheckLiftGrid` and `AuditLadder`. All replayed successfully; the unresolved work is concrete ladder and vacancy geometry, directional quotas and active-support disjointness, packeting the supplies, and the even-dimension upper bounds.
+
+## Conditional end-to-end odd-dimensional reduction
+
+`Strips` proves that external matches of an abstract ordered two-rail strip occur only at its corners under the stated degree assumptions. For strips of length at least four, one occurs at each end, on the same rail exactly for even length. It does not construct an ordered strip from an arbitrary connected component of the concrete grid.
+
+`PacketAssembly` constructs the port packets from the concrete components, rather than assuming a supplies structure. `OddReduction` then proves `Sahbi.Crossing.odd_goal_of_budgets`: for odd dimensions the frozen auxiliary goal follows from `ComponentLaw` for every normalized grid. `ComponentLaw` asserts that each matched component cannot have positive excess in both directions and satisfies each directional side quota. Those component inequalities are the outstanding hypotheses. The even-dimensional upper bounds also remain, so this is not `wishpool_solution`.
+
+Build `Strips` after `Ends`, `PacketAssembly` after `Incidences`, and `OddReduction` after `Closing`, `LiftGrid`, and `PacketAssembly`. The external drivers `AuditStrips`, `CheckPacketAssembly` and `CheckOddReduction` all replayed with only standard axioms. Their logs are in `logs/`.

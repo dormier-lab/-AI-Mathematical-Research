@@ -1,0 +1,29 @@
+Sahbi.Rungs.corners_only {V : Type} {R : V → V → Prop} {A : Finset V} {M : V → V} {d : ℕ} (L : Sahbi.Rungs R A (Fin d))
+  (hm : Sahbi.perfect R A M) (hs : ∀ {x y : V}, R x y → R y x) (hl : L.lined) (hd : 1 ≤ d) (q : Bool × Fin d)
+  (h : L.outside M q) : q.2 = Sahbi.Rungs.first hd ∨ q.2 = Sahbi.Rungs.last hd
+Sahbi.Rungs.strip_ends {V : Type} {R : V → V → Prop} {A : Finset V} {W : V → Prop} {M : V → V} {d : ℕ}
+  (L : Sahbi.Rungs R A (Fin d)) (hm : Sahbi.uniquePerfect R A M) (hb : Sahbi.bipartition R W)
+  (hs : ∀ {x y : V}, R x y → R y x) (hl : L.lined) (hd : 3 ≤ d) :
+  have a := Sahbi.Rungs.first ⋯;
+  have b := Sahbi.Rungs.last ⋯;
+  (∀ (x : Bool), L.outside M (x, a) ∧ L.outside M (x, b)) ∨
+    ∃ x y,
+      L.outside M (x, a) ∧
+        L.outside M (y, b) ∧
+          (∀ (q : Bool × Fin d), L.outside M q → q = (x, a) ∨ q = (y, b)) ∧ (W (L.pt (x, a)) ↔ ¬W (L.pt (y, b)))
+Sahbi.Rungs.long_strip {V : Type} {R : V → V → Prop} {A : Finset V} {W : V → Prop} {M : V → V} {d : ℕ}
+  (L : Sahbi.Rungs R A (Fin d)) (hm : Sahbi.uniquePerfect R A M) (hb : Sahbi.bipartition R W)
+  (hs : ∀ {x y : V}, R x y → R y x) (hl : L.lined) (hd : 4 ≤ d) :
+  have a := Sahbi.Rungs.first ⋯;
+  have b := Sahbi.Rungs.last ⋯;
+  ∃ x y,
+    L.outside M (x, a) ∧
+      L.outside M (y, b) ∧
+        (∀ (q : Bool × Fin d), L.outside M q → q = (x, a) ∨ q = (y, b)) ∧ (W (L.pt (x, a)) ↔ ¬W (L.pt (y, b)))
+Sahbi.Rungs.color_parity {V : Type} {R : V → V → Prop} {A : Finset V} {W : V → Prop} {d : ℕ}
+  (L : Sahbi.Rungs R A (Fin d)) (hb : Sahbi.bipartition R W) (hl : L.lined) (hd : 1 ≤ d) {x y : Bool}
+  (hopp : W (L.pt (x, Sahbi.Rungs.first hd)) ↔ ¬W (L.pt (y, Sahbi.Rungs.last hd))) : x = y ↔ d % 2 = 0
+'Sahbi.Rungs.corners_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.strip_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.long_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.color_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

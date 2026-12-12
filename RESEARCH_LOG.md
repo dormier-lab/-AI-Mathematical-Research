@@ -54,3 +54,5 @@
 
 - **001:** Local Lean replay of concrete integer-grid lift, component incidence counts, and abstract rung endpoint matching cases. The construction of directional packet supplies from the concrete structure is not yet a Lean theorem.
 - **002:** A stronger, independently replayed weighting certificate and finite stability give a square lower bound of ceil((2n²+3n+8)/23) for n≥20. The invariant-law classification follows from period approximation, mass transport, and the rigid bar tiling result. More quantitative local phase decomposition is saved separately as UNVERIFIED.
+
+- **001:** Additional Lean replay unified the entire odd-dimensional proof as a conditional theorem: `odd_goal_of_budgets` proves the exact auxiliary goal from `ComponentLaw` alone. The code constructs packets on the real finite grid. The remaining component inequalities have not been proved in Lean; abstract ordered-strip endpoint rules now compile. No official validation or external submission.

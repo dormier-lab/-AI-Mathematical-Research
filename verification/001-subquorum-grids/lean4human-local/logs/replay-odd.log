@@ -1,0 +1,24 @@
+def Sahbi.Crossing.ComponentLaw : {m n : ℕ} → Finset (Sahbi.Grid m n) → Prop :=
+fun {m n} S =>
+  ∀ (u : Sahbi.Grid m n),
+    Sahbi.endpoint Sahbi.Adj S u →
+      Sahbi.Crossing.LocalBudgets (Sahbi.Crossing.liftSet S) (Sahbi.Crossing.liftEnds S)
+        (Sahbi.Crossing.Walk (Sahbi.Crossing.liftEnds S) (Sahbi.Crossing.coord u)) ↑n ↑m
+def Sahbi.Crossing.LocalBudgets : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → Prop :=
+fun O P K w h =>
+  (Sahbi.Crossing.excess O P K w h ≤ 0 ∨
+      Sahbi.Crossing.excess (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P) (Sahbi.Crossing.flipSet K) h w ≤ 0) ∧
+    Sahbi.Crossing.Quota O P K w h ∧
+      Sahbi.Crossing.Quota (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P) (Sahbi.Crossing.flipSet K) h w
+Sahbi.Crossing.grid_alternative {m n : ℕ} {S : Finset (Sahbi.Grid m n)} (hm : 1 ≤ m) (hn : 1 ≤ n)
+  (hc : Sahbi.controlled Sahbi.Adj S) (hb : Sahbi.Crossing.ComponentLaw S) :
+  2 * Sahbi.normalizedScore S ≤ Sahbi.rowScore S ⟨0, ⋯⟩ + Sahbi.rowScore S ⟨m - 1, ⋯⟩ ∨
+    2 * Sahbi.normalizedScore S ≤ Sahbi.columnScore S ⟨0, ⋯⟩ + Sahbi.columnScore S ⟨n - 1, ⋯⟩
+Sahbi.Crossing.odd_goal_of_budgets {m n : ℕ} (hm : m % 2 = 1) (hn : n % 2 = 1)
+  (hb :
+    ∀ (S : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n),
+      Sahbi.controlled Sahbi.Adj S → Sahbi.uniquePerfect Sahbi.Adj S M → Sahbi.Crossing.ComponentLaw S) :
+  Sahbi.Goal m n
+'Sahbi.Crossing.grid_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.odd_goal_of_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,34 @@
+def Sahbi.Crossing.PT : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → Sahbi.Crossing.Point → Prop :=
+fun O P K u =>
+  K u ∧ Sahbi.Crossing.Single O P (Sahbi.Crossing.north u) ∨ Sahbi.Crossing.Single O P u ∧ K (Sahbi.Crossing.north u)
+def Sahbi.Crossing.candidates : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → ℤ → Finset Sahbi.Crossing.Point :=
+fun O P K w h d => {u ∈ Sahbi.Crossing.pairs w h | Sahbi.Crossing.PT O P K u ∧ Sahbi.Crossing.EmptyPair O (u.1 + d) u.2}
+def Sahbi.Crossing.Quota : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → Prop :=
+fun O P K w h =>
+  Sahbi.Crossing.excess O P K w h ≤ 2 * ↑(Sahbi.Crossing.candidates O P K w h (-1)).card ∧
+    Sahbi.Crossing.excess O P K w h ≤ 2 * ↑(Sahbi.Crossing.candidates O P K w h 1).card
+def Sahbi.Crossing.LocalBudgets : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → Prop :=
+fun O P K w h =>
+  (Sahbi.Crossing.excess O P K w h ≤ 0 ∨
+      Sahbi.Crossing.excess (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P) (Sahbi.Crossing.flipSet K) h w ≤ 0) ∧
+    Sahbi.Crossing.Quota O P K w h ∧
+      Sahbi.Crossing.Quota (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P) (Sahbi.Crossing.flipSet K) h w
+Sahbi.Crossing.assemble {ι : Type} {O P B : Sahbi.Crossing.Point → Prop} {w h : ℤ} (C : Sahbi.Crossing.Blocks P ι)
+  (hh : 1 ≤ h) (hs : Sahbi.Crossing.Solo O P) (ho : ∀ (z : Sahbi.Crossing.Point), P z → O z)
+  (hb : ∀ (z : Sahbi.Crossing.Point), B z → P z) (hq : ∀ i ∈ C.keys, Sahbi.Crossing.Quota O P (C.mem i) w h) :
+  Sahbi.Crossing.Supplies O (Sahbi.Crossing.Active O C w h) B w h
+    (2 * Sahbi.Crossing.total O P w h - Sahbi.Crossing.line O P w 0 - Sahbi.Crossing.line O P w (h - 1))
+Sahbi.Crossing.board_alternative {ι : Type} {O P : Sahbi.Crossing.Point → Prop} {w h : ℤ}
+  (C : Sahbi.Crossing.Blocks P ι) (hw : 1 ≤ w) (hh : 1 ≤ h) (hs : Sahbi.Crossing.Solo O P)
+  (ho : ∀ (z : Sahbi.Crossing.Point), P z → O z) (hp : ∀ (z : Sahbi.Crossing.Point), P z → z ∈ Sahbi.Crossing.rect w h)
+  (hb : ∀ i ∈ C.keys, Sahbi.Crossing.LocalBudgets O P (C.mem i) w h) :
+  2 * Sahbi.Crossing.total O P w h ≤ Sahbi.Crossing.line O P w 0 + Sahbi.Crossing.line O P w (h - 1) ∨
+    2 * Sahbi.Crossing.total O P w h ≤
+      Sahbi.Crossing.line (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P) h 0 +
+        Sahbi.Crossing.line (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P) h (w - 1)
+'Sahbi.Crossing.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.board_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
