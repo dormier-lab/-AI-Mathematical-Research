@@ -1,0 +1,164 @@
+2026-12-12T11:25:48.646441+00:00 local check only; no official receipt
+base=a3a50c998c2228e5d111b0f025d580d6375966de  harness=d1b183641e0034958572fd9d11ea0f424bd7d938
+CPUs available: [0, 1] ; no container memory limit asserted
+script SHA-256: 010905692628f049bee7779ba8ba6b88c78bd5eb0e87b05478b317edcf326fa8
+bf3c018fa668bef494f9b00e52ff1d7246b6b038a6fa4a9479c3fbfe06f80b15  targets.json
+e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8  Target.lean
+4a73444796550f12be99e43eed2895fe912c179dd76db4c7fe202580de3241fa  Bridge.lean
+54 modules in Sahbi.AllGrids closure; 263480 bytes
+56a005855ea17e0b0958f73ec801ae140b0a1679  mathlib  tracked files clean
+dfa4f38190d07c37e315953e08b90fe2d95b3c24  plausible  tracked files clean
+d6b4c7be5be75ec4917c873ac50c756dc1436372  LeanSearchClient  tracked files clean
+a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93  importGraph  tracked files clean
+df72b022e558978a1c50264cfc4d7fec86fa8e04  proofwidgets  tracked files clean
+4a174c490d8707121c4a9290800489f105d85e07  aesop  tracked files clean
+dce0ad79c486cb1fb504af04f953c3466b0c6db8  Qq  tracked files clean
+66e469188fe07963e5cf666c7d4433f45b8131c5  batteries  tracked files clean
+c24fe6078c630e89b489bffe59b3e20ac30d12c8  Cli  tracked files clean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+lean: exit=0 wall=0.09s max_child_rss_so_far_KiB=87760
+e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8  Target  cached
+c38cf373d88bd54d7f249a7f9ad95a0152de59d973fd8cbf2023fa50d5fa9fbc  Sahbi.Model  cached
+cc64fcbdf1656f0a84ceabd97839f1dcbe02e93f42cb2fa66c73513477c72974  Sahbi.Reduction  cached
+17e7016c8ee986f72fad9723871517d58a83c5d4f621e974cda520b76cb31eca  Sahbi.Degrees  cached
+707d25c616891a4d7eccbd4bd15d9b696cd1f417fbedbf67a501e1de09b964bb  Sahbi.Matching  cached
+4bab4e9b9e76b62da72c061ca8d628ba264d0f92793bf170ff43f46788633386  Sahbi.Lower  cached
+d7f5bb321261c50926c1d8aa69b865cfa8d03f3b96e13ed04b22f0329707fa14  Sahbi.Paths  cached
+e3a9e70a5e126f1b0efed39bd9dba8d98a0b988a047a8a33a3a9c8d0ab77bd8e  Sahbi.Count  cached
+7e919d1900fd40e9731037d091960ce3341ee19e6e17267882eaf7880659fedb  Sahbi.Local  cached
+4fdf5a544ad81d9451e7f74fa271e29cb01ddc048b9091aefb183e988e2771cf  Sahbi.Closing  cached
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d  Sahbi.Crossing  cached
+d0f64d25f84afe8730fcbdbcce9975b96e9247a198cb619e0cccf9015ee41fb4  Sahbi.PortGeometry  cached
+231f809f264c53fa9c2e1a3da9801426e574f38648f55260bc6e9082770c74ef  Sahbi.PortCut  cached
+653718804ba321c4a5aa5ab5c652f0af727dc993ab76862ad8ba26f5887f0d0b  Sahbi.Incidences  cached
+f92145156aa7785eed498308e40f9dd2f783dcf12319dde75aefd75be6d81930  Sahbi.LiftGrid  cached
+de878d5ffb1eceb6ad529657287d8740a49cb0f10cc97ae891f830a75554dd58  Sahbi.PacketAssembly  cached
+7e1e4028d656c6b4e11812e4f5b4abcde2d60fcdbdfdf44d4fad0bf264407c8f  Sahbi.OddReduction  cached
+fc1338f1f3d5bbd62d3ba5719554cfab26ebca61295b247912ea05da5ac5db14  Sahbi.Assembly  cached
+7d2ac053a89e4c20da98bf02e11a7cba4bb42ef8d03c1b6e0d3f2c08573e2af2  Sahbi.SiteCounts  cached
+883d80c59915707d0fe211aa6680ae52f4cf3691275a40403199c9cea912d965  Sahbi.ReverseFlux  cached
+1ac599956a8295497a03892b8aea8ab4326aaae4781a17529e7fde40d32351b9  Sahbi.CoreDegree  cached
+db6438460c899e7b3601051e5bf16974ff52c1897927e52e0f7a68da88558d0a  Sahbi.Ladder  cached
+115c910c72dae776fd80e28119a4097c874218673a337e2e498fd4cac785c04b  Sahbi.Ends  cached
+a43149999338f74aa0410575b4f96391f752c893173ba41b2a4d9588fbe6cfa2  Sahbi.Strips  cached
+cfe23d96510c61cf7a592b99763cda63e93b47bfc3e191f16a2b87926ba01cdc  Sahbi.Board  cached
+cc879772eaf661a0e846f48ba675b069f77fdbbacbc815b68986f4f557acb798  Sahbi.JointExcess  cached
+1f1dc0b168a27f03fb17e7bf381744c6eead32298bb080ec733f86d668f3be51  Sahbi.FourCore  cached
+07fe22db2a726870f6137642a6dd96ea9a38623fb63480934215e73b5ea650bb  Sahbi.BoardTransfer  cached
+9d27853bb98b9dc40d08fe6f92ddd63f965f6d47ccb0808d431742576d7982ca  Sahbi.NoFour  cached
+05ece5efe7a2c308525ade23327c69151d1f6254af23c39308ba51178110f30f  Sahbi.RimPay  cached
+1c85df69526b4e6efb96bb910e32a1d73e9a07330694cafd8853f4324ee2582a  Sahbi.NearMate  cached
+59b2e19825e51043335682fea32cdbc284a45ffe284069601a00bcf1cb08a202  Sahbi.LocalPatch  cached
+f68d88e124bf37ff1c19ea5f0e86496253dd2cfdc4c932e2ce861a6c8b141d1c  Sahbi.BoundaryRun  cached
+ad766711b68cae2eed0ad7a28e2816e01df8a04f83bb277da43c29edc7894696  Sahbi.ComponentDirection  cached
+0fabcad835e8d457a24b4e8a83be4352d7637782e473819fc1ebde62f04020d4  Sahbi.EvenRules  cached
+7f6cda4ad76b5e8df32318bff890da007c2f37092293e607c3baf937928b176f  Sahbi.EvenTiles  cached
+07942d21d92f4c68837e3aa23757f634590afd2e3bd20dbb2a4ae47d858eae2b  Sahbi.EvenLabels  cached
+787f440e6e60c63f2a6aa0bf2b1f4d36b143de0e58c7558bdf7c282c47f485cb  Sahbi.EvenSignals  cached
+99c691684b0b0c349a45e9351a302b1ab9681e37c45a5ca40390346b1d91d654  Sahbi.EvenTurn  cached
+75776169312a1a75690f85528d6c5b04720507d1d4fd9939e900921176cae13a  Sahbi.EvenCapacity  cached
+117977e966e31a26d05a7e30183b5f37e554d929b4f53a7f199d094815ee21d3  Sahbi.EvenCore  cached
+ef62a7e77864f9526759b9c9d658814503e94d7e81682b459ccf195cfc2bf216  Sahbi.EvenLift  cached
+5f4f9f7b1ddd34ea7af208a20b563340d315de8ce3dcdef40104947f7c48972a  Sahbi.EvenReduction  cached
+990e57a819927baaabfea88e10c4a7f079ddd42e0b253280082c9bd03f4cc9e9  Sahbi.EvenUpper  cached
+fb8d6ae0ae06da0294c6b50d06d6627e56ff829dbc1dcc2b71b2f69907b11a88  Sahbi.PortClose  cached
+d457607487fd258333bc68806cd06d27945c48e8ea3d9deda5355cf7aa4799af  Sahbi.CornerRequest  compiling
+lean: exit=0 wall=4.51s max_child_rss_so_far_KiB=1663096
+a7571425fb4c1b5f670e9b806b62b4c84fc89f132a1349de147c49e1e8974c6d  Sahbi.Cancellation  compiling
+lean: exit=0 wall=10.30s max_child_rss_so_far_KiB=1663096
+1cb8d6bcc61827ac851f14e3e1a030abba4e93287e2a3a63180b89f9d498b726  Sahbi.Budget  compiling
+lean: exit=0 wall=8.98s max_child_rss_so_far_KiB=1663096
+b5a26e2aad98446e782f0a3a3ec7702f53bc2823fc74e4e4fdf23b85147af82f  Sahbi.RequestUnit  compiling
+lean: exit=0 wall=14.76s max_child_rss_so_far_KiB=1663096
+a4e82a6c884a6232518d8910930618e92dafdc7bd4ecfd07dc1e684abf2aec69  Sahbi.CornerConflict  compiling
+lean: exit=0 wall=5.31s max_child_rss_so_far_KiB=1733204
+83a76e5085c8aacd46128aff5029a546af5bed0a2241b18a64ab6d954ec4b42e  Sahbi.SideCount  compiling
+lean: exit=0 wall=2.71s max_child_rss_so_far_KiB=1733204
+581d2defa0832653d78c10c81ed23199557b6e38e0378ea4147ec3be09eb3457  Sahbi.SignedCorner  compiling
+lean: exit=0 wall=5.84s max_child_rss_so_far_KiB=1733204
+6b55aa7ff71bb3c5d0abb63be708b70068a0098a60959f15576ff98950ffb54d  Sahbi.QuotaSum  compiling
+lean: exit=0 wall=20.51s max_child_rss_so_far_KiB=1733204
+a46f20ba7958cf7b39883bd9107594f86839f78376eca6d2c127de9519b614b7  Sahbi.RequestPayment  compiling
+lean: exit=0 wall=28.76s max_child_rss_so_far_KiB=1733204
+da9456a94abf066fd4138baa5a7ba644a926f0798a1f3fbe3f2052e9c6e39d62  Sahbi.AllGrids  compiling
+lean: exit=0 wall=21.77s max_child_rss_so_far_KiB=1733204
+131c5a57dce4b4cf491e7881fc0718512c95b5db863db794177c976dad9f8b68  Preflight  compiling
+'Sahbi.Assembly.all_grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean: exit=0 wall=12.00s max_child_rss_so_far_KiB=1733204
+local project digest (Mathesis framing): c5a7535e8fc63eb95b633b5f69a154293e48ff9241e0564648a14613111e2559
+915f98f708ef41b0ddf2a39e7674e85e09ced8afd1e71bc7a967db1b422793e7  Solution  compiling
+lean: exit=0 wall=126.22s max_child_rss_so_far_KiB=5412580
+e50cc7721966b4832143d389bd934d1cca0b01f5bb75760678414405f1c21052  Audit  compiling
+wishpool_solution : wishpool_target_prop
+'wishpool_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean: exit=0 wall=27.04s max_child_rss_so_far_KiB=5605200
+leanexport Solution -- wishpool_solution
+leanexport: exit=0 wall=49.84s max_child_rss_so_far_KiB=5618952
+export: wishpool_solution; axioms=['Classical.choice', 'Quot.sound', 'propext']; bytes=51730059; sha256=6cb14a972c90ea0a767fe51d632f3ee54bdd9dd51a4341a38355c34d57f8f4a6
+NanoDa config: {"export_file_path": "Solution.export", "nat_extension": true, "num_threads": 4, "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"], "string_extension": true, "unpermitted_axiom_hard_error": false, "use_stdin": false}
+nanoda_bin: exit=0 wall=3.10s max_child_rss_so_far_KiB=5618952
+Strict NanoDa config: {"export_file_path": "Solution.export", "nat_extension": true, "num_threads": 4, "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"], "print_success_message": true, "string_extension": true, "unpermitted_axiom_hard_error": true, "use_stdin": false}
+Checked 8659 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+nanoda_bin: exit=0 wall=2.93s max_child_rss_so_far_KiB=5618952
+Lean default kernel accepts the solution
+leanchecker: exit=0 wall=8.75s max_child_rss_so_far_KiB=5618952
+Staged 54 helpers and Solution.lean, no other files.
+LOCAL PASS wishpool_solution; closed; wall=354.35s; max child RSS (Linux KiB)=5618952
+2026-12-12T11:31:42.993009+00:00 No fork precheck or trusted CI was run.
+lean/proofs/proposition/Modules/Sahbi/AllGrids.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Assembly.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Board.lean: OK
+lean/proofs/proposition/Modules/Sahbi/BoardTransfer.lean: OK
+lean/proofs/proposition/Modules/Sahbi/BoundaryRun.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Budget.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Cancellation.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Closing.lean: OK
+lean/proofs/proposition/Modules/Sahbi/ComponentDirection.lean: OK
+lean/proofs/proposition/Modules/Sahbi/CoreDegree.lean: OK
+lean/proofs/proposition/Modules/Sahbi/CornerConflict.lean: OK
+lean/proofs/proposition/Modules/Sahbi/CornerRequest.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Count.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Crossing.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Degrees.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Ends.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenCapacity.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenCore.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenLabels.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenLift.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenReduction.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenRules.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenSignals.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenTiles.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenTurn.lean: OK
+lean/proofs/proposition/Modules/Sahbi/EvenUpper.lean: OK
+lean/proofs/proposition/Modules/Sahbi/FourCore.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Incidences.lean: OK
+lean/proofs/proposition/Modules/Sahbi/JointExcess.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Ladder.lean: OK
+lean/proofs/proposition/Modules/Sahbi/LiftGrid.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Local.lean: OK
+lean/proofs/proposition/Modules/Sahbi/LocalPatch.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Lower.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Matching.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Model.lean: OK
+lean/proofs/proposition/Modules/Sahbi/NearMate.lean: OK
+lean/proofs/proposition/Modules/Sahbi/NoFour.lean: OK
+lean/proofs/proposition/Modules/Sahbi/OddReduction.lean: OK
+lean/proofs/proposition/Modules/Sahbi/PacketAssembly.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Paths.lean: OK
+lean/proofs/proposition/Modules/Sahbi/PortClose.lean: OK
+lean/proofs/proposition/Modules/Sahbi/PortCut.lean: OK
+lean/proofs/proposition/Modules/Sahbi/PortGeometry.lean: OK
+lean/proofs/proposition/Modules/Sahbi/QuotaSum.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Reduction.lean: OK
+lean/proofs/proposition/Modules/Sahbi/RequestPayment.lean: OK
+lean/proofs/proposition/Modules/Sahbi/RequestUnit.lean: OK
+lean/proofs/proposition/Modules/Sahbi/ReverseFlux.lean: OK
+lean/proofs/proposition/Modules/Sahbi/RimPay.lean: OK
+lean/proofs/proposition/Modules/Sahbi/SideCount.lean: OK
+lean/proofs/proposition/Modules/Sahbi/SignedCorner.lean: OK
+lean/proofs/proposition/Modules/Sahbi/SiteCounts.lean: OK
+lean/proofs/proposition/Modules/Sahbi/Strips.lean: OK
+lean/proofs/proposition/Solution.lean: OK

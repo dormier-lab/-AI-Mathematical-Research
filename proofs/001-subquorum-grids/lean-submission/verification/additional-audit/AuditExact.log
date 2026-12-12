@@ -1,0 +1,47 @@
+Sat Dec 12 11:31:20 UTC 2026
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+d15bc8a72c911666b98ff2c397fd2b3791304a78af080ee4332776597e39de68  AuditExact.lean
+def Sahbi.Crossing.unitFace : (Point → Prop) → Point → Point → Prop :=
+fun P z c =>
+  (c.1 = 1 ∨ c.1 = -1) ∧ (c.2 = 1 ∨ c.2 = -1) ∧ P z ∧ P (z.1 + c.1, z.2) ∧ P (z.1, z.2 + c.2) ∧ P (z.1 + c.1, z.2 + c.2)
+def Sahbi.Crossing.loneFace : (Point → Prop) → Point → Prop :=
+fun P z => ∃! c, unitFace P z c
+def Sahbi.Crossing.faceEdge : (Point → Prop) → (Point → Point) → Point → Prop :=
+fun P M z => ∃ c, unitFace P z c ∧ (M z = (z.1 + c.1, z.2) ∨ M z = (z.1, z.2 + c.2))
+def Sahbi.Crossing.vDeg : (Point → Prop) → Point → ℤ :=
+fun P z => bit (P (north z)) + bit (P (south z))
+Sahbi.Crossing.Board.corner_formula {O P : Point → Prop} {M : Point → Point} {w h : ℤ} {z : Point} (B : Board O P M w h)
+  (hz : P z) : cornerValue O P M z = if loneFace P z then vacancy O z * if faceEdge P M z then 1 else -1 else 0
+Sahbi.Crossing.Board.candidate_signs {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (kn : ∀ (z : Point), K z → ∀ (u : Point), P u → Step z u → K u) :
+  ↑(candidates O P K w h (-1)).card - ↑(candidates O P K w h 1).card =
+    ∑ z ∈ mass K w h with (loneFace P) z, vacancy O z * if faceEdge P M z then 1 else -1
+Sahbi.Crossing.Board.budget_formulas {O P : Point → Prop} {M : Point → Point} {w h : ℤ} {z : Point}
+  (B : Board O P M w h) (hz : P z) :
+  budget O P w h z = (if vacancy O z = 0 then vDeg P z else 0) - bit (rimH h z) ∧
+    budget O P w h z = bit (UnitSite O P h z)
+Sahbi.Crossing.Board.excess_exact {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) :
+  excess O P K w h =
+    ↑(candidates O P K w h (-1)).card + ↑(candidates O P K w h 1).card -
+      (∑ z ∈ mass K w h with vacancy O z = 0, vDeg P z - ↑(Finset.filter (rimH h) (mass K w h)).card)
+Sahbi.Crossing.Board.excess_units {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) :
+  excess O P K w h =
+    ↑(candidates O P K w h (-1)).card + ↑(candidates O P K w h 1).card -
+      ↑(Finset.filter (UnitSite O P h) (mass K w h)).card
+Sahbi.Crossing.Board.signed_unit_bound {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (kn : ∀ (z : Point), K z → ∀ (u : Point), P u → Step z u → K u) :
+  |∑ z ∈ mass K w h with (loneFace P) z, vacancy O z * if faceEdge P M z then 1 else -1| ≤
+    ↑(Finset.filter (UnitSite O P h) (mass K w h)).card
+'Sahbi.Crossing.Board.corner_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.candidate_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.budget_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.excess_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.excess_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.signed_unit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.350s
+user	0m0.976s
+sys	0m0.941s
+Sat Dec 12 11:31:22 UTC 2026

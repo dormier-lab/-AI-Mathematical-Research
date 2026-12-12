@@ -1,0 +1,28 @@
+Sat Dec 12 11:32:12 UTC 2026
+nanoda_bin 0.4.19
+6cb14a972c90ea0a767fe51d632f3ee54bdd9dd51a4341a38355c34d57f8f4a6  Solution.export
+a2eb5ba4b1dbcba620da2b7218e3451618332f4391344ded4e3889a9d536c165  nanoda-stdout.json
+--- nanoda-strict.json	2026-12-12 12:31:31.316240549 +0100
++++ nanoda-stdout.json	2026-12-12 12:32:11.996941231 +0100
+@@ -7,6 +7,7 @@
+     "Classical.choice",
+     "Quot.sound"
+   ],
++  "pp_to_stdout": true,
+   "print_success_message": true,
+   "string_extension": true,
+   "unpermitted_axiom_hard_error": true,
+taskset -c 0,1 nanoda_bin nanoda-stdout.json
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 8659 declarations with no errors
+
+real	0m3.802s
+user	0m6.251s
+sys	0m0.516s
+NanoDa exit=0
+Sat Dec 12 11:32:15 UTC 2026

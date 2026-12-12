@@ -1,0 +1,8 @@
+Export metadata: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc", "version": "4.35.0"}}
+SHA256: 6cb14a972c90ea0a767fe51d632f3ee54bdd9dd51a4341a38355c34d57f8f4a6
+Literal theorem type: wishpool_solution : wishpool_target_prop
+Target definition: {'all': [12411], 'hints': {'regular': 8}, 'levelParams': [], 'name': 12411, 'safety': 'safe', 'type': 38, 'value': 112327}
+Solution theorem: {'all': [50529], 'levelParams': [], 'name': 50529, 'type': 113605, 'value': 952289}
+Exported axioms: ['Classical.choice', 'Quot.sound', 'propext']
+Selected transitive dependencies present: Sahbi.Assembly.all_grids, Sahbi.Assembly.all_of_quota, Sahbi.Assembly.quota_on_walk, Sahbi.Crossing.Board.quota, Sahbi.Crossing.Board.dichotomy, Sahbi.Crossing.board_lift, Sahbi.Crossing.Board.flip, Sahbi.Crossing.upper_of_even, Sahbi.Crossing.core_le_zero, Sahbi.one_row, Sahbi.one_column, Sahbi.bound_diss, Sahbi.goal_of_upper
+Structural inspection passed. This is not a kernel check or official receipt.

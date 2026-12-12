@@ -1,0 +1,37 @@
+lean4export: 3.1.0 Lean: 4.35.0
+SHA256: 6cb14a972c90ea0a767fe51d632f3ee54bdd9dd51a4341a38355c34d57f8f4a6
+Scope: explicit constant references in value terms only, not a kernel check.
+ 1 edges: wishpool_solution -> target_bridge
+ 1 edges: wishpool_solution -> Sahbi.Assembly.all_grids
+ 4 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.one_row
+ 4 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.one_column
+ 4 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.goal_of_upper
+ 5 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.goal_of_upper -> Sahbi.grid_normal_form
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.goal_of_upper -> Sahbi.grid_normal_form -> Sahbi.grid_unique_reduction
+ 5 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.one_row -> Sahbi.bound_diss
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.one_row -> Sahbi.bound_diss -> Sahbi.oriented_diss
+ 7 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.one_row -> Sahbi.bound_diss -> Sahbi.oriented_diss -> Sahbi.periodic_count
+ 3 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Crossing.upper_of_even
+ 4 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Crossing.upper_of_even -> Sahbi.Crossing.core_le_zero
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Crossing.upper_of_even -> Sahbi.Crossing.core_le_zero -> Sahbi.Crossing.Tile.starts_le_charges -> Sahbi.Crossing.Tile.route
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Crossing.upper_of_even -> Sahbi.Crossing.core_le_zero -> Sahbi.Crossing.Tile.net_nonpos -> Sahbi.Crossing.Tile.capacity
+ 5 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Crossing.upper_of_even -> Sahbi.Crossing.upper_of_even_core -> Sahbi.Crossing.cap_missing_row
+ 5 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Crossing.upper_of_even -> Sahbi.Crossing.upper_of_even_core -> Sahbi.Crossing.cap_missing_col
+ 4 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.Crossing.odd_goal_of_budgets
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.Crossing.odd_goal_of_budgets -> Sahbi.Crossing.grid_alternative -> Sahbi.Crossing.board_alternative
+ 8 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.Crossing.odd_goal_of_budgets -> Sahbi.Crossing.grid_alternative -> Sahbi.Crossing.board_alternative -> Sahbi.Crossing.boundary_alternative -> Sahbi.Crossing.incompatible
+ 9 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.Crossing.odd_goal_of_budgets -> Sahbi.Crossing.grid_alternative -> Sahbi.Crossing.board_alternative -> Sahbi.Crossing.boundary_alternative -> Sahbi.Crossing.incompatible -> Sahbi.Crossing.Traversal.realize
+ 9 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.Crossing.odd_goal_of_budgets -> Sahbi.Crossing.grid_alternative -> Sahbi.Crossing.board_alternative -> Sahbi.Crossing.boundary_alternative -> Sahbi.Crossing.incompatible -> Sahbi.Crossing.not_both
+10 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.assemble -> Sahbi.Crossing.odd_goal_of_budgets -> Sahbi.Crossing.grid_alternative -> Sahbi.Crossing.board_alternative -> Sahbi.Crossing.boundary_alternative -> Sahbi.Crossing.incompatible -> Sahbi.Crossing.not_both -> Sahbi.Crossing.meet
+ 5 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.odd_of_quota -> Sahbi.Assembly.budgets_of_quota -> Sahbi.Crossing.Board.dichotomy
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.odd_of_quota -> Sahbi.Assembly.budgets_of_quota -> Sahbi.Crossing.Board.dichotomy -> Sahbi.Crossing.Board.no_four_alternative
+ 7 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.odd_of_quota -> Sahbi.Assembly.budgets_of_quota -> Sahbi.Crossing.Board.dichotomy -> Sahbi.Crossing.Board.four_joint_nonpos -> Sahbi.Crossing.Board.degree_four
+ 7 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.odd_of_quota -> Sahbi.Assembly.budgets_of_quota -> Sahbi.Crossing.Board.dichotomy -> Sahbi.Crossing.Board.four_joint_nonpos -> Sahbi.Crossing.Board.boundary_payment
+ 9 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.odd_of_quota -> Sahbi.Assembly.budgets_of_quota -> Sahbi.Crossing.Board.dichotomy -> Sahbi.Crossing.Board.four_joint_nonpos -> Sahbi.Crossing.Board.boundary_payment -> Sahbi.Crossing.Board.has_long_runs -> Sahbi.Crossing.Board.boundary_long
+ 9 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.all_of_quota -> Sahbi.Assembly.odd_of_quota -> Sahbi.Assembly.budgets_of_quota -> Sahbi.Crossing.Board.dichotomy -> Sahbi.Crossing.Board.four_joint_nonpos -> Sahbi.Crossing.Board.boundary_payment -> Sahbi.Crossing.Board.has_long_runs -> Sahbi.Crossing.Board.boundary_long_rev
+10 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.quota_on_walk -> Sahbi.Crossing.Board.quota -> Sahbi.Crossing.Board.paid_request -> _private.Sahbi.RequestPayment.0.Sahbi.Crossing.Board.incoming_cost -> Sahbi.Crossing.Board.conflict -> _private.Sahbi.CornerConflict.0.Sahbi.Crossing.Board.oriented_collision -> _private.Sahbi.CornerConflict.0.Sahbi.Crossing.Patch.twist -> Sahbi.Crossing.Board.flip_excl -> Sahbi.Crossing.Board.mate_adjacent
+ 3 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.quota_on_walk -> Sahbi.Crossing.Board.quota
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.quota_on_walk -> Sahbi.Crossing.Board.quota -> Sahbi.Crossing.Board.quota_of_requests -> Sahbi.Crossing.Board.load_identity -> Sahbi.Crossing.Board.signed_identity
+ 4 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.quota_on_walk -> Sahbi.Crossing.Board.quota -> Sahbi.Crossing.Board.paid_request
+ 6 edges: wishpool_solution -> Sahbi.Assembly.all_grids -> Sahbi.Assembly.quota_on_walk -> Sahbi.Crossing.Board.quota -> Sahbi.Crossing.Board.paid_request -> _private.Sahbi.RequestPayment.0.Sahbi.Crossing.Board.incoming_cost -> Sahbi.Crossing.Board.conflict
+Located 33 requested paths.

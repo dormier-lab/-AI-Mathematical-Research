@@ -1,0 +1,108 @@
+2026-12-12T11:23:43.144293+00:00 local check only; no official receipt
+base=a3a50c998c2228e5d111b0f025d580d6375966de  harness=d1b183641e0034958572fd9d11ea0f424bd7d938
+bf3c018fa668bef494f9b00e52ff1d7246b6b038a6fa4a9479c3fbfe06f80b15  targets.json
+e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8  Target.lean
+4a73444796550f12be99e43eed2895fe912c179dd76db4c7fe202580de3241fa  Bridge.lean
+44 modules in Sahbi.PortClose closure; 218635 bytes
+56a005855ea17e0b0958f73ec801ae140b0a1679  mathlib  tracked files clean
+dfa4f38190d07c37e315953e08b90fe2d95b3c24  plausible  tracked files clean
+d6b4c7be5be75ec4917c873ac50c756dc1436372  LeanSearchClient  tracked files clean
+a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93  importGraph  tracked files clean
+df72b022e558978a1c50264cfc4d7fec86fa8e04  proofwidgets  tracked files clean
+4a174c490d8707121c4a9290800489f105d85e07  aesop  tracked files clean
+dce0ad79c486cb1fb504af04f953c3466b0c6db8  Qq  tracked files clean
+66e469188fe07963e5cf666c7d4433f45b8131c5  batteries  tracked files clean
+c24fe6078c630e89b489bffe59b3e20ac30d12c8  Cli  tracked files clean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+lean: exit=0 wall=0.04s
+e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8  Target  compiling
+lean: exit=0 wall=18.70s
+c38cf373d88bd54d7f249a7f9ad95a0152de59d973fd8cbf2023fa50d5fa9fbc  Sahbi.Model  compiling
+lean: exit=0 wall=1.25s
+cc64fcbdf1656f0a84ceabd97839f1dcbe02e93f42cb2fa66c73513477c72974  Sahbi.Reduction  compiling
+lean: exit=0 wall=1.26s
+17e7016c8ee986f72fad9723871517d58a83c5d4f621e974cda520b76cb31eca  Sahbi.Degrees  compiling
+lean: exit=0 wall=0.98s
+707d25c616891a4d7eccbd4bd15d9b696cd1f417fbedbf67a501e1de09b964bb  Sahbi.Matching  compiling
+lean: exit=0 wall=1.26s
+4bab4e9b9e76b62da72c061ca8d628ba264d0f92793bf170ff43f46788633386  Sahbi.Lower  compiling
+lean: exit=0 wall=1.74s
+d7f5bb321261c50926c1d8aa69b865cfa8d03f3b96e13ed04b22f0329707fa14  Sahbi.Paths  compiling
+lean: exit=0 wall=1.29s
+e3a9e70a5e126f1b0efed39bd9dba8d98a0b988a047a8a33a3a9c8d0ab77bd8e  Sahbi.Count  compiling
+lean: exit=0 wall=1.38s
+7e919d1900fd40e9731037d091960ce3341ee19e6e17267882eaf7880659fedb  Sahbi.Local  compiling
+lean: exit=0 wall=1.23s
+4fdf5a544ad81d9451e7f74fa271e29cb01ddc048b9091aefb183e988e2771cf  Sahbi.Closing  compiling
+lean: exit=0 wall=1.89s
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d  Sahbi.Crossing  compiling
+lean: exit=0 wall=0.81s
+d0f64d25f84afe8730fcbdbcce9975b96e9247a198cb619e0cccf9015ee41fb4  Sahbi.PortGeometry  compiling
+lean: exit=0 wall=0.62s
+231f809f264c53fa9c2e1a3da9801426e574f38648f55260bc6e9082770c74ef  Sahbi.PortCut  compiling
+lean: exit=0 wall=1.31s
+653718804ba321c4a5aa5ab5c652f0af727dc993ab76862ad8ba26f5887f0d0b  Sahbi.Incidences  compiling
+lean: exit=0 wall=1.65s
+f92145156aa7785eed498308e40f9dd2f783dcf12319dde75aefd75be6d81930  Sahbi.LiftGrid  compiling
+lean: exit=0 wall=1.46s
+de878d5ffb1eceb6ad529657287d8740a49cb0f10cc97ae891f830a75554dd58  Sahbi.PacketAssembly  compiling
+lean: exit=0 wall=1.43s
+7e1e4028d656c6b4e11812e4f5b4abcde2d60fcdbdfdf44d4fad0bf264407c8f  Sahbi.OddReduction  compiling
+lean: exit=0 wall=1.07s
+fc1338f1f3d5bbd62d3ba5719554cfab26ebca61295b247912ea05da5ac5db14  Sahbi.Assembly  compiling
+lean: exit=0 wall=1.24s
+7d2ac053a89e4c20da98bf02e11a7cba4bb42ef8d03c1b6e0d3f2c08573e2af2  Sahbi.SiteCounts  compiling
+lean: exit=0 wall=1.40s
+883d80c59915707d0fe211aa6680ae52f4cf3691275a40403199c9cea912d965  Sahbi.ReverseFlux  compiling
+lean: exit=0 wall=1.05s
+1ac599956a8295497a03892b8aea8ab4326aaae4781a17529e7fde40d32351b9  Sahbi.CoreDegree  compiling
+lean: exit=0 wall=1.15s
+db6438460c899e7b3601051e5bf16974ff52c1897927e52e0f7a68da88558d0a  Sahbi.Ladder  compiling
+lean: exit=0 wall=1.31s
+115c910c72dae776fd80e28119a4097c874218673a337e2e498fd4cac785c04b  Sahbi.Ends  compiling
+lean: exit=0 wall=1.16s
+a43149999338f74aa0410575b4f96391f752c893173ba41b2a4d9588fbe6cfa2  Sahbi.Strips  compiling
+lean: exit=0 wall=2.25s
+cfe23d96510c61cf7a592b99763cda63e93b47bfc3e191f16a2b87926ba01cdc  Sahbi.Board  compiling
+lean: exit=0 wall=1.26s
+cc879772eaf661a0e846f48ba675b069f77fdbbacbc815b68986f4f557acb798  Sahbi.JointExcess  compiling
+lean: exit=0 wall=1.67s
+1f1dc0b168a27f03fb17e7bf381744c6eead32298bb080ec733f86d668f3be51  Sahbi.FourCore  compiling
+lean: exit=0 wall=1.40s
+07fe22db2a726870f6137642a6dd96ea9a38623fb63480934215e73b5ea650bb  Sahbi.BoardTransfer  compiling
+lean: exit=0 wall=1.43s
+9d27853bb98b9dc40d08fe6f92ddd63f965f6d47ccb0808d431742576d7982ca  Sahbi.NoFour  compiling
+lean: exit=0 wall=5.45s
+05ece5efe7a2c308525ade23327c69151d1f6254af23c39308ba51178110f30f  Sahbi.RimPay  compiling
+lean: exit=0 wall=2.11s
+1c85df69526b4e6efb96bb910e32a1d73e9a07330694cafd8853f4324ee2582a  Sahbi.NearMate  compiling
+lean: exit=0 wall=1.42s
+59b2e19825e51043335682fea32cdbc284a45ffe284069601a00bcf1cb08a202  Sahbi.LocalPatch  compiling
+lean: exit=0 wall=2.83s
+f68d88e124bf37ff1c19ea5f0e86496253dd2cfdc4c932e2ce861a6c8b141d1c  Sahbi.BoundaryRun  compiling
+lean: exit=0 wall=1.61s
+ad766711b68cae2eed0ad7a28e2816e01df8a04f83bb277da43c29edc7894696  Sahbi.ComponentDirection  compiling
+lean: exit=0 wall=1.74s
+0fabcad835e8d457a24b4e8a83be4352d7637782e473819fc1ebde62f04020d4  Sahbi.EvenRules  compiling
+lean: exit=0 wall=1.48s
+7f6cda4ad76b5e8df32318bff890da007c2f37092293e607c3baf937928b176f  Sahbi.EvenTiles  compiling
+lean: exit=0 wall=4.29s
+07942d21d92f4c68837e3aa23757f634590afd2e3bd20dbb2a4ae47d858eae2b  Sahbi.EvenLabels  compiling
+lean: exit=0 wall=1.14s
+787f440e6e60c63f2a6aa0bf2b1f4d36b143de0e58c7558bdf7c282c47f485cb  Sahbi.EvenSignals  compiling
+lean: exit=0 wall=1.45s
+99c691684b0b0c349a45e9351a302b1ab9681e37c45a5ca40390346b1d91d654  Sahbi.EvenTurn  compiling
+lean: exit=0 wall=1.28s
+75776169312a1a75690f85528d6c5b04720507d1d4fd9939e900921176cae13a  Sahbi.EvenCapacity  compiling
+lean: exit=0 wall=1.72s
+117977e966e31a26d05a7e30183b5f37e554d929b4f53a7f199d094815ee21d3  Sahbi.EvenCore  compiling
+lean: exit=0 wall=2.08s
+ef62a7e77864f9526759b9c9d658814503e94d7e81682b459ccf195cfc2bf216  Sahbi.EvenLift  compiling
+lean: exit=0 wall=3.20s
+5f4f9f7b1ddd34ea7af208a20b563340d315de8ce3dcdef40104947f7c48972a  Sahbi.EvenReduction  compiling
+lean: exit=0 wall=2.74s
+990e57a819927baaabfea88e10c4a7f079ddd42e0b253280082c9bd03f4cc9e9  Sahbi.EvenUpper  compiling
+lean: exit=0 wall=5.41s
+fb8d6ae0ae06da0294c6b50d06d6627e56ff829dbc1dcc2b71b2f69907b11a88  Sahbi.PortClose  compiling
+lean: exit=0 wall=2.84s
+d00f8109807a8032640fb6306408e61ad03eb97b9404bf3daf3b71966a90e31c  Conditional  compiling
