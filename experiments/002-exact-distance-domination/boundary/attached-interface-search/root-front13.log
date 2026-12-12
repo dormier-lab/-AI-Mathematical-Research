@@ -1,0 +1,5 @@
+Eight local front triples checked; rows 0,1,2 always covered.
+a 1 width 16 targets 5980 load 100000 scale 100000 weight 59626103 unscaled budget 594
+period 598: front 368 other centers >= 597 transition excess >= 25 total >= 965 benchmark 962
+a 7 width 16 targets 5889 load 100000 scale 100000 weight 60748714 unscaled budget 594
+period 598: front 368 other centers >= 608 transition excess >= 36 total >= 976 benchmark 962

@@ -8,9 +8,9 @@ A legal half-plane pattern has tangential period $p=46m$ and, after finite depth
 \]
 for the surplus of any such strip of width $w$. Padding by a bulk row does not change it. Then:
 
-1. Using the [five-column rectangular charge](../../experiments/002-exact-distance-domination/boundary/edge_charge.md),
+1. Using the [twelve-column rectangular charge](../../experiments/002-exact-distance-domination/boundary/joint_window.md),
 \[
- \rho\ge\left\lceil \frac{199m}{66}\right\rceil .
+ \rho\ge\left\lceil \frac{121m}{36}\right\rceil .
 \]
 This holds at **every width and period** but is weaker than $10m$.
 2. If a legal side has surplus $\rho<10m$, there is another such side at the **same tangential period**, with surplus at most $\rho$ and depth at most
@@ -25,7 +25,7 @@ Choose a fixed normal length $N$ much larger than the support of the given half-
 \[
  G_{\rm rect}=23M-2Nh=46\rho\,h/p+O(N).
 \]
-In the five-column bound the rectangle has coefficient $199/66$ on $h$ (the other dimension is fixed), hence $46\rho/p\ge199/66$, proving the first assertion.
+In the twelve-column bound the rectangle has coefficient $121/36$ on $h$ (the other dimension is fixed), hence $46\rho/p\ge121/36$, proving the first assertion.
 
 ## A fully clean cut within bounded depth
 

@@ -1,0 +1,11 @@
+normal triple: lateral witness totals [(12, 1), (14, 15), (15, 9), (16, 10), (17, 9), (18, 3), (19, 2)]
+three consecutive singletons: extension choices 5
+layer 4: 1 (1, 0) slack 135 centers 1
+layer 4: 3 (1, 0) slack 357 centers 3
+layer 4: 3 (0, 1) slack 204 centers 1
+layer 4: 4 (1, 0) slack 444 centers 4
+layer 4: 4 (0, 1) slack 244 centers 1
+group placements 320 window 12 scale 2520 threshold 383040
+search [('bar', 19086), ('layer4', 221803), ('nodes', 310190), ('runs', 203)]
+per column 38/3 square coefficient 121/18
+PASS

@@ -49,3 +49,4 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Independently replayed depth-ten fixed-bulk obstruction](../../experiments/002-exact-distance-domination/boundary/deep-replacement/depth-ten/WIDTH-10.md).
 - [A reproducible one-hole near-witness and a conditional 13-pin obstruction](../../experiments/002-exact-distance-domination/boundary/attached-interface-search/PIN.md).
 - [A linear-in-period depth ceiling for counterexamples](../../proofs/002-exact-distance-domination/linear-width-for-side-counterexamples.md), allowing a change of tail orientation.
+- [Best reviewed unconditional coefficient, $121/18$](../../experiments/002-exact-distance-domination/boundary/joint_window.md), from a twelve-column joint charge. The associated [period-13 front test](../../experiments/002-exact-distance-domination/boundary/attached-interface-search/FRONT13.md) excludes shallow joins for that specific family, not general side improvements.
