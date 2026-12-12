@@ -1,0 +1,5 @@
+Deepest missing V: targets 36 possible bars 308 nodes 13 branches 1183 no cover at cost <= 9
+Local relaxation cost 10 attained by [(-1, 1, 'H'), (-5, 5, 'H'), (-6, 43, 'H')]
+Packing size 13 bar placements checked 1472 deep standard hits 0
+V clamp: all first 3 layers covered, excess 12
+PASS
