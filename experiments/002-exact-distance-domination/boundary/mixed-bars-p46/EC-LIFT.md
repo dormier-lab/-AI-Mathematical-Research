@@ -311,3 +311,5 @@ cmp ec_obstacle.replay ec_obstacle.log
 ```
 
 See also the [coordinator’s proof audit and exact replay](EC-LIFT-REVIEW.md) and the [independently implemented closure and review](../../../../verification/002-exact-distance-domination/REVIEW-EC-LIFT.md). [Opposite-side doubling](../../../../proofs/002-exact-distance-domination/linear-width-for-side-counterexamples.md) now gives an unrestricted surplus of at least $5m$ at each tangential period $46m$ and any finite return depth.
+
+A [separate paid-margin refinement](../../../../verification/002-exact-distance-domination/EC-RIGHT-MARGIN.md) improves the finite error to $40519/192$ on squares and applies already for $n\ge24$. It leaves the linear coefficient unchanged.

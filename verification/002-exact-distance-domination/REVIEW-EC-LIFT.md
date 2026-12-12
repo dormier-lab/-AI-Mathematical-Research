@@ -149,7 +149,7 @@ than incremental old-group fees.
 The key counts and peak rooms match the source in both runs.
 The order-dependent numbers of intermediate expansions need not
 agree. The additional net-deficit statistic in the independent log
-is used only in the separate right-margin note. Reproduce in this
+is used only in the [separate right-margin note](EC-RIGHT-MARGIN.md). Reproduce in this
 directory with assertions enabled:
 
 ~~~sh
