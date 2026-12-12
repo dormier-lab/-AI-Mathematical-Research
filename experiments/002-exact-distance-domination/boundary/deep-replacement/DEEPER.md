@@ -1,6 +1,6 @@
 # Extension to arbitrary eight-layer replacements
 
-**Status: AI-REVIEWED, not formally verified.** The coordinator reviewed the three reductions and replayed the C++17 certificate for widths seven and eight; the full output matched the archive byte for byte. This is a restricted result.
+**Status: AI-REVIEWED, not formally verified.** The coordinator independently replayed the C++17 certificate for widths seven and eight; the full output matched the archive. A second Astra worker reviewed the reductions and [reran an alternative scan](independent/REVIEW-7-8.md) using the same reductions. This is a restricted result.
 It does not give the same lower bound for squares with an unrestricted
 core. All domination below is at **exact** Manhattan distance three, with
 centers exempt. The pattern is that of [Das, Das and Sadhukhan, §4](https://arxiv.org/html/2607.29648v2#S4).
@@ -101,7 +101,7 @@ maps work for every $H$.
 
 For each orbit the program assigns a bit disjoint from all other
 closed life intervals $[l_X,r_X]$ meeting it modulo $P$. It checks
-this disjointness again at every phase. Bits may be reused only at
+this disjointness again at every non-forced phase. Bits may be reused only at
 disjoint times. For phase $i$, `now` is the unique representative in
 $[l_X,l_X+P)$ congruent to $i$. If `now` exceeds $r_X$ the target
 is absent; otherwise the positive offsets $t-\text{now}$ are its

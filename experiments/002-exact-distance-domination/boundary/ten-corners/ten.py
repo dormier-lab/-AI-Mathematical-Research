@@ -1,0 +1,118 @@
+"""Exact integer witness: gamma_{=3}(G_n) <= floor((2n^2+20n-67)/23), n>=24.
+Python 3.8+, no imported solver or data. No assertion suppression.
+"""
+from itertools import product
+
+if not __debug__:
+    raise RuntimeError("Enable assertions")
+S = {0, 7, 14, 21}
+T = [(0, 0)] + [(u,v) for u,v in product(range(-3,4),repeat=2) if abs(u)+abs(v)==3]
+L = [{2,8,9,15}, {3,9,10,16}, {12,19}, set()]
+B = [{13,15,22,23,32,39}, {32,37,39}, set(), {28}]
+PHASE = [2,9,16,19,19,17,22,5,37,19,15,3,6,1,3,3,8,0,6,9,3,3,3,2,10,9,17,10,2,9,10,13,13,2,3,5,10,17,15,22,6,8,15,13,13,15]
+# Bit 10*i + j. Rows indexed by sign, then phase p=0,...,45.
+MASKS = {
+    1: """
+100000380081204812000001c 000000100401004f00000000e 780000000003800013c401000
+001e00000001004011e401000 0040078000000000180608380 00c01001e0000008100405184
+00802008027800000401020e0 0000003c00401004010007800 000080040100000788020000a
+3c0000100000802019e000008 000f000000008021084210040 000003c0000000100c01001e0
+00400000f00000040411004c0 0000500008310002108620010 0040000400004f40000002038
+0080000001000003d80000001 1f800000000000003ce010000 0107800401000000187001000
+000041c0060000000401020e0 0000001070010070000001070 80000000041d004010000003c
+0020003800000401186000001 0000080000000041d40400000 0fc0000200020000007e00000
+0083a00800800000003e00000 000020e80200200004000b060 000000083a00800800000103c
+c0008000040d0040024802008 0030000400010340008882001 00000c0000000020e80200200
+07c0000300000000401704000 0001f00000c00000001e80200 0000007c00401006200802008
+000000001f00000c10000001c e00000001e000000038c02001 00380000540000a00004c1004
+00000e00000000007c0000300 03c0000380020000001e80200 0000f00000e00000100608780
+0000003c00003802220802008 000000000f00000e00000300c f00000800e000000238802008
+003c0000000080e0000ee0000 00000f00000000003c0000380 01806003c00000401004c1300
+0001e00000c0004c1004e1000
+""",
+    -1: """
+0000100c01000003c00802001 780040000200802008f200000 001e00000000c02008023c000
+00000f00000080220802000e0 00000001e4000010040001070 03c0000000700002008f20000
+0000f00000201802102401004 0000001c04000047900401000 f00000180401000208a820001
+003c000002408020080278000 00000f00000090200802001e0 00000003c00000003c00001e0
+03c0000800f00010040001070 0000f00000003c0000c601800 0000003c0000000f000c03000
+e002003800000004115441000 0038000002028028022481020 00000e00002080a00802003c0
+00000003800000003c00f0000 07c0000000e00000180670010 0001f00000003800019e00000
+0000007c0000000e200802008 c00000b808000000138401004 003000000007c0000000e0418
+00000c0400000160400610300 00000003000000405404003c0 0fc0000000c04000001e80040
+03828000002130000401020e0 008000fc0000004c004802008 850000443100004003000000e
+02200000060c00200048c2001 000008000e000042008e20200 00000002000081005c1080200
+1e800008008000005c1000040 01070000001020003c0004180 004001e800000018040001070
+004013c002000000320002018 00401024001c000020008000e 0200100400010700000802201
+0000000441004200882200008 3c00000002008020886208000 000f000000004010242040030
+000003c800000010040001070 0040038080000001180600030 1040500480200802200802008
+0080200802100c01041000006
+""",
+}
+MASKS = {s:[int(x,16) for x in row.split()] for s,row in MASKS.items()}
+
+def marked(r,d,table):
+    return r in S or (0<=d<4 and r in table[d])
+
+def local(i,j,p,s):
+    if i<0 or j<0:
+        return False
+    if i<10 and j<10:
+        return (MASKS[s][p]>>(10*i+j))&1
+    r = (p+i+7*s*j)%46
+    t = r if s==1 else (21-r)%46
+    return marked(r,i,L) or marked(t,j,B)
+
+def square(n):
+    assert n>=24
+    t = PHASE[n%46]
+    D = set()
+    for x,y in product(range(n),repeat=2):
+        i,j = min(x,n-1-x),min(y,n-1-y)
+        r = (x+7*y-t)%46
+        if max(i,j)<10:
+            dx = 1 if x==i else -1
+            dy = 1 if y==j else -1
+            a,b = x-dx*i,y-dy*j
+            p = (a+7*b-t)%46
+            if dx<0:
+                p = (21-p)%46
+            sel = local(i,j,p,dx*dy)
+        else:
+            rx = r if x==i else (21-r)%46
+            ry = r if y==j else (21-r)%46
+            sel = marked(rx,i,L) or marked(ry,j,B)
+        if sel:
+            D.add((x,y))
+    return D
+
+def check():
+    assert len(PHASE)==46 and all(0<=t<46 for t in PHASE)
+    assert {(21-r)%46 for r in S}==S
+    assert all(any((r+u+7*v)%46 in S for u,v in T) for r in range(46))
+    for table,a,b in [(L,1,7),(B,7,1)]:
+        assert sum(map(len,table))==10
+        assert all(not row&S for row in table)
+        for d,r in product(range(3),range(46)):
+            assert any(d+u>=0 and marked((r+a*u+b*v)%46,d+u,table) for u,v in T)
+    for s in (1,-1):
+        assert len(MASKS[s])==46
+        for p,m in enumerate(MASKS[s]):
+            assert 0<=m<1<<100
+            for i,j in product(range(13),repeat=2):
+                assert any(local(i+u,j+v,p,s) for u,v in T)
+    print("Bulk, both sides and 92 corner masks passed.")
+    print("n shift size margin")
+    margins={}
+    for n in range(24,72):
+        D=square(n)
+        assert all(any((x+u,y+v) in D for u,v in T)
+                   for x,y in product(range(n),repeat=2))
+        margins[n]=2*n*n+20*n-23*len(D)
+        print(n,PHASE[n%46],len(D),margins[n])
+        assert margins[n]>=67
+    print("Minimum:",min(margins.values()),"at",[n for n in margins if margins[n]==67])
+
+if __name__=="__main__":
+    check()
+

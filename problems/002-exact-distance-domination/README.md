@@ -33,3 +33,4 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Classification of the translation-invariant minimal-density laws](../../proofs/002-exact-distance-domination/invariant-minimizers.md).
 - [Exact boundary replacement obstruction to depth six](../../experiments/002-exact-distance-domination/boundary/deep-replacement/README.md): the fixed-bulk restricted square has first-order boundary coefficient $20/23$, even with arbitrary nonperiodic replacements.
 - [Extension of the fixed-core obstruction to depth eight](../../experiments/002-exact-distance-domination/boundary/deep-replacement/DEEPER.md): exact integer transfer and a full replay in both orientations.
+- [Improved finite-square bound from ten-by-ten corner repair](../../experiments/002-exact-distance-domination/boundary/ten-corners/TEN.md): $\gamma_{=3}(G_n)\le\lfloor(2n^2+20n-67)/23\rfloor$ for $n\ge24$.
