@@ -23,3 +23,7 @@
 - Astra structural route: archived a [complete AI-reviewed candidate for Conjecture 7.2](proofs/001-subquorum-grids/full-candidate.md). The double-odd proof used unique matching, straight-ladder constraints, balanced component port quotas, and disjoint horizontal and vertical paths. Separate reviewers checked the budget and crosscut steps. Human/Lean verification and maintainer approval for any announcement remain outstanding.
 - Saved [formalization checkpoints](verification/001-subquorum-grids/formalization-checkpoints.md), including a short algebraic signed-identity derivation and a finite parity version of the crossing argument. No Lean compilation claimed.
 - Saved the [width-19 packed-run candidate](experiments/001-subquorum-grids/width-19-candidate.md) for the stronger unrestricted relaxation; its alternate implementation was stopped after matching the readouts through length 23. The analytic candidate does not depend on either.
+
+## 2026-12-12: problem 002
+
+- Registered [problem 002](problems/002-exact-distance-domination/README.md) against Das, Das and Sadhukhan, arXiv:2607.29648v2, §5. Opened separate literature, lower-bound, construction, and exact-search tracks using GPT-6.3 Astra (persistent). No change to problem 001 or its proof status.

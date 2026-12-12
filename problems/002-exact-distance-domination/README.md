@@ -1,0 +1,21 @@
+# 002: Exact-distance domination density on the square grid
+
+**Status: OPEN.** Source: [Das, Das and Sadhukhan, *Exact-Distance Domination in Grid Graphs*, arXiv:2607.29648v2](https://arxiv.org/html/2607.29648v2) (revised 2026-08-03). Section 5 explicitly conjectures the value $2/23$ for $k=3$; this is not a theorem in the paper.
+
+Let $G_n=P_n\square P_n$. A subset $D$ is feasible if every vertex outside $D$ has a selected vertex at Manhattan distance **exactly** $k$. Each selected vertex is exempt from this requirement. Write $K_k=\{(0,0)\}\cup\{(x,y):|x|+|y|=k\}$; feasibility is exactly covering by translates of $K_k$, intersected with the finite grid when necessary. Let $\gamma_{=k}(G_n)$ be the minimum size. The target is
+$$
+\delta_3=\lim_{n\to\infty}\gamma_{=3}(G_n)/n^2=2/23.
+$$
+Proposition 2.2 proves the limit equals the infimum of finite square ratios, by stacking square blocks and selecting leftover boundary vertices. Theorem 3.7 proves $\gamma_{=3}(G_n)\ge (n-8)^2/12$ for $n\ge9$, hence $\delta_3\ge1/12$. Theorem 4.7 proves $\delta_3\le2/23$ and the finite bound $n^2-r^2+\lfloor 2r^2/23\rfloor$ with $r=\max(n-6,0)$.
+
+## Known proof ingredients
+
+- **Lower bound:** each center covers at most 13 sites. Count excess coverage $E$. Each overcovered site of multiplicity $c$ contributes $c-1\ge c/2$; the authors redistribute center credits to force $E\ge |D|-O(n)$. To reach the conjectured lower bound by this framework would require the stronger $E\ge 3|D|/2-O(n)$ (or an equivalent incidence deficit).
+- **Upper bound:** select $(x,y)$ with $x+7y\bmod46\in\{0,7,14,21\}$. This is the $k=3$ member of the authors' vertical-bar construction. The four shifted footprints meet all 46 residues. Exact lattice offsets are checked separately below. To bring it to a finite square, select the width-three boundary strip and retain one periodically shifted pattern in the interior.
+- **Scope:** periodic patterns live on the infinite lattice. Finite quotient coverage must be checked using the images of the twelve actual distance-three offsets plus the zero offset, not by an unexamined torus graph metric. See [boundary transfers](../../research/002-exact-distance-domination/boundary-transfers.md).
+
+## Initial directions
+
+Seek a sharp charging inequality or a certified local obstruction; search for periodic improvements; archive exact methods, both successful and failed. Numerical optimization is evidence only until linked to a checked certificate and a mathematical theorem on its scope. The dated literature review will be maintained separately.
+
+**Literature watch (2026-12-12):** A [public research-log entry](https://github.com/spacexun2/bb6-research/commit/678fd71b0bad7dd96fa9f51f7de91c11f0df5598) and a [subsequent report](https://open-author-production.up.railway.app/files/272eef57-4375-4d39-a63e-f802f10263bc.pdf) cite an earlier radius-three theorem. Its underlying proof and its match with this exact statement are under investigation. No originality claim is made.
