@@ -1,4 +1,4 @@
-# Exact period-46 prices with at most two exceptional centers
+# Exact period-46 prices through nine singleton exceptions
 
 **Status: AI-REVIEWED, not formally verified.** This table combines the
 lower-bound certificates and explicit matching constructions. The
@@ -36,6 +36,8 @@ center-disjoint straight four-runs must leave at least three selected
 sites per period outside the packing. This conclusion neither proves
 nor presupposes that all optimal solutions have a bar partition with
 few exceptions.
+
+The historical sections start with the first two exceptions; for the full current scope use the [consolidated table](#consolidated-exact-prices-through-nine-singleton-groups) below. Intermediate gaps are not current status.
 
 ## Matching constructions
 

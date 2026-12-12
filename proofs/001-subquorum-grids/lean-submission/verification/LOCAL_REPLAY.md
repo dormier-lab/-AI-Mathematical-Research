@@ -1,7 +1,6 @@
 # Project 001: local replay of the exact-target candidate
 
-**Status: UNVERIFIED by the official Lean4Human workflow.** This note describes
-local evidence, not a platform proof receipt or a claim of priority. Do not copy
+**Status: FORMALIZED locally; official fork precheck accepted for the exact archived head.** This note describes local replay, not an upstream trusted proof receipt or a claim of priority. See the [submission package](../README.md) for fork binding and current scope. Do not copy
 this note, the replay tools, the registry, any target files, or logs into the
 submission. Only the 55 Lean sources under `lean/proofs/proposition/` belong there.
 

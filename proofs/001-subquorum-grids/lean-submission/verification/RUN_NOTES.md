@@ -1,6 +1,6 @@
 # Local replay provenance and recoverable failure record
 
-**Scope: 2026-12-12 UTC, Project 001. Local work only.**
+**Scope: 2026-12-12 UTC, Project 001. Historical local replay provenance.** Some log names below are their original workspace names. For executable replay, pinned inputs and archived filenames use [LOCAL_REPLAY](LOCAL_REPLAY.md) and the [submission package](../README.md).
 
 The first frozen-target checkpoints were *implications*, not closed proofs.
 `frozen_of_obligations` used an odd-by-odd component law and an even-side
