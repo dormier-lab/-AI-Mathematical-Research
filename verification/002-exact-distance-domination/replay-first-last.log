@@ -1,0 +1,36 @@
+reserve 4 1 1 135 111
+reserve 5 1 1 100 72
+reserve 6 1 1 49 21
+reserve 4 3 1 357 333
+reserve 5 3 1 245 216
+reserve 6 3 1 77 63
+reserve 4 3 0 204 204
+reserve 5 3 0 164 93
+reserve 6 3 0 64 21
+reserve 4 4 1 444 444
+reserve 5 4 1 290 288
+reserve 6 4 1 120 84
+reserve 4 4 0 244 204
+reserve 5 4 0 158 93
+reserve 6 4 0 60 21
+placements 320 fee masks 16384 scale 2520
+nodes 41589172 complete 73049377 kept 5594
+kept by repeat count 5277 308 9
+single-start peak (scaled) 669760
+gap matched survived peak_scaled
+1 3704 1237 1272320
+2 3918 904 1908480
+3 4336 862 1859200
+4 4621 815 1832320
+5 8125 754 1844640
+6 11159 1135 1986600
+7 15820 1704 2278080
+8 21011 1996 2441880
+9 31356 2496 2605680
+10 38800 2998 2258200
+11 95318 3274 2424240
+12 173811 3521 2601480
+overall peak (scaled) 2605680
+sum of prices of 13 windows >= 4374
+square coefficient >= 2497/312
+PASS
