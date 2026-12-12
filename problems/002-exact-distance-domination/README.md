@@ -45,3 +45,4 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Residue flux and mixed-side necessary conditions](../../experiments/002-exact-distance-domination/boundary/residue-flux/FLUX.md): pure parallel and perpendicular four-bar boundary minima of 12 and 18 extra centers per 46 sites.
 - [Stronger unconditional lower bound](../../experiments/002-exact-distance-domination/boundary/split_stability.md): $E_n\ge\lceil(1731n+397)/393\rceil$ for $n\ge24$, so $\liminf E_n/n\ge577/131$.
 - [Best reviewed unconditional lower bound](../../experiments/002-exact-distance-domination/boundary/boundary_reserve.md): $E_n\ge\lceil(1088n-391)/192\rceil$ for $n\ge24$, and $\liminf E_n/n\ge17/3$.
+- [Reviewed five-column boundary charge](../../experiments/002-exact-distance-domination/boundary/edge_charge.md): $\liminf E_n/n\ge199/33$.

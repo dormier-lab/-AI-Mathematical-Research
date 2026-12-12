@@ -1,0 +1,10 @@
+depth zero: witness cases/minimum, diagonal cases/minimum: 23 6 2 9
+endpoint from neighbor spheres: [(6, 11), (7, 84), (8, 167), (9, 197), (10, 227), (11, 118), (12, 34), (13, 42)]
+all relaxed five-column covers: [('nonpaying A surplus', 4), ('nonpaying four-bar surplus', 8)]
+size and normal: 1 0 [(48, 11), (80, 9), (0, 7), (40, 5)]
+size and normal: 3 0 [(184, 13), (280, 11), (72, 9), (40, 7)]
+size and normal: 3 1 [(168, 11), (40, 9), (55, 7), (195, 5)]
+size and normal: 4 0 [(656, 14), (320, 12), (144, 10), (0, 8)]
+size and normal: 4 1 [(360, 11), (175, 9), (115, 7), (196, 5)]
+minimum rate and square coefficient: 48/11 199/33
+PASS

@@ -1,0 +1,5 @@
+# Exact fractional obstruction to the elementary covering LP
+
+At period $46$ with the standard bulk required from depth $3$ on, relax each of the $3\cdot46$ free center variables to $[0,1]$. Require for each target that the sum of its center variables over the actual zero or exact-Manhattan-distance-three offsets be at least one; the bulk center variables remain fixed binary values.
+
+The two exact rational inputs in the attached JSON pass every coverage constraint. Their surplus above the 12 inherited free-layer centers is $2213/256$ for inward/tangent coefficients $(1,7)$ and $1173/128$ for $(7,1)$, both strictly below 10. Consequently the direct LP and its dual, using only these per-target inequalities and interval bounds, cannot establish the sharp integer surplus, even in this width-three instance. These are **not** integer side witnesses or objections to stronger local-state potentials or valid multi-target cuts. The generator uses SciPy/HiGHS to find candidates; only the separate exact verifier is part of the proof. Run python -I -S -B verify.py to reproduce the log.

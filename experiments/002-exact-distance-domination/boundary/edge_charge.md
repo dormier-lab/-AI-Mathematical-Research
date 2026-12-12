@@ -1,6 +1,6 @@
 # A five-column charge on the physical edge
 
-**Status: UNVERIFIED candidate.** The coordinator reviewed the written argument and replayed the exact certificate byte for byte; a separate worker is checking the new geometric tariff. This strengthens
+**Status: AI-REVIEWED, not formally verified.** The coordinator replayed the exact checker. A second worker [independently reviewed the tariff](REVIEW-EDGE.md) and enumerated the five-column contact configurations without importing the original checker. This strengthens
 [the boundary reserve certificate](boundary_reserve.md), denoted by BR,
 which in turn uses [split stability](split_stability.md), denoted by ST.
 The [checker](edge_charge.py) and [output](edge_charge.log) supplement
