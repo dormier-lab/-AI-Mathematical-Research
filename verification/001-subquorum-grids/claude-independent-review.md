@@ -1,6 +1,6 @@
 # Claude's independent review of Project 001
 
-**Status: AI-REVIEWED candidate, not full formal verification.** The text below is a complete English rendering of the two reviewer messages supplied by the project owner. No narrower model build or independent execution logs came with these messages. “Logical review” here describes reasoning by a separate AI reviewer, not human verification. Computational runs and results are attributed to the reviewer; they are not new independent reruns by the archive maintainer.
+**Status: AI-REVIEWED candidate, not full formal verification.** The text below is a complete English rendering of the reviewer messages supplied by the project owner. No narrower model build or independent execution logs came with these messages. “Logical review” here describes reasoning by a separate AI reviewer, not human verification. Computational runs and results are attributed to the reviewer; they are not new independent reruns by the archive maintainer.
 
 ## First-stage report: source, reduction, transfers and even-side cases
 
@@ -15,7 +15,7 @@
 
 Assertions on tested local configurations are not by themselves a general proof. The strip conclusions use the reported all-length transfer certificates at the stated widths, not extrapolation to other widths.
 
-## Second-stage report: odd-by-odd candidate
+## Second-stage report: initial odd-by-odd review
 
 The reviewer read [the odd-by-odd component-port proof](../../proofs/001-subquorum-grids/odd-odd-component-port-proof.md) and found no error within the review's scope. In the reviewer's assessment it supports the full conjecture when combined with the other cases.
 
@@ -29,10 +29,39 @@ The reviewer read [the odd-by-odd component-port proof](../../proofs/001-subquor
 
 ### Limits of the program checks
 
-Section 4 was reviewed mainly by program, not by a derivation of each line to the same depth as the other sections. In particular this applies to transport of signs along strings in formula (5) and classification of ladder cases in the side-quota proof. The message did not give the odd-case test dimensions, test counts, scripts or run logs. It reports no detected error; it is not complete mathematical or kernel verification of those two steps.
+At this stage Section 4 was reviewed mainly by program, not by a derivation of each line to the same depth as the other sections. In particular this applies to transport of signs along strings in formula (5) and classification of ladder cases in the side-quota proof. The message did not give the odd-case test dimensions, test counts, scripts or run logs. It reports no detected error; it is not complete mathematical or kernel verification of those two steps.
 
 ### Extra observation and archive correction
 
 In tested small sizes, (1) held when uniqueness of the perfect matching was dropped. It might be an artifact of the proof route rather than a necessary hypothesis for (1), but that is explicitly a conjecture. Its test range and implementation were not supplied. It is recorded separately as an [unverified backup conjecture](../../research/001-subquorum-grids/nonunique-matching-boundary-conjecture.md).
 
 The reviewer also flagged a stale sentence in the problem README saying odd-by-odd grids were still open in this archive despite the later complete candidate. The README now distinguishes AI review of all parities from the full Lean proof still pending.
+
+
+## Final odd-by-odd report: full independent logical review
+
+The reviewer revisited every subsection of the double-odd proof and reported no mathematical error. The previously less deeply reviewed Sections 2.1 and 4 were checked line by line.
+
+- **Equation (4).** Split the vertical PT/PB incidence count according to whether $x_p$ is zero. Horizontal-boundary vertices are precisely the vertically vacant vertices whose vacant position is missing. Thus $b_H$ corrects the missing PB incidences, and quota (3) is equivalent to $|N_L-N_R|\le\sum_{x_p=0}d_v(p)-b_H$.
+- **Equation (5).** Each vertical edge on a connecting string from a ladder corner is a non-full-square edge, so horizontal vacancies alternate and the signs change by $(-1)^q$. At an endpoint string terminating in a singleton, the $q$ non-ladder vertices are internally matched except for a possible match to the initial corner. Thus $q\equiv\epsilon_p\pmod2$. In a string between two corners the resulting endpoint terms cancel. Every non-ladder vertex with $x_p\ne0$ lies on one of these strings: if both ends were singletons, the string would itself be a component without a ladder, contrary to the component hypothesis.
+- **Section 2.1.** A complete ladder has at least two perfect matchings. The uniqueness of $M$ on the endpoint graph rules out competing internal matchings and restricts the allowed external-match patterns to the cases stated in the proof.
+- **Section 4.2.** In a vertical ladder $k\le2$ gives $|J|\le k\le4-k=Q$. In a horizontal ladder of length $L\ge3$, either there is one external match at each end or all four corners are externally matched and $L=3$. In both cases $|J|\le k\le Q$. A long side on the boundary requires $L\ge4$, so the boundary correction still leaves $Q\ge k$.
+- **Other sections.** Rechecked Sections 1–3 and 5–7, including the terminal count in (7) and the three possible intersection types in Section 6. The prior assessment did not change.
+
+### Supplemental computational evidence
+
+The reviewer encoded the Section 2.1 structure, equation (5), and $|J(U)|\le Q(U)$ for each ladder as assertions.
+
+| Size range | Configurations | Ladders | Detected failures |
+| --- | ---: | ---: | ---: |
+| $19\times19$ through $25\times25$ | 60 | 1,248 | 0 |
+| $5\times5$ through $9\times11$ | 120 | 235 | 0 |
+| Total | 180 | 1,483 | 0 |
+
+The report also records earlier solver checks of (1) on configurations through $7\times7$ and adversarial searches at $19\times19$ and $21\times21$ with no counterexample. These are reported finite checks; source scripts, exact solver certificates and logs were not supplied with this message. They are separate from the logical review and do not establish the general theorem by themselves.
+
+### Presentation and formalization
+
+The three requested clarifications have been made in the manuscript: cite Section 2.2 when using the boundary restrictions in Section 4.2; note that the compass vacancy sign does not depend on the orientation assigned to an isolated square; and explain that the crossing result allows non-simple paths, with the corresponding verified Lean lemma named in the text.
+
+The reviewer identifies the outstanding Lean obligation as ComponentLaw, consisting of Claim 1 and quota (3) from the actual grid. The review does not permit assuming these premises in the final proof. It is an independent AI mathematical review, not human verification and not a Lean or platform verdict.

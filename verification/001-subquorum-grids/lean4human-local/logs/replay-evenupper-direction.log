@@ -1,0 +1,24 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+ad766711b68cae2eed0ad7a28e2816e01df8a04f83bb277da43c29edc7894696  Sahbi/ComponentDirection.lean
+990e57a819927baaabfea88e10c4a7f079ddd42e0b253280082c9bd03f4cc9e9  Sahbi/EvenUpper.lean
+05ece5efe7a2c308525ade23327c69151d1f6254af23c39308ba51178110f30f  Sahbi/RimPay.lean
+bf1c8a86f211df25d658292f887e98b3f5b8b2bc943d8719897d3e7e518d23b5  CheckComponentDirection.lean
+1be33440da92fe9c8c540c182aa67aa2a6909ce3661259ea6edb1208435b19da  CheckEvenUpper.lean
+5a8cf9e916b4db549a5a4512c9623400c5cc8958796e357e506bb16eebfa36f0  CheckRimPay.lean
+'Sahbi.Crossing.Board.rim_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.pays_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.payment_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.Crossing.Board.dichotomy {O P : Sahbi.Crossing.Point → Prop} {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point}
+  {w h : ℤ} (B : Sahbi.Crossing.Board O P M w h) (hw : 3 ≤ w) (hh : 3 ≤ h) (u : Sahbi.Crossing.Point) (hu : P u) :
+  Sahbi.Crossing.excess O P (Sahbi.Crossing.Walk P u) w h ≤ 0 ∨
+    Sahbi.Crossing.excess (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P)
+        (Sahbi.Crossing.flipSet (Sahbi.Crossing.Walk P u)) h w ≤
+      0
+'Sahbi.Crossing.Board.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.four_joint_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.boundary_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.core_le_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.upper_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.goal_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.Crossing.upper_of_even {m n : ℕ} (he : m % 2 = 0 ∨ n % 2 = 0) : Upper m n
+Sahbi.Crossing.goal_of_even {m n : ℕ} (hm : 1 ≤ m) (hn : 1 ≤ n) (he : m % 2 = 0 ∨ n % 2 = 0) : Goal m n

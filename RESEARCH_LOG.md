@@ -73,3 +73,5 @@
 - **001:** Lean-checked the edge-cancellation replacement for the sign transport in formula (5), the reduction to signed corner requests, and the full sign dichotomy for square-free components. Added the board lift/transpose and single-law assembly. The general component sign boundary budget, quota collision accounting, and common even-core theorem remain in progress.
 
 - **001:** Independently replayed the full local boundary-run lower bound and the even-tile capacity inequality using diagonal accounting. The common even-core proof still needs the routing and injection from actual starts; the full odd sign and quota proofs are being assembled.
+
+- **001:** Archived Claude's final line-by-line odd-case review and the reported supplemental checks (180 configurations, 1,483 ladders), separately from the Lean records. Made the three requested manuscript clarifications without changing the theorem or proof assumptions. Lean replay also closed the even-side branch and the concrete direction dichotomy (Claim 1). The actual side quota remains the key unfinished obligation.

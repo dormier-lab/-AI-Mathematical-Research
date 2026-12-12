@@ -1,0 +1,12 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+117977e966e31a26d05a7e30183b5f37e554d929b4f53a7f199d094815ee21d3  Sahbi/EvenCore.lean
+99c691684b0b0c349a45e9351a302b1ab9681e37c45a5ca40390346b1d91d654  Sahbi/EvenTurn.lean
+1590e5d15f948be7450be1e1c2f88577a79a507f6a7a515456a00d3f325be18b  AuditEvenCore.lean
+Sahbi.Crossing.core_le_zero {O P : Point → Prop} {M : Point → Point} {w h : ℕ} (hw : w % 2 = 0) (hh : h % 2 = 0)
+  (hc : EvenRules O P M) (ho : ∀ (a : Point), O a → a ∈ rect (↑w + 1) (↑h + 1)) : total O P ↑w ↑h ≤ 0
+'Sahbi.Crossing.core_le_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Tile.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Tile.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Tile.starts_le_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_even_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_even_goal' depends on axioms: [propext, Classical.choice, Quot.sound]
