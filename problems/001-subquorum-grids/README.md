@@ -1,0 +1,25 @@
+# 001: Sub-quorum coloring of rectangular grids
+
+**Status: OPEN** for arbitrary rectangular grids. Literature and public code checked on 2026-12-12.
+
+## Statement
+
+For integers \(m,n\ge 2\), let \(G_{m,n}=P_m\square P_n\), where \(P_m\) is the path on \(m\) vertices. Work with finite simple graphs. A sub-quorum coloring assigns colors to a subset \(S\) of vertices, using each of its \(k\) colors. For \(v\in S\), at least half the vertices in \(N_G[v]\cap S\) must have the color of \(v\); the closed neighborhood includes \(v\). In terms of same- and different-color **open** colored-neighbor counts \(a,b\), this is \(b\le a+1\). The maximum possible \(k\) is \(\psi_{sq}(G)\). Separately, \(\beta_2(G)\) is the maximum cardinality of a set inducing maximum degree at most one.
+
+[Conjecture 7.2](https://arxiv.org/html/2609.25128v4#S7) asserts \(\psi_{sq}(G_{m,n})=\beta_2(G_{m,n})=F(m,n)\), where
+\[
+A(m,n)=\lceil m/2\rceil\lceil 2n/3\rceil+\lfloor m/2\rfloor\lfloor n/3\rfloor,
+\qquad F(m,n)=\max\{A(m,n),A(n,m)\}.
+\]
+Path dimensions equal to one are outside the conjecture. Theorem 7.1 gives \(\beta_2=F\) for all positive dimensions, by complementation of a three-vertex path cover. Distinct colors on a dissociation set give \(\psi_{sq}\ge\beta_2\). The open task is the upper bound \(\psi_{sq}\le F\), or an explicit counterexample.
+
+## Verified scope of prior work
+
+- [Ma, Sahbi and Zhang, *Sub-quorum colorings of graphs*, arXiv:2609.25128v4](https://arxiv.org/abs/2609.25128v4), Definitions 2.1–2.2, Lemmas 2.3–2.4, and Theorems 3.1, 7.1, 7.3 and 7.4. The ladder proof is analytic; widths 3–11 use exact full-vector max-plus translation certificates and finite initial readouts, giving all lengths at those widths. This archive has not yet independently replayed their certificates.
+- [Jakovac and Taranenko, *On the k-path vertex cover of some graph products*, Theorem 2.1](https://doi.org/10.1016/j.disc.2012.09.010) provides the grid path-cover result underlying Theorem 7.1.
+- [Upstream grid-results index (pinned)](https://github.com/the-omega-institute/subquorum-colorings/blob/48728b42d39ab3de5de251c61da5a404ec418a69/docs/GRID_RESULTS.md). The one-direction representative-matching variants give the grid formula, while the even-by-even bound for arbitrary representative matchings uses coefficient \(5/6\) rather than \(1\) on their size. The [corridor work](https://github.com/the-omega-institute/subquorum-colorings/pull/2) is restricted, not an unrestricted reduction. The upstream dimension-independent Lean theorem concerns **hypercubes**, not arbitrary rectangular grids.
+- Searches in the primary preprint, its version history, public source repository and public research listings did not identify a complete solution of the unrestricted grid conjecture. This is a dated search outcome, not a claim that no proof exists.
+
+## Useful upper relaxation
+
+Let \(M\) be a matching, \(T\cap V(M)=\varnothing\), and every \(t\in T\) have at most one neighbor in \(S=T\cup V(M)\). The maximum of \(|T|+|M|\) is \(\Omega(G)\). Lemma 2.4 gives \(\psi_{sq}(G)\le\Omega(G)\). Consequently \(\Omega\le F\) would suffice, but \(\Omega>F\) alone does not disprove the conjecture. In particular, a representative endpoint need not satisfy the coloring rule merely because the singleton constraints hold.

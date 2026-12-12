@@ -1,0 +1,9 @@
+# Research log
+
+## 2026-12-12
+
+- Registered problem 001 against Ma, Sahbi and Zhang, arXiv:2609.25128v4, Definition 2.2 and Conjecture 7.2.
+- Verified that the dissociation number is known exactly in all dimensions, and that the cited exact grid-strip certificates extend only through width 11. The related Lean hypercube result is a different theorem.
+- Checked the [upstream archive](https://github.com/the-omega-institute/subquorum-colorings/tree/48728b42d39ab3de5de251c61da5a404ec418a69), including its directional bounds and corridor work. No reliable full proof of the unrestricted rectangular-grid conjecture was identified in the checked sources. No certificate replay is claimed here.
+- Opened separate routes for a structural upper bound and exact counterexample search. Initial proof obligations and reproduction rules are recorded in the corresponding directories.
+- First-round result: [exact representative-pair model in maximum degree four](research/001-subquorum-grids/degree-four-reduction.md), independently AI-reviewed. The endpoint-degree cap makes the edge-and-singleton search exact even on interior grid vertices. No new priority, human review, formalization, or resolution of the conjecture is claimed.
