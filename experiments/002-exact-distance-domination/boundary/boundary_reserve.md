@@ -1,6 +1,6 @@
 # Reserve an extra credit in the first three physical layers
 
-**Status: UNVERIFIED candidate.** The coordinator reviewed the written argument and reproduced the complete exact output; a separate worker is checking the new reserve rules. This strengthens the
+**Status: AI-REVIEWED, not formally verified.** The coordinator and an independent Astra worker reviewed the new reserve rules and reproduced the exact output. The [independent audit](REVIEW-RESERVE.md) also checks 473,715 actual oriented placements without evaluating the original program. This strengthens the
 [split-three/four stability argument](split_stability.md), denoted
 by ST below. It uses no condition on the interior, not even
 periodicity. Its finite checks are [boundary_reserve.py](boundary_reserve.py)

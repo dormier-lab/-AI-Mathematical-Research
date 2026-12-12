@@ -1,0 +1,23 @@
+Non-bent depth 1 without two-step chain: 0 surviving pairs
+Non-bent depth 2 without two-step chain: 10 surviving pairs
+Single-request donor with axial loss: [(6, 32), (7, 152), (8, 264), (9, 317), (10, 173), (11, 55), (12, 15)]
+Two diagonal neighbors: 8
+Three-bar (end, normal-to-bar) depths 0 0 minimum 25 required 19
+Three-bar (end, normal-to-bar) depths 0 1 minimum 24 required 17
+Three-bar (end, normal-to-bar) depths 0 2 minimum 20 required 17
+Three-bar (end, normal-to-bar) depths 0 3 minimum 17 required 17
+Three-bar (end, normal-to-bar) depths 0 4 minimum 17 required 17
+Three-bar (end, normal-to-bar) depths 1 0 minimum 22 required 19
+Three-bar (end, normal-to-bar) depths 1 1 minimum 20 required 16
+Three-bar (end, normal-to-bar) depths 1 2 minimum 17 required 13
+Three-bar (end, normal-to-bar) depths 1 3 minimum 14 required 12
+Three-bar (end, normal-to-bar) depths 1 4 minimum 12 required 12
+Three-bar (end, normal-to-bar) depths 2 0 minimum 20 required 19
+Three-bar (end, normal-to-bar) depths 2 1 minimum 17 required 16
+Three-bar (end, normal-to-bar) depths 2 2 minimum 14 required 13
+Three-bar (end, normal-to-bar) depths 3 0 minimum 19 required 19
+Three-bar (end, normal-to-bar) depths 3 1 minimum 16 required 16
+Three-bar (end, normal-to-bar) depths 3 2 minimum 13 required 13
+Rectangle counts [((1, 0), 101761), ((3, 0), 94743), ((3, 1), 94743), ((4, 0), 91234), ((4, 1), 91234)] total 473715
+Minimum slacks [((1, 0), 0), ((3, 0), 0), ((3, 1), 0), ((4, 0), 0), ((4, 1), 0)]
+PASS
