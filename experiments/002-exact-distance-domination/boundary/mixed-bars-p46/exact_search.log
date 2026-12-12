@@ -1,0 +1,3 @@
+width 0 single 1 LP 4.25
+milp 0 1 4.25 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+WITNESS [('V', 0, 21), ('V', 1, 30), ('H', 0, 7), ('H', 0, 14), ('S', 0, 39)]

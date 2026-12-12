@@ -1,0 +1,17 @@
+round 1 labels 2
+round 11 labels 4397
+round 21 labels 6568
+round 31 labels 6716
+round 41 labels 6929
+round 51 labels 7012
+round 54 labels 7012
+potential size 7012 min -4473 max 0 checked successors 11232
+depth 0 gap 0 labels 8932 delta 802 true bill 598 extra 204
+depth 0 gap 4 labels 6096 delta 902 true bill 598 extra -294
+depth 0 gap 5 labels 5808 delta 987 true bill 598 extra -209
+depth 0 gap 6 labels 5053 delta 932 true bill 598 extra -264
+depth 4 gap 0 labels 8541 delta 802 true bill 598 extra 204
+depth 4 gap 4 labels 7108 delta 840 true bill 598 extra -356
+depth 4 gap 5 labels 6621 delta 802 true bill 598 extra -394
+depth 4 gap 6 labels 5520 delta 1007 true bill 598 extra -189
+PASS: 14/23 tariffs; special one <= 6, pair <= 20.
