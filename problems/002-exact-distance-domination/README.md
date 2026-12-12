@@ -55,3 +55,5 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 
 - [Any-depth period-46 repairs with exactly one exceptional center](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/ONE.md): parallel standard tail has exact surplus 13; normal standard tail requires at least 11. Combined with the zero-exception result this excludes every saving admitting such a partition with at most one exception.
 - [Arbitrary-depth conditional test of the first five rows](../../experiments/002-exact-distance-domination/boundary/attached-interface-search/COMPACT13.md), excluding A-rich versions of the period-13 front without a depth cutoff. No conclusion is made for all B-rich variants.
+
+- [Any-depth period-46 repairs with exactly two exceptional centers](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/TWO.md): parallel tail surplus at least 10 and normal tail at least 12. Combined with the zero- and one-exception results, an improving repair must leave at least three unbarred centers in every same-period partition.

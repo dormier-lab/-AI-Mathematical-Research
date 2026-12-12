@@ -1,0 +1,21 @@
+round 1 labels 2
+round 11 labels 2904
+round 21 labels 4285
+round 31 labels 4532
+round 41 labels 4502
+round 51 labels 4563
+round 54 labels 4567
+potential size 4567 min -4473 max 0 checked successors 8388
+depth 0 labels 6110 delta 627 true bill 598 extra 29
+depth 1 labels 5893 delta 452 true bill 598 extra -146
+depth 2 labels 6490 delta 497 true bill 598 extra -101
+depth 3 labels 5906 delta 497 true bill 598 extra -101
+depth 4 labels 6988 delta 627 true bill 598 extra 29
+depth 5 labels 6736 delta 497 true bill 598 extra -101
+depth 6 labels 6681 delta 497 true bill 552 extra -55
+depth 7 labels 6505 delta 497 true bill 460 extra 37
+depth 8 labels 6255 delta 393 true bill 368 extra 25
+depth 9 labels 6453 delta 276 true bill 230 extra 46
+depth 10 labels 6533 delta 184 true bill 138 extra 46
+depth 11 labels 6543 delta 46 true bill 46 extra 0
+PASS: distinguished singleton adds at most 1 waste unit to the surcharge.
