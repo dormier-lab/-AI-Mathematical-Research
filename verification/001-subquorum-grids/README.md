@@ -21,3 +21,5 @@ Separate AI reviewers checked the degree-four reduction and the seam-averaging p
 Two independent AI reviews checked the reduction, local transitions and rectangular boundaries, unique predecessors and termination, and the joint per-tile capacity for the three stop types. The theorem is about the coloring number, not the unrestricted representative relaxation. No human review or Lean formalization is claimed.
 
 The mixed-parity boundary proof was independently checked: core routing is not assumed to be a restricted feasible configuration; its signals are proved unable to leave the core, and the actual boundary triple estimate is separate.
+
+The garbage-collection variant was reviewed for bias preservation and retention of the precise comparison window, then rebuilt and replayed for width 17. All finite bases and exact root translation passed. No proof assistant was used.
