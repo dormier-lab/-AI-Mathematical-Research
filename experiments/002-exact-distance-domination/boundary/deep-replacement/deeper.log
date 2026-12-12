@@ -1,0 +1,12 @@
+a=1 w=7 pass=1 total=36 step=36 keys=9090 peak=269024 stable=0
+a=1 w=7 pass=2 total=74 step=38 keys=9090 peak=313965 stable=0
+a=1 w=7 pass=3 total=112 step=38 keys=9090 peak=313965 stable=1
+a=7 w=7 pass=1 total=34 step=34 keys=51781 peak=228475 stable=0
+a=7 w=7 pass=2 total=72 step=38 keys=51781 peak=228475 stable=0
+a=7 w=7 pass=3 total=110 step=38 keys=51781 peak=228475 stable=1
+a=1 w=8 pass=1 total=40 step=40 keys=9121 peak=1439485 stable=0
+a=1 w=8 pass=2 total=82 step=42 keys=9121 peak=1439485 stable=0
+a=1 w=8 pass=3 total=124 step=42 keys=9121 peak=1439485 stable=1
+a=7 w=8 pass=1 total=38 step=38 keys=145749 peak=1082101 stable=0
+a=7 w=8 pass=2 total=80 step=42 keys=145749 peak=1082101 stable=0
+a=7 w=8 pass=3 total=122 step=42 keys=145749 peak=1082101 stable=1

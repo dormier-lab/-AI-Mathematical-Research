@@ -151,3 +151,5 @@ decisions. All integer minima are therefore exact.
 The checker and mathematical argument were developed by a GPT-6.3 Astra (persistent) worker, with a second separately implemented check by another GPT-6.3 Astra (persistent) worker. The coordinator's exact replay completed in 35.05 seconds and matched `side.log`. The discrete witness plumbing was separately sampled by `check_square.py` on all 46 phases in each of seven square sizes, with exact finite Manhattan checks and fixed-core agreement. Run this regression from this directory using `python -I -S -B -c 'import runpy,sys; sys.path.insert(0,"."); runpy.run_path("check_square.py",run_name="__main__")'`. This regression is not the proof for arbitrary sizes.
 
 See the [independent frontier implementation and shallow-layer extension](independent/SQUARE-SUPPLEMENT.md), including exact coefficients 24/23 and 22/23 for one and two mutable layers, and add-only coefficient 20/23.
+
+[Extension to widths seven and eight](DEEPER.md): the same sharp coefficient holds, using a separately replayed optimized exact integer checker. The shallow certificates above are unchanged.
