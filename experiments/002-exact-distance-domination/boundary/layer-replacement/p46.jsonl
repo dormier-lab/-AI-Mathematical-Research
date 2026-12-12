@@ -1,0 +1,14 @@
+{"a": 1, "b": 7, "w": 1, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 7, "b": 1, "w": 1, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 1, "b": 7, "w": 2, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 7, "b": 1, "w": 2, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 1, "b": 7, "w": 3, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 7, "b": 1, "w": 3, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 1, "b": 7, "w": 4, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 7, "b": 1, "w": 4, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 1, "b": 7, "w": 5, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 7, "b": 1, "w": 5, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 1, "b": 7, "w": 6, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 7, "b": 1, "w": 6, "p": 46, "wall_limit_s": 12, "status": 2, "nextra": null, "selected": [], "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"}
+{"a": 1, "b": 7, "w": 8, "p": 46, "wall_limit_s": 12, "status": 1, "nextra": null, "selected": [], "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"}
+{"a": 7, "b": 1, "w": 8, "p": 46, "wall_limit_s": 12, "status": 1, "nextra": null, "selected": [], "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"}

@@ -1,0 +1,4 @@
+w=1, (a,b)=(1,7): 15 positive weights; weight 15; surplus 11
+w=1, (a,b)=(7,1): 17 positive weights; weight 17; surplus 13
+w=2, (a,b)=(1,7): 31 positive weights; weight 109/6; surplus 61/6
+w=2, (a,b)=(7,1): 18 positive weights; weight 18; surplus 10
