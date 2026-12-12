@@ -1,5 +1,7 @@
 # Submission materials and licensing checkpoint
 
+**Historical preparation snapshot.** For current authorization, check [STATE](../../problems/001-subquorum-grids/STATE.md) and the [submission draft](../../proofs/001-subquorum-grids/lean-submission/PR-DRAFT.md). Do not apply a historical status as a current gate.
+
 **Draft only. No license grant or PR authorization has been made.** Check the exact submission diff and current upstream rules before release.
 
 | Source | Current use | Submission treatment |

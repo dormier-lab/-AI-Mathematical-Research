@@ -1,6 +1,6 @@
 # Research routes for problem 001
 
-**Status: OPEN.**
+**Historical research routes.** For current status and resumption read the [project state](../../problems/001-subquorum-grids/STATE.md) and [handoff](../../problems/001-subquorum-grids/HANDOFF.md).
 
 - **Proof route:** seek an upper bound via local charging, strip potentials, or structural reductions; state exactly whether it applies to the actual colorings or the representative-pair relaxation.
 - **Falsification route:** search for an explicit coloring beating the formula just beyond the published strip range. The endpoint constraints must be checked before interpreting a witness from a relaxation.

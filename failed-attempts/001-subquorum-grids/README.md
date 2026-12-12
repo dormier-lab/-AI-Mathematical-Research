@@ -13,3 +13,8 @@ Audit control: in a 3×3 grid, take no singletons and match (2,2)–(1,2), (2,1)
 ## Paying the omitted L using its sites alone
 
 **Status: INVALID as a proposed local inequality.** The [7×7 fixture](../../research/001-subquorum-grids/odd-odd-boundary-notes.md) is feasible and has boundary L difference 5 against target 3. Its interior supplies substantial negative difference, so it only refutes the L-only inequality.
+
+## Untested strengthening and unreplayed strip
+
+- **UNVERIFIED hypothesis:** removing uniqueness of the perfect matching is a [backup strengthening](../../research/001-subquorum-grids/nonunique-matching-boundary-conjecture.md), not a claim established by small-size computations and not used as a shortcut in the accepted Lean theorem.
+- **UNVERIFIED scope:** [width 19](../../experiments/001-subquorum-grids/width-19-candidate.md) is not part of the independently verified width 12–18 ladder of certificates and is irrelevant to the dependency chain of the frozen exact theorem.

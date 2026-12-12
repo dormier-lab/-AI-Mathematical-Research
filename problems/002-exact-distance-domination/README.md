@@ -8,6 +8,8 @@ $$
 $$
 Proposition 2.2 proves the limit equals the infimum of finite square ratios, by stacking square blocks and selecting leftover boundary vertices. Theorem 3.7 proves $\gamma_{=3}(G_n)\ge (n-8)^2/12$ for $n\ge9$, hence $\delta_3\ge1/12$. Theorem 4.7 proves $\delta_3\le2/23$ and the finite bound $n^2-r^2+\lfloor 2r^2/23\rfloor$ with $r=\max(n-6,0)$.
 
+For the current sharp boundary question and strongest verified scope, start with [STATE](STATE.md) and [HANDOFF](HANDOFF.md). The historical stages below are not current status.
+
 ## Known proof ingredients
 
 - **Lower bound:** each center covers at most 13 sites. Count excess coverage $E$. Each overcovered site of multiplicity $c$ contributes $c-1\ge c/2$; the authors redistribute center credits to force $E\ge |D|-O(n)$. To reach the conjectured lower bound by this framework would require the stronger $E\ge 3|D|/2-O(n)$ (or an equivalent incidence deficit).
@@ -34,7 +36,7 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Exact boundary replacement obstruction to depth six](../../experiments/002-exact-distance-domination/boundary/deep-replacement/README.md): the fixed-bulk restricted square has first-order boundary coefficient $20/23$, even with arbitrary nonperiodic replacements.
 - [Extension of the fixed-core obstruction to depth eight](../../experiments/002-exact-distance-domination/boundary/deep-replacement/DEEPER.md): exact integer transfer and a full replay in both orientations.
 - [Improved finite-square bound from ten-by-ten corner repair](../../experiments/002-exact-distance-domination/boundary/ten-corners/TEN.md): $\gamma_{=3}(G_n)\le\lfloor(2n^2+20n-67)/23\rfloor$ for $n\ge24$.
-- [Best archived finite-square upper bound](../../experiments/002-exact-distance-domination/boundary/twenty-corners/TWENTY.md): subtractive constant 90 for every $n\ge24$, including the separate 82-center certificate for $n=27$.
+- [Earlier finite-square upper bound](../../experiments/002-exact-distance-domination/boundary/twenty-corners/TWENTY.md): subtractive constant 90 for every $n\ge24$, including the separate 82-center certificate for $n=27$.
 - [Depth-nine fixed-core theorem](../../experiments/002-exact-distance-domination/boundary/deep-replacement/independent/WIDTH-9.md): exact certificate with unrestricted nonperiodic replacements outside the prescribed interior.
 - [Six-layer collar transplantation](../../proofs/002-exact-distance-domination/six-layer-collar.md): with the collar fixed, optimizing or fixing the interior gives the same finite optimum. The assertion remains conditional on that collar being present.
 - [24-by-24 corner certificate](../../experiments/002-exact-distance-domination/boundary/twentyfour-corners/TWENTYFOUR.md): uniform $E_n\le20n-101$ for $n\ge24$.
@@ -73,7 +75,7 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 
 - [With six or seven exceptions at period 46 and a parallel tail](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/VSEVEN.md), the sharp arbitrary-depth surpluses are 10 and 11, respectively. A parallel-tail improvement needs at least eight exceptions in every same-period four-bar partition; for either orientation the verified minimum number needed is at least six.
 
-- [Further same-period four-bar results at period 46](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/EXTRA.md): V8=12; H6=12, H8=10, H9=11. The V9 and H7 classes have exact alternatives 9 or 13 and are still open. No unrestricted counterexample is claimed.
+- [Further same-period four-bar results at period 46](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/EXTRA.md): V8=12; H6=12, H8=10, H9=11. At this stage V9 and H7 were unresolved; the later consolidated table below closes both at 13. No unrestricted counterexample is claimed.
 
 - [Every exact period-46 price with zero through nine singleton groups](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/TABLE.md) is now known for both tail orientations. The remaining H7 and V9 cases both cost exactly 13. Arbitrary restrictions have not been removed: an improving period-46 repair must leave at least ten singleton groups in every same-period four-bar partition.
 

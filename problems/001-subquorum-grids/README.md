@@ -1,6 +1,6 @@
 # 001: Sub-quorum coloring of rectangular grids
 
-**Status: AI-REVIEWED candidate, all parity cases; full Lean verification pending.** No resolution or priority claim. Literature and public code checked on 2026-12-12.
+**Current status: see [STATE](STATE.md) and [HANDOFF](HANDOFF.md).** The frozen Lean theorem is FORMALIZED and passed the official fork precheck. Upstream submission remains blocked; no resolution announcement or priority claim. The analytic draft is separately AI-REVIEWED.
 
 ## Statement
 
@@ -11,7 +11,7 @@ $
 A(m,n)=\lceil m/2\rceil\lceil 2n/3\rceil+\lfloor m/2\rfloor\lfloor n/3\rfloor,
 \qquad F(m,n)=\max\{A(m,n),A(n,m)\}.
 $
-A side length of one is outside the paper’s Conjecture 7.2 but is included in the frozen Lean4Human target. Theorem 7.1 gives $\beta_2=F$ for all positive dimensions, by complementation of a three-vertex path cover. Distinct colors on a dissociation set give $\psi_{sq}\ge\beta_2$. The remaining verification task is the full two-dimensional upper bound in Lean; the one-dimensional cases have already passed local Lean checks.
+A side length of one is outside the paper’s Conjecture 7.2 but is included in the frozen Lean4Human target. Theorem 7.1 gives $\beta_2=F$ for all positive dimensions, by complementation of a three-vertex path cover. Distinct colors on a dissociation set give $\psi_{sq}\ge\beta_2$. Both the two-dimensional upper bound and the one-dimensional cases are covered by the [exact Lean package](../../proofs/001-subquorum-grids/lean-submission/README.md).
 
 ## Verified scope of prior work
 
@@ -39,5 +39,5 @@ Let $M$ be a matching, $T\cap V(M)=\varnothing$, and every $t\in T$ have at most
 
 - [Width 18](../../proofs/001-subquorum-grids/strip-width-17.md#width-18-with-the-same-verifier) now has a replayed certificate even for the unrestricted representative relaxation. [Square-free matched support](../../proofs/001-subquorum-grids/odd-odd-squarefree.md) gives a conditional analytic result for double-odd rectangles.
 
-- [Complete candidate](../../proofs/001-subquorum-grids/full-candidate.md): analytic arguments for all parities, including the [component-port proof for the double-odd case](../../proofs/001-subquorum-grids/odd-odd-component-port-proof.md), independently AI-reviewed. Human verification and the complete formal proof remain outstanding. See the [independent Claude review](../../verification/001-subquorum-grids/claude-independent-review.md) for the distinction between logical review and computational tests. Historical search statements above refer to results outside this project, not to this candidate.
+- [Complete candidate](../../proofs/001-subquorum-grids/full-candidate.md): analytic arguments for all parities, including the [component-port proof for the double-odd case](../../proofs/001-subquorum-grids/odd-odd-component-port-proof.md), independently AI-reviewed. No human verification is claimed. The exact formal proof is archived separately and uses [documented proof changes](../../proofs/001-subquorum-grids/lean-submission/PROOF-CHANGES.md). See the [independent Claude review](../../verification/001-subquorum-grids/claude-independent-review.md) for the distinction between logical review and computational tests. Historical search statements above refer to results outside this project, not to this candidate.
 \n

@@ -1,6 +1,6 @@
 # Conjecture 7.2: complete AI-reviewed candidate
 
-**Status: AI-REVIEWED candidate.** The arguments below cover all quantifiers of the original conjecture and received separate independent AI proof reviews. They have not been human-verified or formalized in Lean. This is a research manuscript under review, not a resolution announcement or a claim of priority.
+**Status: AI-REVIEWED candidate.** The arguments below cover all quantifiers of the original conjecture and received separate independent AI proof reviews. This exact written route has not been human-verified or transcribed lemma-for-lemma into Lean. The equivalent frozen target is [formally verified](lean-submission/README.md) using [documented refinements](lean-submission/PROOF-CHANGES.md). This is a research manuscript under review, not a resolution announcement or a claim of priority.
 
 For $m,n\ge2$, the proposed theorem is
 $$

@@ -1,5 +1,7 @@
 # Lean4Human submission readiness
 
+**Historical preparation snapshot.** For current authorization, check [STATE](../../problems/001-subquorum-grids/STATE.md) and the [submission draft](../../proofs/001-subquorum-grids/lean-submission/PR-DRAFT.md). Do not apply a historical status as a current gate.
+
 **Status: IN PROGRESS; no platform receipt and no submission.** The maintainer must approve the actual PR, byline, AI disclosure and licensing terms before it is opened. Do not edit the third-party target, open issues, push a public fork branch or trigger external contribution workflows during local preparation without the applicable authorization.
 
 ## Frozen target and correspondence

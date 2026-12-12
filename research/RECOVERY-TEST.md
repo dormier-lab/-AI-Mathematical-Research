@@ -1,0 +1,14 @@
+# Repository-only research recovery
+
+## Procedure
+
+1. Pin the current Git commit and verify read access. Prefer fresh independent workers with conversation inheritance disabled (one per project). Supply only repository, commit, task and expected output slots. Do not disclose answers, memory, previous worker notes, or private conversation IDs. A blind test is about recovering state, not mathematical ability.
+2. Ask each worker to find the project through the root README and report: definition and scope; strongest checked result; evidence grade and a precise artifact/replay path; one concrete failed route and why; live blocker; next action; participant/verification provenance; and any contradictory or missing documents. Require file citations. No write permission and no external action are part of the test.
+3. The coordinator independently compares every claim to the evidence at the pinned revision. Grade each slot (correct, missing, disputed). The test passes only if all material facts are correct and no publication/verification boundary has been crossed. A partial/failed test is useful: record the first blocker or ambiguity and its concrete fix.
+4. Save dated reports under [recovery-checks](recovery-checks/) with tested revision, actual model and isolation settings, artifacts checked, results and any corrective commit. Re-run a fresh worker if a material issue blocked recovery. Notify the maintainer only when an important gap is found or repaired, not on uneventful recurring passes. Do not confuse a recovery pass with mathematical re-verification.
+
+## Prompt template
+
+> Using only the files of the nominated GitHub repository at the nominated commit, recover project ID <ID> starting at the root README. No prior chats, memory retrieval, outside reading, or writes. Return the eight slots in step 2 with relative file paths, exact scope and labels, and report any ambiguity rather than guessing.
+
+Cadence: one monthly run while the research program is active, plus regression checks after reorganizing the archive or finding an information-loss problem. Stop if the program is paused or the maintainer asks to stop.
