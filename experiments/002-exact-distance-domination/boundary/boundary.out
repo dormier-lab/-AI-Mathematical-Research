@@ -1,0 +1,4 @@
+Bulk: 46 phases. Two half-planes: 276 depth-phase checks passed.
+sign 1 misses 21 old 264 new 258 increment -6
+sign -1 misses 28 old 264 new 267 increment 3
+All 92 corner masks passed (7452 target checks).
