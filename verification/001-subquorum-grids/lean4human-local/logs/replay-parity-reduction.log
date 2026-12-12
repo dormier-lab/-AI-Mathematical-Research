@@ -1,0 +1,39 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+fc1338f1f3d5bbd62d3ba5719554cfab26ebca61295b247912ea05da5ac5db14  Sahbi/Assembly.lean
+ef62a7e77864f9526759b9c9d658814503e94d7e81682b459ccf195cfc2bf216  Sahbi/EvenLift.lean
+5f4f9f7b1ddd34ea7af208a20b563340d315de8ce3dcdef40104947f7c48972a  Sahbi/EvenReduction.lean
+0fabcad835e8d457a24b4e8a83be4352d7637782e473819fc1ebde62f04020d4  Sahbi/EvenRules.lean
+55acc8f64f1c626a8e2ba0439389aa98293387dd517f5bb1c50a016154978281  CheckAssembly.lean
+93e42afda65e9e491b545f53125cb5f4af7a95dba4d2a9c89c50cdb778648603  CheckEvenReduction.lean
+'Sahbi.Crossing.core_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.EvenRules.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.grid_even_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.grid_core_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.cap_missing_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.cap_missing_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.upper_of_even_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Sahbi.Crossing.EvenCoreLaw : Prop :=
+∀ {O P : Point → Prop} {M : Point → Point} {w h : ℕ},
+  w % 2 = 0 → h % 2 = 0 → EvenRules O P M → (∀ (a : Point), O a → a ∈ rect (↑w + 1) (↑h + 1)) → total O P ↑w ↑h ≤ 0
+Sahbi.Crossing.upper_of_even_core (hcore : EvenCoreLaw) {m n : ℕ} (he : m % 2 = 0 ∨ n % 2 = 0) : Upper m n
+def Sahbi.Assembly.OddComponents : Prop :=
+∀ (m n : ℕ),
+  3 ≤ m →
+    3 ≤ n →
+      m % 2 = 1 →
+        n % 2 = 1 →
+          ∀ (S : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n),
+            Sahbi.controlled Sahbi.Adj S → Sahbi.uniquePerfect Sahbi.Adj S M → Sahbi.Crossing.ComponentLaw S
+def Sahbi.Assembly.EvenUpper : Prop :=
+∀ (m n : ℕ), 2 ≤ m → 2 ≤ n → m % 2 = 0 ∨ n % 2 = 0 → Sahbi.Upper m n
+def Sahbi.Assembly.EvenEvenUpper : Prop :=
+∀ (m n : ℕ), 2 ≤ m → 2 ≤ n → m % 2 = 0 → n % 2 = 0 → Sahbi.Upper m n
+def Sahbi.Assembly.MixedUpper : Prop :=
+∀ (m n : ℕ), 2 ≤ m → 2 ≤ n → m % 2 ≠ n % 2 → Sahbi.Upper m n
+frozen_of_obligations (hodd : Sahbi.Assembly.OddComponents) (heven : Sahbi.Assembly.EvenUpper) : wishpool_target_prop
+frozen_of_split (hodd : Sahbi.Assembly.OddComponents) (hee : Sahbi.Assembly.EvenEvenUpper)
+  (hmix : Sahbi.Assembly.MixedUpper) : wishpool_target_prop
+'Sahbi.Assembly.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Assembly.even_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozen_of_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozen_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]

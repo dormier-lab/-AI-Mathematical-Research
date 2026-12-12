@@ -62,3 +62,10 @@ Build `Strips` after `Ends`, `PacketAssembly` after `Incidences`, and `OddReduct
 ## Exact equivalence with the two-dimensional upper bound
 
 `Converse` shows how a normalized occupied set with a perfect matching realizes a surjective partial coloring. The external driver `AuditConverse.lean` proves that the unchanged `wishpool_target_prop` is equivalent to `Sahbi.Upper m n` for every pair of dimensions at least two. This isolates the whole remaining proof as an ordinary combinatorial upper bound, not a sufficient strengthening with an unknown converse. Build after `Count` and compile `AuditConverse.lean` off the submission path, with `Bridge`, `Target` and `Converse` available. The independently replayed axiom list is standard. No full upper bound or official verification is claimed.
+
+## Parity reduction and common even-core statement
+
+- `EvenRules` and `EvenLift` express the actual full-grid matching and occupied-degree rules on integer coordinates, with space outside the full rectangle unoccupied. `EvenReduction` proves that one common even-core law suffices for every case with at least one even side. In particular it uses the real matching on the full board and a signed line estimate on the true peripheral line; the proof does not treat the restricted core matching as perfect.
+- `Assembly` reduces the exact frozen target to the concrete odd component hypotheses and the even upper bounds. The external `CheckAssembly` driver checks both the two-branch version and its parity-split variant against the frozen target, including the one-dimensional and single-point cases.
+
+These are dependency-reusing local replays on Lean 4.35.0. Build `EvenRules`, `EvenLift`, and `EvenReduction` in order after the checked `LiftGrid` and `OddReduction` modules. Build `Assembly` after `OddReduction`. Run the external drivers `CheckEvenReduction` and `CheckAssembly`; see [the recorded log](logs/replay-parity-reduction.log). The remaining common even-core estimate and concrete odd component inequalities are not established by this checkpoint.

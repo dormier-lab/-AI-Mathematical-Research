@@ -67,3 +67,5 @@
 - **001:** Opened [Lean4Human research claim #2](https://github.com/lean4human/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/issues/2) and posted the scope statement. This public coordination issue records the outstanding proof obligations; it is not a proof PR, a Mathesis verification receipt, or acceptance of the submission license.
 
 - **001:** Archived the owner's complete two Claude review messages in English, distinguishing logical review, finite checks, all-length strip certificates, and replay claims. Updated the problem dossier to show all parities as AI-reviewed candidates. The proposed boundary inequality without matching uniqueness is explicitly unverified and is not a main-proof premise.
+
+- **001:** Replayed and archived the common even-core reduction (both mixed orientations and the double-even case) and the exact frozen parity assembly. The proof obligations are now concrete odd component inequalities and the common even-core estimate. No official proof check was executed.
