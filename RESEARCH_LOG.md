@@ -59,3 +59,5 @@
 
 - **001:** Compiled and independently replayed the two-way equivalence of the frozen target with the ordinary two-dimensional normalized-grid upper bound. This is a reduction, not a solution of that upper bound.
 - **002:** Saved an unverified exploratory side-weight certificate for the next boundary review.
+
+- **002:** Independently replayed the residue-dependent square upper construction. Its numerator improves to `2n^2+20n-54` for every `n>=5` and to `2n^2+20n-58` for `n>=24`. Exhaustive enumeration proves the all-size constant 54 is sharp **for those fixed coefficients**, from `gamma(6x6)=6`.
