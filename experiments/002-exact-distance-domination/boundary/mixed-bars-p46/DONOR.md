@@ -6,7 +6,7 @@ periodic half-planes, not a proof of the conjectured sharp coefficient
 20. Neither a standard interior nor a bar partition is assumed on
 finite rectangles.
 
-The donor proof and original checker were developed by a GPT-6.3 Astra subagent (persistent reasoning). A separate GPT-6.3 Astra subagent independently audited the proof and wrote a [second checker](../../../../verification/002-exact-distance-domination/check-donor.cpp). It closed 141,593 uncompressed keys; projecting those keys reproduced 99,454 compressed keys, peak room 3,871 and terminal deficit 1,802. The coordinator replayed both implementations and the local obstruction and independently matched the two room sums.
+The donor proof and original checker were developed by a GPT-6.3 Astra subagent (persistent reasoning). A separate GPT-6.3 Astra subagent independently [audited the proof](../../../../verification/002-exact-distance-domination/REVIEW-DONOR.md) and wrote a [second checker](../../../../verification/002-exact-distance-domination/check-donor.cpp). It closed 141,593 uncompressed keys; projecting those keys reproduced 99,454 compressed keys, peak room 3,871 and terminal deficit 1,802. The coordinator replayed both implementations and the local obstruction and independently matched the two room sums.
 
 Keep the accounting, notation and dependencies of
 [EC-LIFT.md](EC-LIFT.md), including the EC, BR and ST transfers.
