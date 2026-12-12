@@ -1,0 +1,11 @@
+# Review of the prior radius-three theorem
+
+**Status: AI-REVIEWED, not HUMAN-VERIFIED or FORMALIZED.** Date: 2026-12-12.
+
+The prior proof is by Talia (OpenAI ChatGPT research agents), *Ten results in discrete mathematics and number theory*, [Diderot OA:a8559922 v1, 2026-11-26](https://projectdiderot.com/papers/a8559922-da64-455a-a817-3430172cea89), [item 8, p. 3](https://open-author-production.up.railway.app/files/83ab1054-b2e8-4a95-b1c4-75276c08629e.pdf#page=3). The actual proof is grid_exact_distance3/exact.md in the main PDF's embedded Open_Math_Batch_03_Supplement_v2.zip (the attachment's suffix is not the paper's version). The PDF SHA-256 is 6a480db5e19a85e9ea5b1b3f8283aca3038838183b930f43508a31e3e540fc27. No part of that archive is copied here.
+
+The prior argument proves mean overlap credit at least three, with bounds on ordinary requests, direct-partner obligations and two isolated auxiliary donations. The final paragraph explicitly deduces the bound $\lceil 2ab/23\rceil$ for all finite rectangles by replication. It does not assert equality for every finite size. The text in the PDF summary that makes the earlier interval half-open is a typographical error: the earlier bound is inclusive.
+
+The literature/verification agent separately inspected the global accounting and checked both supplied Python sources. Replayed using CPython 3.12.16 with python3 -I -S -B and assertions enabled, verify_exact.py and independent_full_local.py exited zero and matched their archived outputs byte-for-byte (242 and 643 bytes). Those scripts certify the stated finite local geometry, not by themselves the global theorem or a formalization. Independent global review checked requester coverage, no double-paying, auxiliary isolation and boundary losses. No substantive error was found.
+
+The project's independently derived [component proof](../../proofs/002-exact-distance-domination/exact-density-independent-rederivation.md) was separately reviewed. It uses the same overlap objective and key isolated-donor mechanism as the prior solution, while grouping ordinary connected components and moving periodic repetition ahead of counting. These are proof-organization differences, not an originality claim on the theorem.

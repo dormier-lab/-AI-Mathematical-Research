@@ -31,3 +31,7 @@
 ## 2026-12-12: project 001 formalization track
 
 - Started the separate [Lean4Human readiness audit](verification/001-subquorum-grids/lean4human-readiness.md); exact target and version are pinned. Added a [path boundary proof](proofs/001-subquorum-grids/positive-dimensions-completion.md) for positive sides equal to one. Local Lean work is ongoing. No fork, PR, public resolution announcement or official verification receipt.
+
+## 2026-12-12: problem 002 prior theorem audit
+
+- Located Talia's 2026-11-26 proof of the exact density and all-finite-rectangle lower bound. Archived [review and independent local replay evidence](verification/002-exact-distance-domination/prior-proof-review.md), the [independent component rederivation](proofs/002-exact-distance-domination/exact-density-independent-rederivation.md), and two reading levels. No original solution claimed. The independent lower agent reports start around 10:08:10 UTC and first candidate at 10:10:44 UTC; subsequent detailed writing and independent review were separate. All four initial research agents used GPT-6.3 Astra (persistent). Tools and scope are identified in the proof and verification records.
