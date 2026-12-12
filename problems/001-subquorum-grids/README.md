@@ -1,6 +1,6 @@
 # 001: Sub-quorum coloring of rectangular grids
 
-**Status: AI-REVIEWED candidate for arbitrary rectangular grids; no resolution announcement.** Literature and public code checked on 2026-12-12.
+**Status: AI-REVIEWED candidate, all parity cases; full Lean verification pending.** No resolution or priority claim. Literature and public code checked on 2026-12-12.
 
 ## Statement
 
@@ -11,7 +11,7 @@ $
 A(m,n)=\lceil m/2\rceil\lceil 2n/3\rceil+\lfloor m/2\rfloor\lfloor n/3\rfloor,
 \qquad F(m,n)=\max\{A(m,n),A(n,m)\}.
 $
-Path dimensions equal to one are outside the conjecture. Theorem 7.1 gives $\beta_2=F$ for all positive dimensions, by complementation of a three-vertex path cover. Distinct colors on a dissociation set give $\psi_{sq}\ge\beta_2$. The open task is the upper bound $\psi_{sq}\le F$, or an explicit counterexample.
+A side length of one is outside the paper’s Conjecture 7.2 but is included in the frozen Lean4Human target. Theorem 7.1 gives $\beta_2=F$ for all positive dimensions, by complementation of a three-vertex path cover. Distinct colors on a dissociation set give $\psi_{sq}\ge\beta_2$. The remaining verification task is the full two-dimensional upper bound in Lean; the one-dimensional cases have already passed local Lean checks.
 
 ## Verified scope of prior work
 
@@ -33,10 +33,11 @@ Let $M$ be a matching, $T\cap V(M)=\varnothing$, and every $t\in T$ have at most
 
 - [Both dimensions even](../../proofs/001-subquorum-grids/even-even-signal-routing.md): AI-reviewed analytic proof for the original coloring number using saturated endpoints and a charging argument. This is not a bound for unrestricted $\Omega$.
 
-- [Exactly one side even](../../proofs/001-subquorum-grids/one-even-dimension.md): independently AI-reviewed extension by blocking signals from entering a removed true boundary and bounding its triples. Together the analytic results cover at least one even dimension. General odd-by-odd rectangles remain open in this archive.
+- [Exactly one side even](../../proofs/001-subquorum-grids/one-even-dimension.md): independently AI-reviewed extension by blocking signals from entering a removed true boundary and bounding its triples. The two even-side arguments and the later odd-by-odd argument constitute the full analytic candidate.
 
-- [Width 17, all lengths](../../proofs/001-subquorum-grids/strip-width-17.md): independently audited and replayed compact decision-diagram certificate. Given the analytic even-side proof, the outstanding family is both dimensions odd and both at least 19.
+- [Width 17, all lengths](../../proofs/001-subquorum-grids/strip-width-17.md): independently audited and replayed compact decision-diagram certificate. This finite-width verification is separate from the all-dimensions analytic candidate.
 
 - [Width 18](../../proofs/001-subquorum-grids/strip-width-17.md#width-18-with-the-same-verifier) now has a replayed certificate even for the unrestricted representative relaxation. [Square-free matched support](../../proofs/001-subquorum-grids/odd-odd-squarefree.md) gives a conditional analytic result for double-odd rectangles.
 
-- [Complete candidate](../../proofs/001-subquorum-grids/full-candidate.md): analytic arguments for all parities, including the [component-port proof for the double-odd case](../../proofs/001-subquorum-grids/odd-odd-component-port-proof.md), independently AI-reviewed. Human and formal review remain outstanding. Historical search statements above refer to results outside this project, not to this candidate.
+- [Complete candidate](../../proofs/001-subquorum-grids/full-candidate.md): analytic arguments for all parities, including the [component-port proof for the double-odd case](../../proofs/001-subquorum-grids/odd-odd-component-port-proof.md), independently AI-reviewed. Human verification and the complete formal proof remain outstanding. See the [independent Claude review](../../verification/001-subquorum-grids/claude-independent-review.md) for the distinction between logical review and computational tests. Historical search statements above refer to results outside this project, not to this candidate.
+\n

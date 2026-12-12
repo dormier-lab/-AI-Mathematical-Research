@@ -65,3 +65,5 @@
 - **001:** Archived an explicitly unverified local route to the outstanding component-budget inequalities. It cancels contributions on non-square edges without tracing whole strings and treats the exceptional length-three strip by joining its endpoint budgets. This is a candidate route for verification, not new Lean coverage.
 
 - **001:** Opened [Lean4Human research claim #2](https://github.com/lean4human/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/issues/2) and posted the scope statement. This public coordination issue records the outstanding proof obligations; it is not a proof PR, a Mathesis verification receipt, or acceptance of the submission license.
+
+- **001:** Archived the owner's complete two Claude review messages in English, distinguishing logical review, finite checks, all-length strip certificates, and replay claims. Updated the problem dossier to show all parities as AI-reviewed candidates. The proposed boundary inequality without matching uniqueness is explicitly unverified and is not a main-proof premise.
