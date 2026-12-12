@@ -1,0 +1,32 @@
+Sahbi.unique_patch {V I : Type} {R : V → V → Prop} {A : Finset V} {M : V → V} (h : Sahbi.uniquePerfect R A M)
+  {f : I → V} (hi : Function.Injective f) (hp : ∀ (i : I), Sahbi.endpoint R A (f i))
+  (hc : ∀ (i : I), M (f i) ∈ Set.range f) {g : I → I} (hinv : Function.Involutive g) (he : ∀ (i : I), R (f i) (f (g i)))
+  (i : I) : M (f i) = f (g i)
+Sahbi.Rungs.external_exists {V I : Type} {R : V → V → Prop} {A : Finset V} {M : V → V} (L : Sahbi.Rungs R A I)
+  (hm : Sahbi.uniquePerfect R A M) {i j : I} (hne : i ≠ j) (hij : L.rail i j) (hs : ∀ {x y : V}, R x y → R y x) :
+  ∃ q, L.outside M q
+Sahbi.Rungs.second_external {V I : Type} {R : V → V → Prop} {A : Finset V} {W : V → Prop} {M : V → V}
+  (L : Sahbi.Rungs R A I) [Fintype I] (hm : Sahbi.perfect R A M) (hb : Sahbi.bipartition R W) {q : Bool × I}
+  (hq : L.outside M q) : ∃ t, L.outside M t ∧ (W (L.pt t) ↔ ¬W (L.pt q))
+Sahbi.Rungs.must_escape_off {V I : Type} {R : V → V → Prop} {A : Finset V} {W : V → Prop} {M : V → V}
+  (L : Sahbi.Rungs R A I) [Fintype I] (hm : Sahbi.uniquePerfect R A M) (hb : Sahbi.bipartition R W)
+  (hs : ∀ {x y : V}, R x y → R y x) {a : I} (hp : L.railOff fun i => i ≠ a) : ∃ q, L.outside M q ∧ q.2 ≠ a
+Sahbi.Rungs.classify_ends {V I : Type} {R : V → V → Prop} {A : Finset V} {W : V → Prop} {M : V → V}
+  (L : Sahbi.Rungs R A I) [Fintype I] (hm : Sahbi.uniquePerfect R A M) (hb : Sahbi.bipartition R W)
+  (hs : ∀ {x y : V}, R x y → R y x) {a b : I} (hab : a ≠ b) (ha : L.railOff fun i => i ≠ a)
+  (hb' : L.railOff fun i => i ≠ b) (hcorner : ∀ (q : Bool × I), L.outside M q → q.2 = a ∨ q.2 = b) :
+  (∀ (x : Bool), L.outside M (x, a) ∧ L.outside M (x, b)) ∨
+    ∃ x y,
+      L.outside M (x, a) ∧
+        L.outside M (y, b) ∧
+          (∀ (q : Bool × I), L.outside M q → q = (x, a) ∨ q = (y, b)) ∧ (W (L.pt (x, a)) ↔ ¬W (L.pt (y, b)))
+Sahbi.Rungs.interior_excludes_four {V I : Type} {R : V → V → Prop} {A : Finset V} {M : V → V} (L : Sahbi.Rungs R A I)
+  (hm : Sahbi.uniquePerfect R A M) (hs : ∀ {x y : V}, R x y → R y x) {a b : I} (hi : L.railOff fun i => i ≠ a ∧ i ≠ b)
+  (hcorner : ∀ (q : Bool × I), L.outside M q → q.2 = a ∨ q.2 = b) :
+  ¬∀ (x : Bool), L.outside M (x, a) ∧ L.outside M (x, b)
+'Sahbi.unique_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.external_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.second_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.must_escape_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.classify_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Rungs.interior_excludes_four' depends on axioms: [propext, Classical.choice, Quot.sound]

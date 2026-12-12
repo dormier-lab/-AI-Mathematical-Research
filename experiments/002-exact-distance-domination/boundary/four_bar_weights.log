@@ -1,0 +1,7 @@
+Python 3.12.16
+rectangles: 121; each side in [20,30]
+singleton: placements=75625, minimum slack=0, tight=18532
+horizontal: placements=66550, minimum slack=0, tight=3050
+vertical: placements=66550, minimum slack=0, tight=3050
+PASS
+cc7b99c36614fc93038ac35f537eac4ae4cc232fa066bf3346faf2df90193747  four_bar_weights.py

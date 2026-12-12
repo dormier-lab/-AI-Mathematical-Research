@@ -28,3 +28,6 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 
 - [Positive linear boundary cost](../../experiments/002-exact-distance-domination/boundary/boundary_lower.md). For squares the error above $2n^2/23$ is of order $n$, not merely bounded above by a linear term.
 - [Planar path-neighborhood rigidity](../../proofs/002-exact-distance-domination/planar-path-rigidity.md), for ordinary Manhattan neighborhoods of all radii and bar lengths at least three, extending the geometric part of the periodic equality proof.
+
+- [Strengthened four-bar boundary certificate](../../experiments/002-exact-distance-domination/boundary/four_bar_weights.md), giving a square lower bound of $\lceil(2n^2+3n+8)/23\rceil$ for $n\ge20$.
+- [Classification of the translation-invariant minimal-density laws](../../proofs/002-exact-distance-domination/invariant-minimizers.md).

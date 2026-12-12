@@ -42,3 +42,11 @@ For the whole replay, place an unchanged copy of upstream `Target.lean` from the
 The principal gap between these compiled modules is the grid-specific proof that the normalized components furnish those supplies (ladder structure, quota and separateness). The even-dimension upper bounds are not yet formalized. None of these checkpoints claims the full target or platform verification.
 
 For the latest replay, in the same pinned environment build the modules in order: `Model Reduction Lower Degrees Paths Matching Count Local Crossing PortGeometry PortCut Closing`, then build the unchanged `Target.lean`. Run the eight external check drivers `Audit AuditMatching AuditLocal Bridge CheckCrossing CheckPortGeometry CheckPortCut CheckClosing`. See [complete clean-directory log](logs/replay-round1.log) for all checks and source hashes. Audit drivers are intentionally outside the proposed submission file set.
+
+## Additional concrete-grid checkpoint
+
+- `Incidences`: creates the finite partition by endpoint reachability and proves the real vertical-pair incidence identity, including top and bottom subtraction. Horizontal accounting follows by swapping coordinates.
+- `LiftGrid`: embeds the frozen grid type into integer coordinates and proves exact agreement of adjacency, membership, line sums and objective scores.
+- `Ladder` and `Ends`: with an abstract straight sequence of rungs and the specified corner hypotheses, uniqueness forces external matching and gives the matching cases at the two ends. These lemmas do not themselves prove that all concrete maximal square chains meet those hypotheses.
+
+Build `Incidences` and `LiftGrid` after `PortCut` (the latter also imports `Local`), and `Ladder` and `Ends` after `Local` in that order. The three external drivers are `CheckIncidences`, `CheckLiftGrid` and `AuditLadder`. All replayed successfully; the unresolved work is concrete ladder and vacancy geometry, directional quotas and active-support disjointness, packeting the supplies, and the even-dimension upper bounds.

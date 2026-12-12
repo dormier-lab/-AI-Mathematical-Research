@@ -1,0 +1,71 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+db6438460c899e7b3601051e5bf16974ff52c1897927e52e0f7a68da88558d0a  Sahbi/Ladder.lean
+653718804ba321c4a5aa5ab5c652f0af727dc993ab76862ad8ba26f5887f0d0b  Sahbi/Incidences.lean
+f92145156aa7785eed498308e40f9dd2f783dcf12319dde75aefd75be6d81930  Sahbi/LiftGrid.lean
+'Sahbi.unique_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Sahbi.Crossing.Blocks (P : Sahbi.Crossing.Point → Prop) (ι : Type) : Type
+number of parameters: 2
+fields:
+  Sahbi.Crossing.Blocks.keys : Finset ι
+  Sahbi.Crossing.Blocks.mem : ι → Sahbi.Crossing.Point → Prop
+  Sahbi.Crossing.Blocks.sub : ∀ i ∈ self.keys, ∀ (z : Sahbi.Crossing.Point), self.mem i z → P z
+  Sahbi.Crossing.Blocks.cover : ∀ (z : Sahbi.Crossing.Point), P z → ∃ i ∈ self.keys, self.mem i z
+  Sahbi.Crossing.Blocks.unique : ∀ i ∈ self.keys,
+      ∀ j ∈ self.keys, ∀ (z : Sahbi.Crossing.Point), self.mem i z → self.mem j z → i = j
+  Sahbi.Crossing.Blocks.path : ∀ i ∈ self.keys,
+      ∀ (u v : Sahbi.Crossing.Point), self.mem i u → self.mem i v → Sahbi.Crossing.Walk (self.mem i) u v
+constructor:
+  Sahbi.Crossing.Blocks.mk {P : Sahbi.Crossing.Point → Prop} {ι : Type} (keys : Finset ι)
+    (mem : ι → Sahbi.Crossing.Point → Prop) (sub : ∀ i ∈ keys, ∀ (z : Sahbi.Crossing.Point), mem i z → P z)
+    (cover : ∀ (z : Sahbi.Crossing.Point), P z → ∃ i ∈ keys, mem i z)
+    (unique : ∀ i ∈ keys, ∀ j ∈ keys, ∀ (z : Sahbi.Crossing.Point), mem i z → mem j z → i = j)
+    (path : ∀ i ∈ keys, ∀ (u v : Sahbi.Crossing.Point), mem i u → mem i v → Sahbi.Crossing.Walk (mem i) u v) :
+    Sahbi.Crossing.Blocks P ι
+def Sahbi.Crossing.incidence : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → Sahbi.Crossing.Point → ℤ :=
+fun O P K u =>
+  (if K u then Sahbi.Crossing.tally O P (Sahbi.Crossing.north u) else 0) +
+    if K (Sahbi.Crossing.north u) then Sahbi.Crossing.tally O P u else 0
+def Sahbi.Crossing.excess : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → ℤ :=
+fun O P K w h => ∑ z ∈ Sahbi.Crossing.pairs w h, Sahbi.Crossing.incidence O P K z
+Sahbi.Crossing.components (P : Sahbi.Crossing.Point → Prop) (s : Finset Sahbi.Crossing.Point)
+  (bound : ∀ (z : Sahbi.Crossing.Point), P z → z ∈ s) : Sahbi.Crossing.Blocks P (Sahbi.Crossing.Point → Prop)
+Sahbi.Crossing.incidence_identity {ι : Type} {O P : Sahbi.Crossing.Point → Prop} {h : ℤ} (C : Sahbi.Crossing.Blocks P ι)
+  (ho : ∀ (z : Sahbi.Crossing.Point), P z → O z) (w : ℤ) (hh : 1 ≤ h) :
+  2 * Sahbi.Crossing.total O P w h - Sahbi.Crossing.line O P w 0 - Sahbi.Crossing.line O P w (h - 1) =
+    2 * ↑(Finset.filter (Sahbi.Crossing.TT O P) (Sahbi.Crossing.pairs w h)).card -
+        2 * ↑(Finset.filter (Sahbi.Crossing.BB O) (Sahbi.Crossing.pairs w h)).card +
+      ∑ i ∈ C.keys, Sahbi.Crossing.excess O P (C.mem i) w h
+'Sahbi.Crossing.components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.flip_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.incidence_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Sahbi.Crossing.coord : {m n : ℕ} → Sahbi.Grid m n → Sahbi.Crossing.Point :=
+fun {m n} v => (↑↑v.2, ↑↑v.1)
+def Sahbi.Crossing.liftSet : {m n : ℕ} → Finset (Sahbi.Grid m n) → Sahbi.Crossing.Point → Prop :=
+fun {m n} S z => ∃ v ∈ S, Sahbi.Crossing.coord v = z
+def Sahbi.Crossing.liftEnds : {m n : ℕ} → Finset (Sahbi.Grid m n) → Sahbi.Crossing.Point → Prop :=
+fun {m n} S z => ∃ v, Sahbi.endpoint Sahbi.Adj S v ∧ Sahbi.Crossing.coord v = z
+Sahbi.Crossing.coord_step {m n : ℕ} {u v : Sahbi.Grid m n} :
+  Sahbi.Crossing.Step (Sahbi.Crossing.coord u) (Sahbi.Crossing.coord v) ↔ Sahbi.Adj u v
+Sahbi.Crossing.lift_single_restrict {m n : ℕ} {S : Finset (Sahbi.Grid m n)} (hc : Sahbi.controlled Sahbi.Adj S)
+  (z : Sahbi.Crossing.Point) :
+  Sahbi.Crossing.Single (Sahbi.Crossing.liftSet S) (Sahbi.Crossing.liftEnds S) z →
+    ∀ (u v : Sahbi.Crossing.Point),
+      Sahbi.Crossing.liftSet S u →
+        Sahbi.Crossing.liftSet S v → Sahbi.Crossing.Step z u → Sahbi.Crossing.Step z v → u = v
+Sahbi.Crossing.total_score {m n : ℕ} (S : Finset (Sahbi.Grid m n)) :
+  Sahbi.Crossing.total (Sahbi.Crossing.liftSet S) (Sahbi.Crossing.liftEnds S) ↑n ↑m =
+    ↑S.card + ↑(Sahbi.singles Sahbi.Adj S).card - ↑m * ↑n
+Sahbi.Crossing.line_row {m n : ℕ} (S : Finset (Sahbi.Grid m n)) (i : Fin m) :
+  Sahbi.Crossing.line (Sahbi.Crossing.liftSet S) (Sahbi.Crossing.liftEnds S) ↑n ↑↑i = ∑ j, Sahbi.site S (i, j)
+Sahbi.Crossing.line_col {m n : ℕ} (S : Finset (Sahbi.Grid m n)) (j : Fin n) :
+  Sahbi.Crossing.line (Sahbi.Crossing.flipSet (Sahbi.Crossing.liftSet S))
+      (Sahbi.Crossing.flipSet (Sahbi.Crossing.liftEnds S)) ↑m ↑↑j =
+    ∑ i, Sahbi.site S (i, j)
+'Sahbi.Crossing.coord_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.gridBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.lift_single_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.total_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.line_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.line_col' depends on axioms: [propext, Classical.choice, Quot.sound]

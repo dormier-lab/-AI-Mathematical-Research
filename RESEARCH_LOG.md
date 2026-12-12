@@ -51,3 +51,6 @@
 
 - **001:** Round 1 clean Lean replay: normalized unique perfect matching and exact objective; real grid triple bounds and odd-dimensional closing arithmetic; packet quotas to a boundary alternative by a reachability cut. The remaining connection is the normalized grid's ladder and supply estimates. Even-dimensional upper bounds still need Lean work. No official validation or external submission.
 - **002:** Archived the reproducible negative search of oblique periods and the optimization discovery inputs for side and corner repair. The negative search is not used as a proof of the known density or the new bounds.
+
+- **001:** Local Lean replay of concrete integer-grid lift, component incidence counts, and abstract rung endpoint matching cases. The construction of directional packet supplies from the concrete structure is not yet a Lean theorem.
+- **002:** A stronger, independently replayed weighting certificate and finite stability give a square lower bound of ceil((2n²+3n+8)/23) for n≥20. The invariant-law classification follows from period approximation, mass transport, and the rigid bar tiling result. More quantitative local phase decomposition is saved separately as UNVERIFIED.
