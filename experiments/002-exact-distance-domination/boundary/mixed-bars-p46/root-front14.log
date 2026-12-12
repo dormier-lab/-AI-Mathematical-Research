@@ -1,0 +1,3 @@
+targets 126 placements 720 cap 16 nodes 20464 branches 1805534 NO COVER
+unconstrained local optimum 17 at 46 lower bound 56
+PASS
