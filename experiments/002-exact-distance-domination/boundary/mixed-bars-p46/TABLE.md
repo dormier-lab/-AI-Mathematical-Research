@@ -73,3 +73,5 @@ parameter in that search is $d_0$, not $w$. No numerical result
 is needed for the attainment argument.
 
 For a parallel tail with exactly three singleton groups, [the next exact price](THREE.md) is 11. The corresponding [normal-tail exact price](HTHREE.md) is 13.
+
+For a normal tail with four singleton groups, [the sharp price](HFOUR.md) is 10; the four-singleton parallel-tail case is not settled by these notes.

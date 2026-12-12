@@ -1,0 +1,6 @@
+width 0 single 4 LP infeasible
+width 1 single 4 LP infeasible
+width 2 single 4 LP infeasible
+width 3 single 4 LP 4.0
+milp 3 4 6.999999999996491 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+WITNESS [('V', 0, 21), ('V', 1, 13), ('V', 1, 30), ('H', 0, 0), ('H', 0, 7), ('H', 1, 39), ('S', 0, 39), ('S', 3, 32), ('S', 4, 32), ('S', 5, 32)]

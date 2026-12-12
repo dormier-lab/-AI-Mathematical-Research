@@ -64,3 +64,5 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 
 - [With exactly three exceptions at period 46](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/HTHREE.md), the sharp arbitrary-depth surplus is 11 for the parallel tail and 13 for the normal tail. No period-46 improvement can admit a same-period four-bar partition leaving fewer than four singleton groups.
 - [Return by depth 17 with an outer period-11 subcover](../../experiments/002-exact-distance-domination/boundary/front11.md) cannot save centers in either orientation, regardless of extra centers. Deeper returns remain open.
+
+- [With four exceptions at period 46 and a normal tail](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/HFOUR.md) the sharp arbitrary-depth surplus is 10. The corresponding parallel-tail class remains open.
