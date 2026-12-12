@@ -69,3 +69,5 @@
 - **001:** Archived the owner's complete two Claude review messages in English, distinguishing logical review, finite checks, all-length strip certificates, and replay claims. Updated the problem dossier to show all parities as AI-reviewed candidates. The proposed boundary inequality without matching uniqueness is explicitly unverified and is not a main-proof premise.
 
 - **001:** Replayed and archived the common even-core reduction (both mixed orientations and the double-even case) and the exact frozen parity assembly. The proof obligations are now concrete odd component inequalities and the common even-core estimate. No official proof check was executed.
+
+- **001:** Lean-checked the edge-cancellation replacement for the sign transport in formula (5), the reduction to signed corner requests, and the full sign dichotomy for square-free components. Added the board lift/transpose and single-law assembly. The general component sign boundary budget, quota collision accounting, and common even-core theorem remain in progress.

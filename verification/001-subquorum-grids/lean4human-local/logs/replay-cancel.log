@@ -1,0 +1,25 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+d457607487fd258333bc68806cd06d27945c48e8ea3d9deda5355cf7aa4799af  Sahbi/CornerRequest.lean
+9d27853bb98b9dc40d08fe6f92ddd63f965f6d47ccb0808d431742576d7982ca  Sahbi/NoFour.lean
+581d2defa0832653d78c10c81ed23199557b6e38e0378ea4147ec3be09eb3457  Sahbi/SignedCorner.lean
+8c16276efb883c03c0b93c4d8d1a2ac6d3b8b1df1e6f8ae874f2418944ce8e38  AuditCancellation.lean
+f4ed0194f0ea6f482bf6457702a02b004ff092af1d273236abe520cdb4f134cc  CheckNoFour.lean
+Sahbi.Crossing.Board.signed_identity {O P K : Sahbi.Crossing.Point → Prop}
+  {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point} {w h : ℤ} (B : Sahbi.Crossing.Board O P M w h)
+  (kn : ∀ (z : Sahbi.Crossing.Point), K z → ∀ (u : Sahbi.Crossing.Point), P u → Sahbi.Crossing.Step z u → K u) :
+  ∑ z ∈ Sahbi.Crossing.mass K w h, Sahbi.Crossing.signedTotal O P z =
+    ∑ z ∈ Sahbi.Crossing.mass K w h, Sahbi.Crossing.cornerValue O P M z
+Sahbi.Crossing.Board.corner_or_zero {O P : Sahbi.Crossing.Point → Prop}
+  {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point} {w h : ℤ} {z : Sahbi.Crossing.Point}
+  (B : Sahbi.Crossing.Board O P M w h) (hz : P z) :
+  Sahbi.Crossing.cornerValue O P M z = 0 ∨
+    ∃ v, Sahbi.Crossing.CornerRequest O P M (Sahbi.Crossing.cornerValue O P M z) z v
+Sahbi.Crossing.Board.corner_bounds {O P : Sahbi.Crossing.Point → Prop} {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point}
+  {w h : ℤ} {z : Sahbi.Crossing.Point} (B : Sahbi.Crossing.Board O P M w h) (hz : P z) :
+  Sahbi.Crossing.cornerValue O P M z ≤ Sahbi.Crossing.bit (∃ v, Sahbi.Crossing.CornerRequest O P M 1 z v) ∧
+    -Sahbi.Crossing.cornerValue O P M z ≤ Sahbi.Crossing.bit (∃ v, Sahbi.Crossing.CornerRequest O P M (-1) z v)
+'Sahbi.Crossing.Board.signed_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.corner_or_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.corner_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.no_four_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.no_four_straight' depends on axioms: [propext, Classical.choice, Quot.sound]

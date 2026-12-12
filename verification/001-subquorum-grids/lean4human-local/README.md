@@ -69,3 +69,11 @@ Build `Strips` after `Ends`, `PacketAssembly` after `Incidences`, and `OddReduct
 - `Assembly` reduces the exact frozen target to the concrete odd component hypotheses and the even upper bounds. The external `CheckAssembly` driver checks both the two-branch version and its parity-split variant against the frozen target, including the one-dimensional and single-point cases.
 
 These are dependency-reusing local replays on Lean 4.35.0. Build `EvenRules`, `EvenLift`, and `EvenReduction` in order after the checked `LiftGrid` and `OddReduction` modules. Build `Assembly` after `OddReduction`. Run the external drivers `CheckEvenReduction` and `CheckAssembly`; see [the recorded log](logs/replay-parity-reduction.log). The remaining common even-core estimate and concrete odd component inequalities are not established by this checkpoint.
+
+## Signed string replacement and ordinary-grid accounting
+
+`Board`, `BoardTransfer` and `BoardClose` identify the real normalized grid, including unique perfect matching and coordinate transposition, with the integer-lattice accounting model. `all_of_laws` now requires only the sign dichotomy `DirectionLaw`, a one-direction quota `PortLaw` (the other follows by transposition), and `EvenCoreLaw`. No closed proof of these three laws is implied.
+
+`Cancellation` independently checks a replacement for the handwritten formula (5): weighted contributions on bare vertical edges cancel in opposite orientations, reducing the actual component sum of signed vertical deficits to corner contributions. `SignedCorner` proves that every such contribution is zero or represented by its signed corner request. Completing the comparison with the quota's available budget, including local collisions, is a distinct step.
+
+`SiteCounts`, `ReverseFlux`, `CoreDegree`, `JointExcess`, `FourCore` and `NoFour` give the exact combined surplus identity and the sign dichotomy for square-free components. For components meeting a full square, the remaining sign argument needs a boundary-to-core budget comparison. The logs for [board accounting](logs/replay-board.log) and [cancellation](logs/replay-cancel.log) preserve independently replayed declarations and axiom lists.

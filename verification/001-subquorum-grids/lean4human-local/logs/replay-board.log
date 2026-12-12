@@ -1,0 +1,76 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+cfe23d96510c61cf7a592b99763cda63e93b47bfc3e191f16a2b87926ba01cdc  Sahbi/Board.lean
+02f99f80b3cbd91e379f5983b60b97e1ac00220b32d70bd852e43e55871d944a  Sahbi/BoardClose.lean
+07fe22db2a726870f6137642a6dd96ea9a38623fb63480934215e73b5ea650bb  Sahbi/BoardTransfer.lean
+a7571425fb4c1b5f670e9b806b62b4c84fc89f132a1349de147c49e1e8974c6d  Sahbi/Cancellation.lean
+1ac599956a8295497a03892b8aea8ab4326aaae4781a17529e7fde40d32351b9  Sahbi/CoreDegree.lean
+1f1dc0b168a27f03fb17e7bf381744c6eead32298bb080ec733f86d668f3be51  Sahbi/FourCore.lean
+cc879772eaf661a0e846f48ba675b069f77fdbbacbc815b68986f4f557acb798  Sahbi/JointExcess.lean
+883d80c59915707d0fe211aa6680ae52f4cf3691275a40403199c9cea912d965  Sahbi/ReverseFlux.lean
+7d2ac053a89e4c20da98bf02e11a7cba4bb42ef8d03c1b6e0d3f2c08573e2af2  Sahbi/SiteCounts.lean
+63f0d2c49e18dc925da47f113d969a2344cafbdc829729e45b19bcdf19665f48  CheckBoardClose.lean
+060025c32ec0a742dc30b0dee4c1dfdd8e2b231d23ccf0fc815f6c0c86ea2a5d  CheckBoardTransfer.lean
+06afa3990b61093bbdcbacedb814ee7c6ec8a72ba8855362a8f22bfc6269bd3e  CheckCancellation.lean
+e9d5c41a33ff56e6c7347dc61e52dc0ab750ab242077c5f21c0e0f96aa2657aa  CheckCoreDegree.lean
+e47ce45987df93c018ef56a2b7206fcdc9c67583c0466721abc20a6d29998357  CheckFourCore.lean
+cf395edb0b7a0106fc7a20d188cadedbf1119f3fe50c2b83ac2987508b2386d1  CheckJointExcess.lean
+e187e1c16ebd198eeec387dabb4c4e97511e1c642170d3a7597a8d9e10e0ce4b  CheckReverseFlux.lean
+eee34b05b2986257f4c06a01e08d3124e4ee8536c721292439b4303d50f18f09  CheckSiteCounts.lean
+'Sahbi.Crossing.excess_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.step_dirs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.reverse_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.reverse_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.degree_core_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.closer_to_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.joint_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.joint_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.flip_excess_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.four_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.exclusive_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.Crossing.Board.signed_identity {O P K : Sahbi.Crossing.Point → Prop}
+  {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point} {w h : ℤ} (B : Sahbi.Crossing.Board O P M w h)
+  (kn : ∀ (z : Sahbi.Crossing.Point), K z → ∀ (u : Sahbi.Crossing.Point), P u → Sahbi.Crossing.Step z u → K u) :
+  ∑ z ∈ Sahbi.Crossing.mass K w h, Sahbi.Crossing.signedTotal O P z =
+    ∑ z ∈ Sahbi.Crossing.mass K w h, Sahbi.Crossing.cornerValue O P M z
+'Sahbi.Crossing.Board.signed_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.Crossing.Board.flip {O P : Sahbi.Crossing.Point → Prop} {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point}
+  {w h : ℤ} (B : Sahbi.Crossing.Board O P M w h) :
+  Sahbi.Crossing.Board (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P) (fun z => Prod.swap (M (Prod.swap z))) h w
+Sahbi.Crossing.liftMate_apply {m n : ℕ} (F : Sahbi.Grid m n → Sahbi.Grid m n) (u : Sahbi.Grid m n) :
+  Sahbi.Crossing.liftMate F (Sahbi.Crossing.coord u) = Sahbi.Crossing.coord (F u)
+Sahbi.Crossing.board_lift {m n : ℕ} {S : Finset (Sahbi.Grid m n)} {F : Sahbi.Grid m n → Sahbi.Grid m n}
+  (hc : Sahbi.controlled Sahbi.Adj S) (hu : Sahbi.uniquePerfect Sahbi.Adj S F) :
+  Sahbi.Crossing.Board (Sahbi.Crossing.liftSet S) (Sahbi.Crossing.liftEnds S) (Sahbi.Crossing.liftMate F) ↑n ↑m
+'Sahbi.Crossing.Board.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.liftMate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.board_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Sahbi.Assembly.DirectionLaw : Prop :=
+∀ {O P : Sahbi.Crossing.Point → Prop} {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point} {w h : ℤ},
+  Sahbi.Crossing.Board O P M w h →
+    3 ≤ w →
+      3 ≤ h →
+        ∀ (u : Sahbi.Crossing.Point),
+          P u →
+            Sahbi.Crossing.excess O P (Sahbi.Crossing.Walk P u) w h ≤ 0 ∨
+              Sahbi.Crossing.excess (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet P)
+                  (Sahbi.Crossing.flipSet (Sahbi.Crossing.Walk P u)) h w ≤
+                0
+def Sahbi.Assembly.PortLaw : Prop :=
+∀ {O P : Sahbi.Crossing.Point → Prop} {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point} {w h : ℤ},
+  Sahbi.Crossing.Board O P M w h →
+    3 ≤ w → 3 ≤ h → ∀ (u : Sahbi.Crossing.Point), P u → Sahbi.Crossing.Quota O P (Sahbi.Crossing.Walk P u) w h
+def Sahbi.Crossing.EvenCoreLaw : Prop :=
+∀ {O P : Sahbi.Crossing.Point → Prop} {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point} {w h : ℕ},
+  w % 2 = 0 →
+    h % 2 = 0 →
+      Sahbi.Crossing.EvenRules O P M →
+        (∀ (a : Sahbi.Crossing.Point), O a → a ∈ Sahbi.Crossing.rect (↑w + 1) (↑h + 1)) →
+          Sahbi.Crossing.total O P ↑w ↑h ≤ 0
+Sahbi.Assembly.all_of_laws (hd : Sahbi.Assembly.DirectionLaw) (hq : Sahbi.Assembly.PortLaw)
+  (he : Sahbi.Crossing.EvenCoreLaw) (m n : ℕ) : 1 ≤ m → 1 ≤ n → Sahbi.Goal m n
+'Sahbi.Assembly.flip_walk' depends on axioms: [propext, Quot.sound]
+'Sahbi.Assembly.budgets_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Assembly.odd_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Assembly.all_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
