@@ -39,3 +39,6 @@
 - **001:** Archived a locally kernel-checked unit-lattice crossing lemma (Lean 4.35.0), with replay and axiom report. This is an auxiliary result, not a proof of the frozen target or an official submission.
 
 - **002:** Sparse four-depth side repairs and exact corner masks give `floor((2mn + 10(m+n) - 3)/23)` when both dimensions are at least 18. The integer certificate and finite-to-general argument are archived. This improves the known boundary construction, not the already established asymptotic density.
+
+- **001:** Independently replayed the degree-four color reduction, degree-two color-to-dissociation conversion, and constructive lower bounds on the pinned Lean and Mathlib. Their bridge to the frozen target and the upper bounds remain in progress.
+- **002:** Independently reviewed periodic equality classification: equality forces straight four-bar footprints to partition the lattice, and the geometric local rules force the original lattice pattern up to translation and a square-grid symmetry. No classification of all sets with merely asymptotic optimal density is claimed.

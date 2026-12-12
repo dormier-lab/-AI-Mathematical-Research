@@ -14,3 +14,13 @@ lean CheckCrossing.lean
 Both were replayed independently with success. The only dependencies reported by the separate check driver are `propext`, `Classical.choice` and `Quot.sound`. The output is preserved in `CheckCrossing.log`. The driver and log are not proposed submission files.
 
 The construction of crossing walks from ports, exclusion of the two kinds of meeting, and connections to the frozen target remain separate obligations.
+
+## Color reduction and constructive lower bounds
+
+The following modules were separately replayed successfully with Lean 4.35.0 and Mathlib at commit `56a005855ea17e0b0958f73ec801ae140b0a1679`:
+
+- `Sahbi.reduction` reduces a surjective partial coloring of a symmetric loopless graph of maximum degree four to a support where each color class is a singleton or an edge whose two endpoints have occupied degree three.
+- `Sahbi.degree_two` sends every feasible color count to a dissociation size on symmetric loopless graphs of maximum degree two.
+- `Sahbi.bound_diss` and `Sahbi.bound_colors` prove the two-direction periodic lower bounds for the auxiliary grid model.
+
+Compile `Model`, `Reduction` and `Lower`, in that order, using the same `lean -o Modules/Sahbi/<Name>.olean Modules/Sahbi/<Name>.lean` command with the pinned Mathlib package paths also on `LEAN_PATH`, then run `lean Audit.lean`. The axiom report contains only the same three standard dependencies. These modules use an auxiliary formulation; they do not yet prove the locked target or all upper bounds.

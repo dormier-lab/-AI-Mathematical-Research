@@ -1,0 +1,19 @@
+Sat Dec 12 10:18:35 UTC 2026
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+c411ff468d56fec2a8310b1352a1d6e94ae58fc2c0e4a99a31d264e4df5c68da  Audit.lean
+Sahbi.reduction {V : Type} {k : ℕ} {R : V → V → Prop} (hir : ∀ (v : V), ¬R v v) (hsym : ∀ {x y : V}, R x y → R y x)
+  (hd : Sahbi.DegBound R 4) (h : k ∈ Sahbi.Colors R) : ∃ T c, Sahbi.reduced R T c
+Sahbi.reduced {V : Type} {k : ℕ} (R : V → V → Prop) (A : Finset V) (c : V → Fin k) : Prop
+Sahbi.degree_two {V : Type} {k : ℕ} {R : V → V → Prop} (hir : ∀ (v : V), ¬R v v) (hsym : ∀ {x y : V}, R x y → R y x)
+  (hd : Sahbi.DegBound R 2) (h : k ∈ Sahbi.Colors R) : k ∈ Sahbi.Diss R
+Sahbi.bound_diss (m n : ℕ) : Sahbi.bound m n ∈ Sahbi.Diss Sahbi.Adj
+Sahbi.bound_colors {m n : ℕ} (hm : 1 ≤ m) (hn : 1 ≤ n) : Sahbi.bound m n ∈ Sahbi.Colors Sahbi.Adj
+'Sahbi.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.bound_diss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.bound_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.613s
+user	0m1.703s
+sys	0m0.815s
+Sat Dec 12 10:18:38 UTC 2026
