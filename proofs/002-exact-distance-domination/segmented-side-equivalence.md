@@ -1,6 +1,6 @@
 # Reducing the coefficient-20 question to periodic side replacements
 
-**Status: UNVERIFIED by independent review.** This is an analytic equivalence, not a resolution of the coefficient. It uses the project's finite stability inequality, the earlier bounded-range credit transfer, and the geometric rigidity theorem for arbitrary bar tilings.
+**Status: AI-REVIEWED, not formally verified.** An independent GPT-6.3 Astra worker checked the compactness, flux and extraction arguments; another worker supplied a [second derivation](segmented-side-finite-transfer.md) with finite-transfer accounting. This is an analytic equivalence, not a resolution of the coefficient. It uses the project's finite stability inequality, the earlier bounded-range credit transfer, and the geometric rigidity theorem for arbitrary bar tilings.
 
 For the optimal square count put $E_n=23\gamma_{=3}(G_n)-2n^2$. A better side means an exact-distance-three half-plane cover that agrees with a phase of the standard bulk at depths at least some fixed integer $w$, is periodic along the side with period $p\in46\mathbb N$, and has $K<(4w+10)p/46$ centers in the first $w$ layers per period. Either orientation relative to the bulk is allowed. Then
 \[
@@ -25,7 +25,7 @@ Choose $R$ large compared with 46 and the finite radii of the flux rule below. T
 
 ## 2. Interior accounting with zero straight-boundary flux
 
-Extend $D$ outside its square by selecting all exterior sites, giving a full-plane cover. On that cover write $m(x)$ for the multiplicity of the **center** footprints, not groups. For each lattice pair put $A(u,x)=1$ when $u$ is selected, $x$ is covered by $u$, and $m(x)\ge2$, and zero otherwise. For selected $u$ put $h(u)=\sum_x A(u,x)$. Define
+Extend $D$ outside its square by selecting all exterior sites, giving a full-plane cover $D^+$. On $D^+$ write $m(x)$ for the multiplicity of the **center** footprints, not groups. For each lattice pair put $A(u,x)=1$ when $u$ is selected, $x$ is covered by $u$, and $m(x)\ge2$, and zero otherwise. For selected $u$ put $h(u)=\sum_x A(u,x)$. Define
 \[
  b(u,x)=2\,1_{\{u\text{ selected and }x\in T(u)\}}-A(u,x).
 \]
