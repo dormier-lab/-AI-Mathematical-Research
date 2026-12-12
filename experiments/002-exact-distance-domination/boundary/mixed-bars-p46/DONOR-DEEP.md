@@ -5,7 +5,7 @@ finite-rectangle estimate, not the conjectured sharp coefficient 20.
 It strengthens the numerical bound of [DONOR.md](DONOR.md) with
 the **same** donor rule; do not add the two estimates.
 
-A GPT-6.3 Astra subagent (persistent reasoning) developed the staged certificate. A separate GPT-6.3 Astra subagent reviewed the proof and wrote an [independent 24-column checker](../../../../verification/002-exact-distance-domination/check-donor-deep.cpp). The coordinator reran both checkers and independently matched the terminal deficit and the two cached-room moments.
+A GPT-6.3 Astra subagent (persistent reasoning) developed the staged certificate. A separate GPT-6.3 Astra subagent [reviewed the proof](../../../../verification/002-exact-distance-domination/REVIEW-DONOR-DEEP.md) and wrote an [independent 24-column checker](../../../../verification/002-exact-distance-domination/check-donor-deep.cpp). The coordinator reran both checkers and independently matched the terminal deficit and the two cached-room moments.
 
 For an exact-distance-three dominating set of $M$ centers on any
 $m\times n$ rectangle with $m,n\ge28$, define $G=23M-2mn$ and
