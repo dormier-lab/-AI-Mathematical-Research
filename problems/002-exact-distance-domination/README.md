@@ -68,3 +68,5 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [With four exceptions at period 46 and a normal tail](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/HFOUR.md) the sharp arbitrary-depth surplus is 10. The corresponding parallel-tail class remains open.
 
 - [With four exceptions at period 46 and a parallel tail](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/VFOUR.md), the sharp arbitrary-depth surplus is 12. No repair admitting a same-period four-bar partition with at most four singleton groups can strictly improve the benchmark.
+
+- [With five exceptions at period 46](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/VFIVE.md), the sharp arbitrary-depth surplus is 13 for a parallel tail and 11 for a normal tail. No arrangement admitting a same-period four-bar partition with at most five singleton groups can strictly improve 10.

@@ -1,0 +1,13 @@
+V 0 outside 18 roles 23 total 1764
+V 1 outside 10 roles 23 total 980
+V 2 outside 4 roles 23 total 392
+H 0 outside 9 roles 20 total 882
+H 1 outside 4 roles 20 total 392
+H 2 outside 1 roles 20 total 98
+S 0 outside 5 roles 20 total 490
+S 1 outside 3 roles 20 total 294
+S 2 outside 1 roles 20 total 98
+targets 126 placements 720 cap 131 nodes 207233 branches 9191280 NO COVER
+witness ('V', 3, 3) ('V', 0, 10) ('V', 0, -4) ('V', 7, 9) ('V', 7, -3) ('V', 4, 16) ('S', 10, 5) ('S', 10, 4)
+local tariff optimum 132 at 46 lower bound 62
+PASS

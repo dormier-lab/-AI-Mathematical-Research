@@ -1,0 +1,6 @@
+g 16 budget 29 single 5 nodes 1422584 branches 18868217 surgeries 64 NO CANONICAL COVER
+g 24 budget 48 single 3 nodes 253757167 branches 3891423093 surgeries 72298 NO CANONICAL COVER
+g 31 budget 49 single 2 nodes 95706843 branches 1577910600 surgeries 9271 NO CANONICAL COVER
+g 40 budget 49 single 1 nodes 15977602 branches 277351058 surgeries 119 NO CANONICAL COVER
+g 45 budget 49 single 0 nodes 1295271 branches 17054190 surgeries 115 NO CANONICAL COVER
+PASS
