@@ -36,3 +36,5 @@ Let $M$ be a matching, $T\cap V(M)=\varnothing$, and every $t\in T$ have at most
 - [Exactly one side even](../../proofs/001-subquorum-grids/one-even-dimension.md): independently AI-reviewed extension by blocking signals from entering a removed true boundary and bounding its triples. Together the analytic results cover at least one even dimension. General odd-by-odd rectangles remain open in this archive.
 
 - [Width 17, all lengths](../../proofs/001-subquorum-grids/strip-width-17.md): independently audited and replayed compact decision-diagram certificate. Given the analytic even-side proof, the outstanding family is both dimensions odd and both at least 19.
+
+- [Width 18](../../proofs/001-subquorum-grids/strip-width-17.md#width-18-with-the-same-verifier) now has a replayed certificate even for the unrestricted representative relaxation. [Square-free matched support](../../proofs/001-subquorum-grids/odd-odd-squarefree.md) gives a conditional analytic result for double-odd rectangles.

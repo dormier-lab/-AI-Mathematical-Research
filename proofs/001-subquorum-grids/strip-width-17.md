@@ -18,3 +18,7 @@ Reproduce with GCC 14.2.0 on a 64-bit machine:
     ./strip-verifier-gc 17 48
 
 [Source](../../experiments/001-subquorum-grids/strip-verifier-gc.cpp) SHA-256: 0905c9882421bfae257fee54cadb27e6cd26eb00e72e703d8e017ad8b22a282f. [Full stdout](../../experiments/001-subquorum-grids/logs/gc-17.txt) SHA-256: f4f1998983ed842cc8dbea41898ab5b093732ae78603bd87ce104edc64f3ea54. The full conjecture remains open for both dimensions odd and both at least 19.
+
+## Width 18 with the same verifier
+
+The same audited source, used unchanged, passes at width 18 with base 24, period 2 and doubled increment 36. It checks readouts through length 26 and exact translation on functions with 8,849,926,360 reachable frontier states. The independent recompile and replay reproduced [the exact stdout](../../experiments/001-subquorum-grids/logs/gc-18.txt) byte-for-byte, SHA-256 `07e8f94e8104d05acea48d1aa6b0715c499689560e9329087f8cd7289bb4860f`. Run `./strip-verifier-gc 18 48`. This directly verifies the stronger $\Omega$ statement at width 18; the original coloring equality at that width also follows from the even-side proof.

@@ -27,3 +27,7 @@ Replace 10 by 12 in the phase construction, using all even strips through width 
 ## Improvement after the width-16 certificate
 
 The same construction with modulus 16 gives eight even phases per axis. In the first inequality replace $10q$ by $16q$, so the no-boundary coefficient is $15/16$. In the second replace $20q$ by $32q$ and the coefficient $5$ in the boundary term by $8$, giving $31/32$ with the same boundary correction. An optimal coloring with excess $q>0$ needs at least $16q$ two-vertex classes. Dependencies: [widths 12 and 13](../../proofs/001-subquorum-grids/strip-widths-12-13.md), [widths 14–16](../../proofs/001-subquorum-grids/strip-widths-14-16.md), and published smaller widths.
+
+## Improvement after the width-18 certificate
+
+Modulus 18 gives a no-boundary coefficient $17/18$ and coefficient $35/36$ with the same boundary correction. The actual-coloring corollary requires at least $18q$ two-vertex classes if the optimum exceeds $mn/2$ by $q$. This uses the [width-18 certificate](../../proofs/001-subquorum-grids/strip-width-17.md#width-18-with-the-same-verifier); the separate even-side theorem gives the stronger conclusion for the original coloring number itself.

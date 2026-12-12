@@ -29,3 +29,7 @@ See the [proof and state audit](../../proofs/001-subquorum-grids/strip-widths-12
 The [decision-diagram implementation](strip-verifier-dag.cpp) and [proof of its compression](../../proofs/001-subquorum-grids/strip-widths-14-16.md) carry the all-length range through width 16. Logs for the dense and compressed width-14 checks are retained separately.
 
 [Width 17](../../proofs/001-subquorum-grids/strip-width-17.md) uses the [collecting decision-diagram variant](strip-verifier-gc.cpp) and has a complete [execution log](logs/gc-17.txt).
+
+## Small checks of a double-odd auxiliary hypothesis
+
+Run `node experiments/001-subquorum-grids/normalized-residual-mask.js`. For each occupied mask, degrees 0/1 force singleton status and degree 3 forces matched-endpoint status; degrees 2/4 are rejected. The checker filters both positive residuals, then performs an exact recursive perfect-matching check of the endpoints. On 3×3, 3×5, and 5×5 it found 0, 11, and 203 masks respectively passing both positivity tests and the local degree and parity conditions, but none with a perfect matching. This is only a finite check of an auxiliary hypothesis. No inference is made for larger sizes or from optimizer timeouts.

@@ -40,3 +40,19 @@ Do not infer that equality forces individual row differences 1 and 1. In the fol
     ..T........
 
 All singleton and matched-endpoint degrees in this witness were checked directly. It does not refute the global conjecture. The remaining step is to control the boundary leakage jointly across strips and axes.
+
+## A topological route and its current obligation
+
+Write $R_i=d(\mathrm{row}\ i)$ and $C_j=d(\mathrm{column}\ j)$. The candidate strengthening is
+$$
+2d(V)\le R_1+R_m\quad\text{or}\quad 2d(V)\le C_1+C_n.
+$$
+It suffices for the odd-by-odd target by the line bound. The [small exact checks](../../experiments/001-subquorum-grids/README.md#small-checks-of-a-double-odd-auxiliary-hypothesis) found no violation on three finite grids; the larger optimizer searches were inconclusive for this purpose.
+
+There is also a simple component identity that can guide a proof. In a connected component $W$ of $G[P]$, count vacant compass neighbors outside the real rectangle as well. If the vertical and horizontal sums of (adjacent $T$ sites minus adjacent vacant sites), over $p\in W$, are $\Delta_H$ and $\Delta_V$, then
+$$
+\Delta_H+\Delta_V= 2|W|-2|E(G[W])|.
+$$
+Each endpoint has exactly one vacant direction; its three occupied directions contain its $P$ neighbors and the remaining $T$ sites. Thus a component with a full square (and hence a cycle) cannot have both sums positive. This alone does not supply usable ports or prove a non-crossing global routing.
+
+**SORRY:** for components with full squares, show how to route the surviving side requests through each component with enough left-to-right or top-to-bottom connections, and account for any endpoints on the actual outer boundary. The combined component identity alone is insufficient.
