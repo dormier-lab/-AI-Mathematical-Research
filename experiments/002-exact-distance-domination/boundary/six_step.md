@@ -462,3 +462,5 @@ runtime is not a premise of the proof.
 The coordinator independently replayed the exact C++ program and reviewed the contact, stock and transition proofs. A separate [independent implementation](../../../verification/002-exact-distance-domination/check-six-step.cpp) reverses the search ordering and uses a backward potential, obtaining the same bound. The unconditional-lower-bound worker used GPT-6.3 Astra (persistent).
 
 Opposite-side doubling as in the [periodic strip transfer](../../../proofs/002-exact-distance-domination/linear-width-for-side-counterexamples.md) also gives $K-4wm\ge\lceil77m/18\rceil$ for every finite depth at period $46m$.
+
+The [complete independent mathematical review](../../../verification/002-exact-distance-domination/REVIEW-SIX-STEP.md) records the reverse-direction implementation and the additional exact visibility tests.
