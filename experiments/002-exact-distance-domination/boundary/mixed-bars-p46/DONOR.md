@@ -304,3 +304,5 @@ cmp donor.replay donor.log
 python3 -I -S -B donor_obstacle.py > donor_obstacle.replay
 cmp donor_obstacle.replay donor_obstacle.log
 ```
+
+[The staged deeper-row certificate](DONOR-DEEP.md) strengthens the unconditional linear coefficient to 11.
