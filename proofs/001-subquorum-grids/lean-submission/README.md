@@ -19,4 +19,4 @@ The final replay took 354.35 seconds under two-CPU affinity, reusing 44 content-
 
 ### Platform status
 
-The [public verification fork](https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture) exists. GitHub Actions on that new fork has **not** been enabled; explicit authorization was requested. No proof branch has been posted to the fork, no official precheck result exists, and no upstream proof PR or license grant has been made.
+The [public verification fork](https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture) exists. After explicit authorization, Actions was enabled and the 55 checked source files were published on the dedicated `feat/lean-proof` precheck branch. The [official fork precheck run](https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423), attempt 1, is queued on HEAD `aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8` against expected base `a3a50c998c2228e5d111b0f025d580d6375966de`. No result is claimed while it runs. No upstream proof PR or license grant has been made.

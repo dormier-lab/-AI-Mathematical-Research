@@ -1,0 +1,17 @@
+{
+  "fork": "huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture",
+  "branch": "feat/lean-proof",
+  "head_sha": "aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8",
+  "expected_base_sha": "a3a50c998c2228e5d111b0f025d580d6375966de",
+  "run_id": 48969386423,
+  "run_attempt": 1,
+  "event": "push",
+  "workflow_id": 451054164,
+  "workflow_url": "https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423",
+  "state_at_trigger": "queued",
+  "intended_job": "Fork proof precheck",
+  "official_result": null,
+  "target_digest": "e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8",
+  "local_solution_digest": "c5a7535e8fc63eb95b633b5f69a154293e48ff9241e0564648a14613111e2559",
+  "proof_pr_submitted": false
+}
