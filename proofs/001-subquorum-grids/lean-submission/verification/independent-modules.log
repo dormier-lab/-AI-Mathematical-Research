@@ -1,0 +1,48 @@
+Sat Dec 12 11:27:28 UTC 2026
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+da9456a94abf066fd4138baa5a7ba644a926f0798a1f3fbe3f2052e9c6e39d62  Sahbi/AllGrids.lean
+fc1338f1f3d5bbd62d3ba5719554cfab26ebca61295b247912ea05da5ac5db14  Sahbi/Assembly.lean
+07fe22db2a726870f6137642a6dd96ea9a38623fb63480934215e73b5ea650bb  Sahbi/BoardTransfer.lean
+ad766711b68cae2eed0ad7a28e2816e01df8a04f83bb277da43c29edc7894696  Sahbi/ComponentDirection.lean
+1ac599956a8295497a03892b8aea8ab4326aaae4781a17529e7fde40d32351b9  Sahbi/CoreDegree.lean
+1f1dc0b168a27f03fb17e7bf381744c6eead32298bb080ec733f86d668f3be51  Sahbi/FourCore.lean
+cc879772eaf661a0e846f48ba675b069f77fdbbacbc815b68986f4f557acb798  Sahbi/JointExcess.lean
+9d27853bb98b9dc40d08fe6f92ddd63f965f6d47ccb0808d431742576d7982ca  Sahbi/NoFour.lean
+fb8d6ae0ae06da0294c6b50d06d6627e56ff829dbc1dcc2b71b2f69907b11a88  Sahbi/PortClose.lean
+05ece5efe7a2c308525ade23327c69151d1f6254af23c39308ba51178110f30f  Sahbi/RimPay.lean
+6b43867ae49023cb2306de4ac251543d928ff752abb327258ba185d2c6b18d86  ../replay/sources.sha256
+e4a1cf4b2490f292511e4f31a3f6a1bb8394ad011822688e8138d4029611a81f  ../corner-clean/corner.sha256
+ac2aeb1e544404526f6b103db557d7ef0f3155f4e44aebad9e9d24cb2d9ad59f  ../quota/quota.sha256
+7088cdb2f2674970456096a4c99dd49d80f924550c73378c625fa58a95756a56  finish.sha256
+b6b5244505da45a7195004b450fe8685a3844966b4886f35f091d2fcdf2e6e26  CheckGrids.lean
+Compare four replay manifests against the 54-module final preview:
+54 all.sha256
+4ca22e1ee85f4630bf5c20226d07ed73d3d24cff8c1484fd348c476278c5b0e9  all.sha256
+4ca22e1ee85f4630bf5c20226d07ed73d3d24cff8c1484fd348c476278c5b0e9  expected.sha256
+Compile remaining modules on top of the isolated quota replay:
+Assembly
+BoardTransfer
+CoreDegree
+JointExcess
+FourCore
+NoFour
+RimPay
+ComponentDirection
+PortClose
+AllGrids
+Sat Dec 12 11:28:39 UTC 2026
+'Sahbi.Assembly.all_grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.Assembly.all_grids (m n : ℕ) : 1 ≤ m → 1 ≤ n → Sahbi.Goal m n
+Kernel replay of newly compiled modules:
+replaying Sahbi.AllGrids
+replaying Sahbi.PortClose
+replaying Sahbi.ComponentDirection
+replaying Sahbi.RimPay
+replaying Sahbi.NoFour
+replaying Sahbi.FourCore
+replaying Sahbi.JointExcess
+replaying Sahbi.CoreDegree
+replaying Sahbi.BoardTransfer
+replaying Sahbi.Assembly
+All new modules replayed.
+Sat Dec 12 11:29:29 UTC 2026

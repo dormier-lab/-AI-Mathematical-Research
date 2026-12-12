@@ -1,0 +1,36 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f68d88e124bf37ff1c19ea5f0e86496253dd2cfdc4c932e2ce861a6c8b141d1c  Sahbi/BoundaryRun.lean
+a4e82a6c884a6232518d8910930618e92dafdc7bd4ecfd07dc1e684abf2aec69  Sahbi/CornerConflict.lean
+d457607487fd258333bc68806cd06d27945c48e8ea3d9deda5355cf7aa4799af  Sahbi/CornerRequest.lean
+59b2e19825e51043335682fea32cdbc284a45ffe284069601a00bcf1cb08a202  Sahbi/LocalPatch.lean
+1c85df69526b4e6efb96bb910e32a1d73e9a07330694cafd8853f4324ee2582a  Sahbi/NearMate.lean
+b5a26e2aad98446e782f0a3a3ec7702f53bc2823fc74e4e4fdf23b85147af82f  Sahbi/RequestUnit.lean
+d725b1578c7900942b3189bd4deab02857b4ef2afcd84ec37c02e1271b9bd606  CheckOddReview.lean
+Sahbi.Crossing.Board.boundary_long {O P : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h) (z : Point)
+  (hz : P z) (hb : z.2 = 0 ∨ z.2 = h - 1) (hn : ¬P (west z)) : P (east z) ∧ P (east (east z)) ∧ P (east (east (east z)))
+Sahbi.Crossing.Board.boundary_long_rev {O P : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (z : Point) (hz : P z) (hb : z.2 = 0 ∨ z.2 = h - 1) (hn : ¬P (east z)) :
+  P (west z) ∧ P (west (west z)) ∧ P (west (west (west z)))
+Sahbi.Crossing.Board.signed_identity {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kn : ∀ (z : Point), K z → ∀ (u : Point), P u → Step z u → K u) :
+  ∑ z ∈ mass K w h, signedTotal O P z = ∑ z ∈ mass K w h, cornerValue O P M z
+Sahbi.Crossing.Board.conflict {O P : Point → Prop} {M : Point → Point} {w h : ℤ} {v : Point} {s : ℤ}
+  (B : Board O P M w h) (hc : DoubleAt O P M s v) :
+  (P (north v) ∨ P (south v)) ∧ ∀ (u : Point), Ver v u → P u → UnitSite O P h u ∧ QuietAt O P M s u
+Sahbi.Crossing.Board.paid_request {O P K : Point → Prop} {M : Point → Point} {w h s : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (kn : ∀ (z : Point), K z → ∀ (u : Point), P u → Step z u → K u) :
+  ∑ z ∈ mass K w h, bit (∃ v, CornerRequest O P M s z v) ≤ ∑ z ∈ mass K w h, budget O P w h z
+Sahbi.Crossing.Board.quota {O P K : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h)
+  (kp : ∀ (z : Point), K z → P z) (kn : ∀ (z : Point), K z → ∀ (u : Point), P u → Step z u → K u) : Quota O P K w h
+Sahbi.Crossing.Board.dichotomy {O P : Point → Prop} {M : Point → Point} {w h : ℤ} (B : Board O P M w h) (hw : 3 ≤ w)
+  (hh : 3 ≤ h) (u : Point) (hu : P u) :
+  excess O P (Walk P u) w h ≤ 0 ∨ excess (flipSet O) (flipSet P) (flipSet (Walk P u)) h w ≤ 0
+'Sahbi.Crossing.Board.mate_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.boundary_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.boundary_long_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.signed_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.request_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.paid_request' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]

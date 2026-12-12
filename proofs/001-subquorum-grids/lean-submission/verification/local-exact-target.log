@@ -1,0 +1,5 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+915f98f708ef41b0ddf2a39e7674e85e09ced8afd1e71bc7a967db1b422793e7  Solution.lean
+b6bceedd3b98f66acac66ed2717a7060b2e7fdf39a8575fa2d0cad6a86b33df3  CheckSolution.lean
+wishpool_solution : wishpool_target_prop
+'wishpool_solution' depends on axioms: [propext, Classical.choice, Quot.sound]

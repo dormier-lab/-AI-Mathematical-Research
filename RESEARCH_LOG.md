@@ -75,3 +75,5 @@
 - **001:** Independently replayed the full local boundary-run lower bound and the even-tile capacity inequality using diagonal accounting. The common even-core proof still needs the routing and injection from actual starts; the full odd sign and quota proofs are being assembled.
 
 - **001:** Archived Claude's final line-by-line odd-case review and the reported supplemental checks (180 configurations, 1,483 ladders), separately from the Lean records. Made the three requested manuscript clarifications without changing the theorem or proof assumptions. Lean replay also closed the even-side branch and the concrete direction dichotomy (Claim 1). The actual side quota remains the key unfinished obligation.
+
+- **001:** Archived the full exact-target Lean source, fifty-four dependency helpers, reproducibility record, reviewer reports and draft PR. Independently checked `wishpool_solution : wishpool_target_prop` in Lean with the three standard axioms only. This is a local formalization checkpoint; no official receipt, proof PR, or license grant.

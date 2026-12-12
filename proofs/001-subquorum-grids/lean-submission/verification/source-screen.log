@@ -1,0 +1,7 @@
+Local source screen: PASS (not an official receipt)
+Frozen target SHA256: e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8
+Helpers: 54 reachable: 54 DAG nodes: 54
+UTF-8 source bytes: 264240
+Solution.lean SHA256: 915f98f708ef41b0ddf2a39e7674e85e09ced8afd1e71bc7a967db1b422793e7
+Predicted project digest: c5a7535e8fc63eb95b633b5f69a154293e48ff9241e0564648a14613111e2559
+Compared all 55 source files to the independent staging manifest; no symlinks.

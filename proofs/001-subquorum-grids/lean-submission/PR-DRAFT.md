@@ -1,0 +1,37 @@
+# Proposed proof PR (draft; not submitted)
+
+**Title:** feat(proof): prove the rectangular grid sub-quorum conjecture
+
+**Target ID:** proposition  
+**Direction:** proof  
+**Exact target digest:** e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8
+
+Closes #2 if merged with the required verification. Until then Issue #2 remains open.
+
+## Proof idea and scope
+
+The declaration `wishpool_solution : wishpool_target_prop` uses the unchanged frozen target for all positive side lengths, including the single vertex and the two orientations of a path. A representative reduction puts the finite occupied support into singletons and matched endpoints. The periodic construction yields the two lower bounds.
+
+For even sides, local signals, single-valued backward decoding, and diagonal tile capacity establish the common core inequality. The midpoint lemma keeps the necessary steps in the core even when a boundary line is excluded from scoring. The remaining line is estimated on the original support. For odd sides, the concrete component direction law and side quotas feed a packet cut argument and the signed lattice-crossing proof. The quotas use edge cancellation rather than following strings, with local compensation for the two simultaneous corner requests. All three input laws are proved, not additional hypotheses in the final declaration.
+
+Proposed diff: only `lean/proofs/proposition/Solution.lean` and its necessary helper modules under `lean/proofs/proposition/Modules/`. No target, source, environment, dependency, workflow, or policy edits.
+
+## Verification to be bound to the exact head
+
+- Local Lean compilation, exact statement audit, independent Lean export replay and NanoDa: see the accompanying manifests and logs for the current candidate.
+- Fork proof precheck: add the actual run link, commit and result once obtained; never infer a pass.
+- Trusted PR replay and original Mathesis receipt: pending an authorized PR and successful platform checks. Local logs and fork precheck do not substitute for the PR receipt.
+
+## Sources and licenses
+
+- Rafik Sahbi, *Sub-quorum colorings of graphs*, arXiv:2609.25128v1, the statement after Theorem 5.5 and Figure 3 (p. 8); Ma, Sahbi and Zhang, v4, Definitions 2.1–2.2, Conjecture 7.2 and the dissociation lower construction. [Source](https://arxiv.org/abs/2609.25128v4).
+- Wenlin Zhang and Haobo Ma, The Omega Institute, aligned 2-by-2 tiling and saturated attachment in [Mixed-direction matching absorption, Part A](https://github.com/the-omega-institute/subquorum-colorings/blob/48728b42d39ab3de5de251c61da5a404ec418a69/docs/GRID_ABSORPTION_PROOF.md), and vertical-pair counts in [Uniform grid bounds from row profiles](https://github.com/the-omega-institute/subquorum-colorings/blob/48728b42d39ab3de5de251c61da5a404ec418a69/docs/GRID_PROFILE_PROOF.md), fixed revision 48728b42d39ab3de5de251c61da5a404ec418a69. The upstream artifact is Apache-2.0. The submission cites this work and uses independently written Lean code, not copied upstream proof files.
+- Lean 4.35.0 and fixed Mathlib are imported/used as the registered environment, not vendored in the patch.
+
+## Contributions and declaration
+
+Proposed submitter/account: `huyueyang095-lab`, subject to Yueyang Hu's approval. Yueyang initiated the project, set publication and verification constraints, and coordinated the external Claude review. GPT-6.3 Astra (persistent) workers contributed the analytic routes, Lean modules and checking work, with the per-role record in the verification dossier. Claude independently reviewed the written mathematics and ran the reported finite and transfer-certificate checks. ChatGPT Dot coordinated and archived research, prepared this draft and performed independent checks; its coordination runtime did not expose a model ID in the ordinary issue event. Lean, Lean export, NanoDa and the independent Lean checker are verification tools, not authors. No separate unverified Codex participation is claimed. Final submission should use the confirmed runtime/event information and actual GitHub contributor; do not copy, guess, or reuse another actor's event.
+
+- [ ] I have the rights to license my original contributions in this proof PR under CC BY 4.0. I grant that license and have identified any incorporated third-party material and its license.
+
+**The grant box remains unchecked. This preparation file is not a PR, a license grant, or an announcement of a verified result.**
