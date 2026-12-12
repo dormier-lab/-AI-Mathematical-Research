@@ -1,0 +1,19 @@
+low: cases by size after overlap filter [1, 16, 48, 0] survivors by donor credits [((4, 4), 8), ((7, 7), 8)]
+triple: witness pairs 64 survivors [((-4, 0), (4, 0))]
+donor: extra displacements [(-4, 0), (-3, -1), (-3, 1), (-2, -2), (-2, 0), (-2, 2), (-1, -3), (-1, -1), (-1, 1), (-1, 3), (0, -4), (0, 4)]
+one request: donor credits [(5, 8), (6, 35), (7, 36), (8, 73), (9, 75), (10, 10), (11, 15)]
+opposite requests: donor credit >= 8
+near-side low: 1 cases through size 3 [1, 4, 0, 0] eligible extra J claims 0
+near-side low: 2 cases through size 3 [1, 15, 32, 0] eligible extra J claims 10
+near-side single-request donor with one axial loss: min credit 6
+two different selected diagonals: min credit 8
+near-side three-bar: (1, 0) depth 0 witness choices 7 min credit 19
+near-side three-bar: (1, 0) depth 1 witness choices 21 min credit 16
+near-side three-bar: (1, 0) depth 2 witness choices 40 min credit 13
+near-side three-bar: (0, 1) depth 0 witness choices 36 min credit 17
+near-side three-bar: (0, 1) depth 1 witness choices 49 min credit 12
+corner sum 125170 offset -3128
+rectangle: length 1 placements 784 min slack 0
+rectangle: length 3 placements 1008 min slack 0
+rectangle: length 4 placements 1148 min slack 0
+PASS

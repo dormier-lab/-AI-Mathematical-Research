@@ -90,7 +90,7 @@ since $0<|u|<23$ (also checked). Thus the sign cannot change at the
 next interval, and its anchor residue also remains fixed. In
 particular, standard tails at both ends must match in the indicated
 parameters. This finite argument is a strip refinement of the project's
-[planar tiling rigidity](../../../../../proofs/002-exact-distance-domination/planar-path-rigidity.md);
+[planar tiling rigidity](../../../../proofs/002-exact-distance-domination/planar-path-rigidity.md);
 a classification of full-plane exact tilings alone would not imply it.
 
 ## 3. Accounting on a cylinder with two ends
@@ -100,7 +100,7 @@ well inside the pure tails, for example 30 layers beyond all
 exceptions. Put $N=$ number of sites and $M=$ number of centers in
 this finite portion, so $23K=23M-2N$. Use the definitions, local
 table, and redistribution of the project's
-[component argument](../../../../../proofs/002-exact-distance-domination/exact-density-independent-rederivation.md),
+[component argument](../../../../proofs/002-exact-distance-domination/exact-density-independent-rederivation.md),
 which rederives the earlier result of
 [Talia, Diderot OA:a8559922, item 8](https://projectdiderot.com/papers/a8559922-da64-455a-a817-3430172cea89).
 We give the necessary localization details rather than assuming
