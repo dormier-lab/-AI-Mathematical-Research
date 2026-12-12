@@ -1,0 +1,14 @@
+w=0, a=1: holes=32, peak=2249, end=1, blocks=1->2, minima=10->20, surplus=10
+w=0, a=7: holes=29, peak=335, end=1, blocks=1->2, minima=10->20, surplus=10
+w=1, a=1: holes=60, peak=36, end=1, blocks=1->2, minima=15->30, surplus=11
+w=1, a=7: holes=55, peak=36, end=2, blocks=1->2, minima=17->34, surplus=13
+w=2, a=1: holes=96, peak=298, end=1, blocks=1->2, minima=19->38, surplus=11
+w=2, a=7: holes=89, peak=298, end=12, blocks=1->2, minima=19->38, surplus=11
+w=3, a=1: holes=138, peak=1235, end=4, blocks=1->2, minima=22->44, surplus=10
+w=3, a=7: holes=131, peak=1235, end=97, blocks=1->2, minima=21->43, surplus=10
+w=4, a=1: holes=184, peak=4616, end=80, blocks=1->2, minima=24->50, surplus=10
+w=4, a=7: holes=177, peak=4616, end=626, blocks=1->2, minima=25->51, surplus=10
+w=5, a=1: holes=230, peak=27599, end=553, blocks=1->2, minima=27->57, surplus=10
+w=5, a=7: holes=223, peak=27599, end=3165, blocks=1->2, minima=29->59, surplus=10
+w=6, a=1: holes=276, peak=168784, end=2436, blocks=1->2, minima=32->66, surplus=10
+w=6, a=7: holes=269, peak=168784, end=16066, blocks=2->3, minima=67->101, surplus=10
