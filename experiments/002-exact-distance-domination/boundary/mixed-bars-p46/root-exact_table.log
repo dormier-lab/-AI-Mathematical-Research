@@ -1,0 +1,7 @@
+V exceptions 0 width 1 K 16 excess 12 checked targets 184
+V exceptions 1 width 1 K 17 excess 13 checked targets 184
+V exceptions 2 width 3 K 22 excess 10 checked targets 276
+H exceptions 0 width 5 K 34 excess 14 checked targets 368
+H exceptions 1 width 4 K 27 excess 11 checked targets 322
+H exceptions 2 width 4 K 28 excess 12 checked targets 322
+PASS

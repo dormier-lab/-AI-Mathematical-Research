@@ -11,8 +11,8 @@ all possible repairs.
 Let the tangential period be 46. Suppose the selected centers have a
 periodic partition into straight four-bars of either orientation and
 **exactly two** singleton groups per period. At any finite repair depth,
-the excess $s=K-4w$ is at least **10 for V** or **12 for H**.
-No assertion of attainment is made. Combined with the preceding two
+the excess $s=K-4w$ is exactly **10 for V**, and at least **12 for H**.
+No assertion of attainment is made for H. Combined with the preceding two
 notes, a saving at period 46 would require at least three singleton
 groups in every such four-bar partition.
 
@@ -212,6 +212,10 @@ verifies all placements against the target weight $A$:
 The final column contradicts coverage in both cases. This rules
 out $s<10$. The congruence for H sharpens its conclusion to
 $s\ge12$.
+
+## Attainment for a parallel tail
+
+Use the five parallel bars starting at $(0,0),(1,13),(1,19),(1,33),(2,26)$ and two singleton centers $(2,8),(2,9)$. From depth three onward keep all standard parallel bars. The [witness checker](v10_witness.py) verifies disjointness and exact-offset coverage through depth five; every higher target has its whole witness window in the unchanged rows. Thus $w=3$, $K=22$ and $s=10$. This is a sharp example only in the two-singleton V class. See the [run log](v10_witness.log).
 
 ## Reproduction and limitation
 

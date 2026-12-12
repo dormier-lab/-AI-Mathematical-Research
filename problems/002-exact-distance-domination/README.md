@@ -59,3 +59,5 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Any-depth period-46 repairs with exactly two exceptional centers](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/TWO.md): parallel tail surplus at least 10 and normal tail at least 12. Combined with the zero- and one-exception results, an improving repair must leave at least three unbarred centers in every same-period partition.
 
 - [Sharp normal-tail value for period-46 four-bar repairs](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/H14.md): surplus 14, attained by an explicit five-layer replacement. The parallel sharp value is 12. Neither is asserted for general center sets.
+
+- [Six exact prices at period 46](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/TABLE.md) for partitions into four-bars and zero/one/two singleton groups: parallel (12,13,10), normal (14,11,12). All six bounds are attained and no such repair beats the benchmark 10.
