@@ -1,0 +1,10 @@
+Non-bent low centers: all 24 witnesses and 276 pairs checked.
+Bent transfers: 3 near choices per perpendicular pair, 5 for both.
+Straight triples: 64 lateral pairs; unique low pair, donor tests passed.
+Pure tail a 1 assigned normal displacement counts [(-2, 4), (0, 4), (2, 4)]
+Pure tail a 7 assigned normal displacement counts [(-3, 1), (-1, 3), (0, 4), (1, 3), (3, 1)]
+twice target offset -732 front terms A 360 B 60
+targets by depth [[-1, 0, 2, 3], [-2, 0, 1, 2, 4], [-2, -1, 1, 3, 4], [-2, -1, 0, 2, 3, 4]]
+candidate centers 65 states including empty 902 minimum 150
+A 510 B 210 test 3A+2B 1950 benchmark 1950
+PASS
