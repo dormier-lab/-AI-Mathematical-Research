@@ -1,0 +1,16 @@
+e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8  Target.lean
+9e17f1b41e1e1ad93cf6a165c7ff0824cc527a019a4c0aa624203764aa4bef71  Modules/Sahbi/Converse.lean
+ce9fdf545ace288c0e11f4647cf4e7f25cb98c7bfc281d33cf7f84d87c68227e  AuditConverse.lean
+Sahbi.reduced_to_colors {V : Type} {k : ℕ} {R : V → V → Prop} {A : Finset V} {c : V → Fin k} (hir : ∀ (v : V), ¬R v v)
+  (hk : 0 < k) (h : Sahbi.reduced R A c) : k ∈ Sahbi.Colors R
+Sahbi.color_from_matching {V : Type} {R : V → V → Prop} {A : Finset V} {W : V → Prop} {M : V → V}
+  (hb : Sahbi.bipartition R W) (hc : Sahbi.controlled R A) (hm : Sahbi.perfect R A M) (hA : A.Nonempty) :
+  ∃ k c, 0 < k ∧ Sahbi.reduced R A c
+Sahbi.upper_of_goal {m n : ℕ} (hg : Sahbi.Goal m n) : Sahbi.Upper m n
+Sahbi.interior_iff : (∀ (m n : ℕ), 1 ≤ m → 1 ≤ n → Sahbi.Goal m n) ↔ ∀ (m n : ℕ), 2 ≤ m → 2 ≤ n → Sahbi.Upper m n
+frozen_iff_interior : wishpool_target_prop ↔ ∀ (m n : ℕ), 2 ≤ m → 2 ≤ n → Sahbi.Upper m n
+'Sahbi.reduced_to_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.color_from_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.upper_of_goal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.interior_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozen_iff_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
