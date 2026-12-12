@@ -1,0 +1,9 @@
+round 1 labels 2
+round 11 labels 2904
+round 21 labels 4285
+round 31 labels 4532
+round 41 labels 4502
+round 51 labels 4563
+round 54 labels 4567
+potential size 4567 min -4473 max 0 checked successors 8388
+PASS: (front waste + 23 * front singletons) per tangent >= 83/46

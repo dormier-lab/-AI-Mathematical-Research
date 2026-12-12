@@ -1,0 +1,13 @@
+eligible non-bent chains: 8
+bent donor choices and opposite-request separation: pass
+isolated axial donor: witness triples/minimum 1728 4
+gains and worst extra: [2120, 838] -320
+coefficients -1 -7 net coverage and recipient-to-label flux [0, 0]
+coefficients -1 7 net coverage and recipient-to-label flux [0, 0]
+coefficients 1 -7 net coverage and recipient-to-label flux [0, 0]
+coefficients 1 7 net coverage and recipient-to-label flux [0, 0]
+coefficients -7 -1 net coverage and recipient-to-label flux [0, 0]
+coefficients -7 1 net coverage and recipient-to-label flux [0, 0]
+coefficients 7 -1 net coverage and recipient-to-label flux [0, 0]
+coefficients 7 1 net coverage and recipient-to-label flux [0, 0]
+PASS

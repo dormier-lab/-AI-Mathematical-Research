@@ -1,0 +1,4 @@
+V g 9 budget 22 single 1 targets 460 placements 2381 nodes 8180 branches 857041 NO COVER
+V g 22 budget 45 single 0 targets 1058 placements 2841 nodes 483125 branches 44386520 NO COVER
+H g 13 budget 22 single 0 targets 713 placements 2186 nodes 640 branches 58696 NO COVER
+PASS
