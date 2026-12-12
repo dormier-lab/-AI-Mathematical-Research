@@ -1,7 +1,9 @@
 # Finite-square upper bound: a wider, sparse corner search
 
 **Status: AI-REVIEWED, not formally verified.** The coordinator reviewed the corner-to-square transfer and reproduced the complete verification log byte for byte. This is a uniform
-constructive improvement. It does **not** settle the optimal linear
+constructive improvement. **Update:** [the independently replayed side-27 certificate](n27.py), with [log](n27.log), gives 82 centers and removes the exception; the subtractive constant is **90 for every $n\ge24$**. The unchanged larger verifier below retains its original finite witness for side 27.
+
+It does **not** settle the optimal linear
 term for unrestricted squares or claim any particular square is optimal.
 
 For every $n\ge24$,
