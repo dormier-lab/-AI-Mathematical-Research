@@ -123,3 +123,5 @@
 - **002:** [The physical-boundary reserve](experiments/002-exact-distance-domination/boundary/boundary_reserve.md) passed independent AI review and an extra 473,715 real-placement checks. For every $n\ge24$, $E_n\ge\lceil(1088n-391)/192\rceil$, so the verified unconditional lower coefficient rises to $17/3$. The period-half-plane threshold of 20 is unchanged.
 
 - **002:** [Orientation-change accounting](proofs/002-exact-distance-domination/ORIENTATION.md) and [power-saving extraction](proofs/002-exact-distance-domination/POWER.md) are preserved as UNVERIFIED candidates. They concern lower bounds in terms of unknown half-plane infima and conditional inner-phase rigidity; neither establishes coefficient 20 or changes the reviewed numerical lower bound.
+
+- **002:** [The five-column edge charge](experiments/002-exact-distance-domination/boundary/edge_charge.md) is archived as an UNVERIFIED candidate targeting $\liminf E_n/n\ge199/33>6$. The exact checker replayed; a separate review of the charging argument is pending. The reviewed lower bound remains $17/3$.
