@@ -1,0 +1,17 @@
+V U = [0, 1, 2, 3, -3, -2, -1, 0, 1, 2, 3, -3, -2, -1, 0, 1, 2, 3, -3, -2, -1, 0, 1, 2, 3, 0, -2, -1, 0, 1, 2, -1, 0, 1, -1, 0, 1, -2, -1, 0, 1, 2, 0, -3, -2, -1]
+V maximizers = [3, 10, 17, 24]
+V J = [0, 6, 5, 4, 3, 2, 1, 4, 6, 5, 4, 3, 2, 5, 4, 6, 5, 4, 3, 6, 5, 4, 3, 5, 4, 3, 6, 5, 4, 3, 2, 4, 3, 6, 5, 4, 3, 2, 1, 3, 6, 5, 4, 3, 2, 1]
+V opposite-hand normalized costs = [3, 3]
+V residues (3, 10, 17, 24) sum U 12 max wrong 6 max single 2
+V residues (3, 17, 24) sum U 9 max wrong 4 max single 2
+V clamp K/q = 12
+V overlapping seams (d, shared, K/q) = [(7, 12, 4), (14, 8, 8), (21, 4, 12), (25, 3, 9), (32, 6, 6), (39, 9, 3)]
+H U = [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, -3, 4, 4, 4, 4, 4, -2, -2, -2, 5, 5, 5, -1, -1, -1, -1, -1, 6, 0, 0, 0]
+H maximizers = [42]
+H J = [0, 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 9, 3, 3, 2, 2, 2, 8, 8, 8, 2, 1, 1, 7, 7, 7, 7, 7]
+H opposite-hand normalized costs = [4, 5]
+H residues (42,) sum U 6 max wrong 2 max single 1
+H residues (36, 42) sum U 11 max wrong 3 max single 2
+H clamp K/q = 18
+H overlapping seams (d, shared, K/q) = [(7, 21, 3), (14, 14, 6), (21, 7, 9)]
+All residue, clamp and jump checks passed.
