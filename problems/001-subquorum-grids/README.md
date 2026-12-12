@@ -30,3 +30,7 @@ Let $M$ be a matching, $T\cap V(M)=\varnothing$, and every $t\in T$ have at most
 - [Even-grid straight-segment case](../../research/001-subquorum-grids/straight-segment-case.md): conditional structural upper bound when a minimum-matching optimum has no full square of matching endpoints.
 
 - [Widths 14–16, all lengths](../../proofs/001-subquorum-grids/strip-widths-14-16.md): a normalized integer decision-diagram verifier, independently audited, rebuilt, and replayed (`AI-REVIEWED`).
+
+- [Both dimensions even](../../proofs/001-subquorum-grids/even-even-signal-routing.md): AI-reviewed analytic proof for the original coloring number using saturated endpoints and a charging argument. This is not a bound for unrestricted $\Omega$.
+
+- [Exactly one side even](../../proofs/001-subquorum-grids/one-even-dimension.md): independently AI-reviewed extension by blocking signals from entering a removed true boundary and bounding its triples. Together the analytic results cover at least one even dimension. General odd-by-odd rectangles remain open in this archive.

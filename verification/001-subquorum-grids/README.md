@@ -15,3 +15,9 @@ Separate AI reviewers checked the degree-four reduction and the seam-averaging p
 - The minimum-matching normal form and straight-segment restriction were independently AI-reviewed. The full-square interaction remains unresolved.
 
 - The second integer transfer was independently audited for exact tuple identity, inferred node depth, shift equivariance, boundary rules, terminal admissibility, and integer ranges. Rebuilt and replayed widths 12–16 with identical stdout. The dense and compressed readouts agree wherever their logs overlap through width 14. This is not a same-index cross-format vector comparison or a Lean verification.
+
+## Analytic even-by-even proof
+
+Two independent AI reviews checked the reduction, local transitions and rectangular boundaries, unique predecessors and termination, and the joint per-tile capacity for the three stop types. The theorem is about the coloring number, not the unrestricted representative relaxation. No human review or Lean formalization is claimed.
+
+The mixed-parity boundary proof was independently checked: core routing is not assumed to be a restricted feasible configuration; its signals are proved unable to leave the core, and the actual boundary triple estimate is separate.
