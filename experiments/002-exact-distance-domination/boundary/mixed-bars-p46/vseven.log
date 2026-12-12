@@ -1,0 +1,5 @@
+V g 16 budget 9 single 7 targets 782 placements 3347 nodes 267 branches 27935 NO COVER
+V w=31 sum 34955498 bar 1048572 single 343965 room -42011
+V exceptions 6 width 3 K 22 excess 10 checked targets 276
+V exceptions 7 width 3 K 23 excess 11 checked targets 276
+PASS

@@ -190,3 +190,5 @@ cmp witnesses.replay vfive_witness.log
 [Numerical log](vfive_discovery.log).
 
 See also the [separate proof audit and exact replay](VFIVE-REVIEW.md).
+
+A [second independent review](../../../../verification/002-exact-distance-domination/REVIEW-VFIVE.md) implements a different local tariff search order, checks all role-conservation sums, and audits the terminal caps and canonical phase-change geometry.

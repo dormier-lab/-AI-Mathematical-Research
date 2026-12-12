@@ -77,3 +77,5 @@ For a parallel tail with exactly three singleton groups, [the next exact price](
 For a normal tail with four singleton groups, [the sharp price](HFOUR.md) is 10; the [corresponding parallel-tail exact price](VFOUR.md) is 12. Thus any improving period-46 repair must leave at least five singleton groups in every same-period four-bar partition.
 
 For a normal tail with five singleton groups, [the sharp price](HFIVE.md) is 11. The corresponding [parallel-tail exact price](VFIVE.md) is 13. At period 46 a strict improvement would therefore need at least six singleton groups in every same-period four-bar partition.
+
+With six or seven singleton groups and a parallel tail, [the sharp prices](VSEVEN.md) are 10 and 11. The normal-tail classes with six or seven exceptions are not decided by these notes.
