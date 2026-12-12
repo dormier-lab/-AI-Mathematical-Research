@@ -223,3 +223,5 @@ cmp witnesses.replay three_witness.log
 [numerical log](hthree_discovery.log) are separate from verification.
 
 See also the [separate proof audit and exact replay](HTHREE-REVIEW.md).
+
+A [second independent review](../../../../verification/002-exact-distance-domination/REVIEW-HTHREE.md) separately implements the terminal search and the periodic tail geometry of the phase replacement.

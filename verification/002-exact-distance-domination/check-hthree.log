@@ -1,0 +1,6 @@
+H offsets, residue count, flux, replacement (g,k,h) tests 46 46 69 4646
+I 0 w 25 sum 30485583 caps 1048570 537734 345772 room -88307 DIRECT
+I 1 w 25 sum 30449522 caps 1048570 364879 350339 room -24005 DIRECT
+I 2 w 53 sum 59479421 caps 1048570 332287 371735 room 276808 reversed nodes 10140836 deepest 5 NO COVER
+I 3 w 65 sum 72057083 caps 1048574 324287 944166 room 218810 reversed nodes 4853839 deepest 5 NO COVER
+PASS
