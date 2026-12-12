@@ -86,3 +86,5 @@ three. The saved integer array, not the solver and not any numerical
 optimality claim, is the input to the proof.
 
 The project coordinator independently replayed the program and checked the disjoint column intervals, the nonnegative slack, and the set-cover recurrence. Output matches the saved log byte for byte.
+
+A [second independent review](../../../../verification/002-exact-distance-domination/REVIEW-PATCH13.md) rebuilt the geometry and obtains the same optimum in 801 states using a different target ordering.
