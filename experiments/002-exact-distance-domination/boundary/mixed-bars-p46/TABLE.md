@@ -74,4 +74,4 @@ is needed for the attainment argument.
 
 For a parallel tail with exactly three singleton groups, [the next exact price](THREE.md) is 11. The corresponding [normal-tail exact price](HTHREE.md) is 13.
 
-For a normal tail with four singleton groups, [the sharp price](HFOUR.md) is 10; the four-singleton parallel-tail case is not settled by these notes.
+For a normal tail with four singleton groups, [the sharp price](HFOUR.md) is 10; the [corresponding parallel-tail exact price](VFOUR.md) is 12. Thus any improving period-46 repair must leave at least five singleton groups in every same-period four-bar partition.

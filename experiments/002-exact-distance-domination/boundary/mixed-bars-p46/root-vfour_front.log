@@ -1,0 +1,28 @@
+round 1 labels 2
+round 11 labels 4397
+round 21 labels 6568
+round 31 labels 6716
+round 41 labels 6929
+round 51 labels 7012
+round 54 labels 7012
+potential size 7012 min -4473 max 0 checked successors 11232
+depth 0 partner -1 gap 0 labels 8932 delta 802 first bill 598 extra 204
+depth 0 partner 4 gap 0 labels 6538 delta 866 first bill 598 extra -330
+depth 0 partner 4 gap 1 labels 7044 delta 911 first bill 598 extra -285
+depth 0 partner 4 gap 2 labels 6814 delta 839 first bill 598 extra -357
+depth 0 partner 4 gap 3 labels 6018 delta 808 first bill 598 extra -388
+depth 0 partner 4 gap 4 labels 6259 delta 858 first bill 598 extra -338
+depth 0 partner 4 gap 5 labels 5700 delta 827 first bill 598 extra -369
+depth 0 partner 4 gap 6 labels 5980 delta 1007 first bill 598 extra -189
+depth 1 partner -1 gap 0 labels 9487 delta 623 first bill 598 extra 25
+depth 2 partner -1 gap 0 labels 9802 delta 510 first bill 598 extra -88
+depth 3 partner -1 gap 0 labels 8332 delta 497 first bill 598 extra -101
+depth 4 partner -1 gap 0 labels 8541 delta 802 first bill 598 extra 204
+depth 5 partner -1 gap 0 labels 9237 delta 623 first bill 598 extra 25
+depth 6 partner -1 gap 0 labels 8760 delta 577 first bill 552 extra 25
+depth 7 partner -1 gap 0 labels 7905 delta 543 first bill 460 extra 83
+depth 8 partner -1 gap 0 labels 8861 delta 501 first bill 368 extra 133
+depth 9 partner -1 gap 0 labels 9950 delta 414 first bill 230 extra 184
+depth 10 partner -1 gap 0 labels 9830 delta 184 first bill 138 extra 46
+depth 11 partner -1 gap 0 labels 11028 delta 46 first bill 46 extra 0
+PASS: 14/23 tariffs; any one <= 6, cross-depth (0,4) pair <= 0.
