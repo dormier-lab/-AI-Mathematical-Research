@@ -1,0 +1,13 @@
+layer 4: 1 (1, 0) slack 135 centers 1
+layer 4: 3 (1, 0) slack 357 centers 3
+layer 4: 3 (0, 1) slack 204 centers 1
+layer 4: 4 (1, 0) slack 444 centers 4
+layer 4: 4 (0, 1) slack 244 centers 1
+no duplicate [('bar', 450074), ('layer4', 2631032), ('low', 2817), ('nodes', 3614875), ('runs', 2138)]
+one excess incidence [('bar', 18084), ('layer4', 323622), ('nodes', 840605), ('runs', 110)]
+low lists 2817 threshold 256 minimum 464/3
+goal 384 cutoff 232 retained 691 pairs [('crossing groups agree', 265), ('seam holes', 265)]
+square coefficient 7
+goal 408 cutoff 256 retained 2817 pairs [('crossing groups agree', 990), ('forced whole triple', 2), ('seam holes', 988)]
+square coefficient 85/12
+PASS

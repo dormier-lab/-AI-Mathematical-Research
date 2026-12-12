@@ -1,0 +1,21 @@
+reserve: 4 1 (1, 0) 135 1 0
+reserve: 4 3 (1, 0) 357 3 0
+reserve: 4 3 (0, 1) 204 1 1
+reserve: 4 4 (1, 0) 444 4 0
+reserve: 4 4 (0, 1) 244 1 1
+reserve: 5 1 (1, 0) 100 0 1
+reserve: 5 3 (1, 0) 245 0 3
+reserve: 5 3 (0, 1) 164 0 1
+reserve: 5 4 (1, 0) 290 0 4
+reserve: 5 4 (0, 1) 158 0 1
+layer 4: 1 (1, 0) slack 135 centers 1
+layer 4: 3 (1, 0) slack 357 centers 3
+layer 4: 3 (0, 1) slack 204 centers 1
+layer 4: 4 (1, 0) slack 444 centers 4
+layer 4: 4 (0, 1) slack 244 centers 1
+no duplicate [('bar', 450074), ('layer4', 2631032), ('low', 2817), ('nodes', 3614875), ('runs', 2138)]
+one excess incidence [('bar', 18084), ('layer4', 323622), ('nodes', 840605), ('runs', 110)]
+low lists 2817 threshold 256 minimum 464/3
+goal 1232/3 cutoff 256 retained 2817 pairs [('crossing groups agree', 1283), ('forced depth-five', 2), ('forced whole triple', 2), ('seam holes', 1279)]
+square coefficient 383/54
+PASS
