@@ -6,7 +6,7 @@ This repository records AI-assisted investigations of mathematical research prob
 
 | ID | Problem | Status |
 | --- | --- | --- |
-| 001 | [Sub-quorum coloring of rectangular grids](problems/001-subquorum-grids/README.md) | `OPEN` for general rectangles. [At least one even dimension](proofs/001-subquorum-grids/one-even-dimension.md): AI-reviewed analytic proof. Prior work covers widths 2–11; our AI-reviewed computer-assisted certificates extend the range through [width 18](proofs/001-subquorum-grids/strip-width-17.md). |
+| 001 | [Sub-quorum coloring of rectangular grids](problems/001-subquorum-grids/README.md) | `AI-REVIEWED` [complete candidate](proofs/001-subquorum-grids/full-candidate.md); awaiting human or formal verification and maintainer approval for any resolution announcement. [At least one even dimension](proofs/001-subquorum-grids/one-even-dimension.md): AI-reviewed analytic proof. Prior work covers widths 2–11; our AI-reviewed computer-assisted certificates extend the range through [width 18](proofs/001-subquorum-grids/strip-width-17.md). |
 
 ## Archive
 

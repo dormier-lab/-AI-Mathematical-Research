@@ -23,3 +23,10 @@ Two independent AI reviews checked the reduction, local transitions and rectangu
 The mixed-parity boundary proof was independently checked: core routing is not assumed to be a restricted feasible configuration; its signals are proved unable to leave the core, and the actual boundary triple estimate is separate.
 
 The garbage-collection variant was reviewed for bias preservation and retention of the precise comparison window, then rebuilt and replayed for width 17. All finite bases and exact root translation passed. No proof assistant was used.
+
+## Full candidate: double-odd proof reviews
+
+- One independent AI reviewer inspected maximal ladder decomposition and boundary attachment, external-matching parity and uniqueness, the signed tail-transport identity (including direct links), and the complete vertical/horizontal ladder quota classification.
+- A second independent AI reviewer checked the quota and sign transport again along with duplicated port capacity, cancellation of unused slots, orientation of exterior paths, all possible geometric intersections, and the planar crosscut implication.
+- Both returned acceptance of the analytic proof after scrutiny. An independent exact small-grid check of the component inequalities was also run; it is supporting evidence only, not part of the proof.
+- No proof assistant or human reviewer has replayed the full candidate. The original coloring statement (not the $Omega$ relaxation) is the claim under review. No public resolution or priority assertion is approved here.

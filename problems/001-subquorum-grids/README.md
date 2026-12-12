@@ -1,6 +1,6 @@
 # 001: Sub-quorum coloring of rectangular grids
 
-**Status: OPEN** for arbitrary rectangular grids. Literature and public code checked on 2026-12-12.
+**Status: AI-REVIEWED candidate for arbitrary rectangular grids; no resolution announcement.** Literature and public code checked on 2026-12-12.
 
 ## Statement
 
@@ -38,3 +38,5 @@ Let $M$ be a matching, $T\cap V(M)=\varnothing$, and every $t\in T$ have at most
 - [Width 17, all lengths](../../proofs/001-subquorum-grids/strip-width-17.md): independently audited and replayed compact decision-diagram certificate. Given the analytic even-side proof, the outstanding family is both dimensions odd and both at least 19.
 
 - [Width 18](../../proofs/001-subquorum-grids/strip-width-17.md#width-18-with-the-same-verifier) now has a replayed certificate even for the unrestricted representative relaxation. [Square-free matched support](../../proofs/001-subquorum-grids/odd-odd-squarefree.md) gives a conditional analytic result for double-odd rectangles.
+
+- [Complete candidate](../../proofs/001-subquorum-grids/full-candidate.md): analytic arguments for all parities, including the [component-port proof for the double-odd case](../../proofs/001-subquorum-grids/odd-odd-component-port-proof.md), independently AI-reviewed. Human and formal review remain outstanding. Historical search statements above refer to results outside this project, not to this candidate.
