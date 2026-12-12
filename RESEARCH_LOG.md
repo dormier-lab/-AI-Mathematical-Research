@@ -71,3 +71,5 @@
 - **001:** Replayed and archived the common even-core reduction (both mixed orientations and the double-even case) and the exact frozen parity assembly. The proof obligations are now concrete odd component inequalities and the common even-core estimate. No official proof check was executed.
 
 - **001:** Lean-checked the edge-cancellation replacement for the sign transport in formula (5), the reduction to signed corner requests, and the full sign dichotomy for square-free components. Added the board lift/transpose and single-law assembly. The general component sign boundary budget, quota collision accounting, and common even-core theorem remain in progress.
+
+- **001:** Independently replayed the full local boundary-run lower bound and the even-tile capacity inequality using diagonal accounting. The common even-core proof still needs the routing and injection from actual starts; the full odd sign and quota proofs are being assembled.

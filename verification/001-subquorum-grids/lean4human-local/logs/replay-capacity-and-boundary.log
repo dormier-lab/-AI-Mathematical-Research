@@ -1,0 +1,18 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f68d88e124bf37ff1c19ea5f0e86496253dd2cfdc4c932e2ce861a6c8b141d1c  Sahbi/BoundaryRun.lean
+75776169312a1a75690f85528d6c5b04720507d1d4fd9939e900921176cae13a  Sahbi/EvenCapacity.lean
+07942d21d92f4c68837e3aa23757f634590afd2e3bd20dbb2a4ae47d858eae2b  Sahbi/EvenLabels.lean
+787f440e6e60c63f2a6aa0bf2b1f4d36b143de0e58c7558bdf7c282c47f485cb  Sahbi/EvenSignals.lean
+7f6cda4ad76b5e8df32318bff890da007c2f37092293e607c3baf937928b176f  Sahbi/EvenTiles.lean
+59b2e19825e51043335682fea32cdbc284a45ffe284069601a00bcf1cb08a202  Sahbi/LocalPatch.lean
+1c85df69526b4e6efb96bb910e32a1d73e9a07330694cafd8853f4324ee2582a  Sahbi/NearMate.lean
+481949d77b93897c4695bd9fcb265294c748d306051c3ddddccb591586468a34  CheckBoundary.lean
+7700cb585b19293b2a7ea0a0af4c15dc60c9d460e994aaf08c34efd14de12774  CheckEvenCapacity.lean
+405230ca26e9d6d742db41c80a74f2af5ce3795ffef58e949400694c07074d39  CheckEvenSignals.lean
+'Sahbi.Crossing.Tile.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.Crossing.Tile.capacity {O P : Sahbi.Crossing.Point → Prop} {M : Sahbi.Crossing.Point → Sahbi.Crossing.Point}
+  (hc : Sahbi.Crossing.EvenRules O P M) (x : Sahbi.Crossing.Point) :
+  net O P M x + net O P M (ins true x) + net O P M (ins false x) + net O P M (diag x) ≤ 0
+'Sahbi.Crossing.Board.mate_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.boundary_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.Board.boundary_long_rev' depends on axioms: [propext, Classical.choice, Quot.sound]

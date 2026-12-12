@@ -77,3 +77,9 @@ These are dependency-reusing local replays on Lean 4.35.0. Build `EvenRules`, `E
 `Cancellation` independently checks a replacement for the handwritten formula (5): weighted contributions on bare vertical edges cancel in opposite orientations, reducing the actual component sum of signed vertical deficits to corner contributions. `SignedCorner` proves that every such contribution is zero or represented by its signed corner request. Completing the comparison with the quota's available budget, including local collisions, is a distinct step.
 
 `SiteCounts`, `ReverseFlux`, `CoreDegree`, `JointExcess`, `FourCore` and `NoFour` give the exact combined surplus identity and the sign dichotomy for square-free components. For components meeting a full square, the remaining sign argument needs a boundary-to-core budget comparison. The logs for [board accounting](logs/replay-board.log) and [cancellation](logs/replay-cancel.log) preserve independently replayed declarations and axiom lists.
+
+## Local boundary and even-tile capacity
+
+`BoundaryRun` proves that an occupied matching endpoint on the horizontal grid boundary belongs to a run of at least four endpoints (and checks both orientations), using `NearMate` and `LocalPatch`. The axiom report for these results is included.
+
+`EvenTiles`, `EvenLabels` and `EvenSignals` define the aligned tiles and local signal labels, formalize the start and straight/terminal cases, and handle the receiving-side constraints at the enlarged core boundary. With those local charge predicates, `EvenCapacity` proves the tile capacity for joint charges by two diagonal estimates, avoiding the handwritten five-case blank count. The routing and absence of duplicate charges are still needed to use that capacity in the common even-core theorem. Build the new modules by imports and replay `CheckEvenCapacity` and `CheckBoundary`; see [the log](logs/replay-capacity-and-boundary.log).
