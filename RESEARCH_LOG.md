@@ -63,3 +63,5 @@
 - **002:** Independently replayed the residue-dependent square upper construction. Its numerator improves to `2n^2+20n-54` for every `n>=5` and to `2n^2+20n-58` for `n>=24`. Exhaustive enumeration proves the all-size constant 54 is sharp **for those fixed coefficients**, from `gamma(6x6)=6`.
 
 - **001:** Archived an explicitly unverified local route to the outstanding component-budget inequalities. It cancels contributions on non-square edges without tracing whole strings and treats the exceptional length-three strip by joining its endpoint budgets. This is a candidate route for verification, not new Lean coverage.
+
+- **001:** Opened [Lean4Human research claim #2](https://github.com/lean4human/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/issues/2) and posted the scope statement. This public coordination issue records the outstanding proof obligations; it is not a proof PR, a Mathesis verification receipt, or acceptance of the submission license.
