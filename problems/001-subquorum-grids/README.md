@@ -23,3 +23,8 @@ Path dimensions equal to one are outside the conjecture. Theorem 7.1 gives $\bet
 ## Useful upper relaxation
 
 Let $M$ be a matching, $T\cap V(M)=\varnothing$, and every $t\in T$ have at most one neighbor in $S=T\cup V(M)$. The maximum of $|T|+|M|$ is $\Omega(G)$. Lemma 2.4 gives $\psi_{sq}(G)\le\Omega(G)$. Consequently $\Omega\le F$ would suffice, but $\Omega>F$ alone does not disprove the conjecture. In particular, a representative endpoint need not satisfy the coloring rule merely because the singleton constraints hold.
+
+## Project results
+
+- [Widths 12 and 13, all lengths](../../proofs/001-subquorum-grids/strip-widths-12-13.md): independently audited and replayed integer transfer certificates (`AI-REVIEWED`, not Lean formalized).
+- [Even-grid straight-segment case](../../research/001-subquorum-grids/straight-segment-case.md): conditional structural upper bound when a minimum-matching optimum has no full square of matching endpoints.

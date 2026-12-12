@@ -21,3 +21,7 @@ The following seven exact regressions were rerun in a separate JavaScript invoca
 | 8×8 | 32 | 32 |
 
 The accompanying [MILP pilot](grid_milp.py) tests the feasibility of $F+1$ colors with both matching orientations present. Single-orientation cases are already bounded by the [upstream directional result](https://github.com/the-omega-institute/subquorum-colorings/blob/48728b42d39ab3de5de251c61da5a404ec418a69/docs/GRID_RESULTS.md). The cuts for known-width subrectangles follow by retaining all interior singletons and internal matching edges and dropping crossing-edge endpoints. On SciPy 1.17.0 / HiGHS, 12×13 (and its transpose in a separate run) returned status 2, infeasible. The 12×12 and 13×13 runs timed out. The 12×13 result is **solver-reported only**; no independently checkable proof log was produced. It is not marked formally verified and does not settle width 12.
+
+## Exact all-length certificate extension
+
+See the [proof and state audit](../../proofs/001-subquorum-grids/strip-widths-12-13.md), the [independently implemented integer verifier](strip-verifier.cpp), and the [logs](logs/). The width-12 exact result supersedes the earlier floating-point pilot at 12×12 and 12×13.

@@ -1,0 +1,25 @@
+width=12 n=1 live=485385 terminal=16 target=16
+width=12 n=2 live=4612213 terminal=24 target=24
+width=12 n=3 live=4612213 terminal=40 target=40
+width=12 n=4 live=4612213 terminal=48 target=48
+width=12 n=5 live=4612213 terminal=64 target=64
+width=12 n=6 live=4612213 terminal=72 target=72
+width=12 n=7 live=4612213 terminal=88 target=88
+width=12 n=8 live=4612213 terminal=96 target=96
+width=12 n=9 live=4612213 terminal=112 target=112
+width=12 n=10 live=4612213 terminal=120 target=120
+width=12 n=11 live=4612213 terminal=136 target=136
+width=12 n=12 live=4612213 terminal=144 target=144
+width=12 n=13 live=4612213 terminal=160 target=160
+width=12 n=14 live=4612213 terminal=168 target=168
+width=12 n=15 live=4612213 terminal=184 target=184
+width=12 n=16 live=4612213 terminal=192 target=192
+width=12 n=17 live=4612213 terminal=208 target=208
+width=12 n=18 live=4612213 terminal=216 target=216
+width=12 n=19 live=4612213 terminal=232 target=232
+width=12 n=20 live=4612213 terminal=240 target=240
+width=12 n=21 live=4612213 terminal=256 target=256
+width=12 n=22 live=4612213 terminal=264 target=264
+width=12 n=23 live=4612213 terminal=280 target=280
+width=12 n=24 live=4612213 terminal=288 target=288
+PASS: width=12 base=22 period=2 gain=24 entries=25165824

@@ -8,3 +8,8 @@
 ## First-round independent checks
 
 Separate AI reviewers checked the degree-four reduction and the seam-averaging proofs. The integer DP regression was rerun on seven instances. No Lean replay or checkable MILP infeasibility certificate is claimed.
+
+## Astra round
+
+- A separate reviewer audited the compressed transfer and replayed widths 12 and 13, with byte-identical logs. The archived source was also rebuilt with GCC 14.2.0 and both outputs compared byte-for-byte. Independent brute-force matching-and-singleton enumeration agreed on 2×1, 2×2, 2×3, 3×3, 3×4 and 4×3, with respective optima 2, 2, 4, 5, 7 and 7.
+- The minimum-matching normal form and straight-segment restriction were independently AI-reviewed. The full-square interaction remains unresolved.

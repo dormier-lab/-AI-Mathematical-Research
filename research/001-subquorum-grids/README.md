@@ -10,4 +10,5 @@ First round: [exact degree-four reduction and binary formulation](degree-four-re
 
 - [Seam-averaging upper bounds on even-by-even grids](strip-seam-bounds.md), `AI-REVIEWED`.
 - [Exact DP regressions and MILP pilot](../../experiments/001-subquorum-grids/README.md).
-- [Minimum-matching normal form and its directed acyclic graph](minimum-matching-normal-form.md), `AI-REVIEWED`.
+- [Minimum-matching normal form](minimum-matching-normal-form.md), `AI-REVIEWED`.
+- [Straight-segment case on even grids](straight-segment-case.md), `AI-REVIEWED`.
