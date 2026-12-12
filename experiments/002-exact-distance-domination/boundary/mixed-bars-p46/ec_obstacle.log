@@ -1,0 +1,8 @@
+[(2, 2), (3, 2), (4, 2)] r 55 h 9 bonus 0
+[(0, 7)] r 48 h 8 bonus 40
+[(0, 8)] r 48 h 8 bonus 40
+[(3, 6)] r 40 h 8 bonus 80
+[(3, 9)] r 40 h 8 bonus 80
+[(6, 7)] r 49 h 3 bonus 0
+[(6, 8)] r 49 h 3 bonus 0
+period 11 duplicates 0 bill 569 first holes [(7, 0), (7, 1), (7, 3), (7, 4), (7, 7), (7, 8)]
