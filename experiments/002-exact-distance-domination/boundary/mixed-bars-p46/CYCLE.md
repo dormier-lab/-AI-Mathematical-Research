@@ -133,3 +133,5 @@ cmp cycle.replay cycle.log
 ```
 
 See also the [separate proof audit and exact replay](CRITICAL-REVIEW.md).
+
+A [second independent review](../../../../verification/002-exact-distance-domination/REVIEW-CRITICAL.md) separately checks residues, geometric replacements, every shifted price array, and the explicit blocked extension.
