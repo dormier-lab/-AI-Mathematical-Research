@@ -1,0 +1,32 @@
+contact -3 1 raw-shortage-price 80
+contact -2 2 raw-shortage-price 80
+contact -1 3 raw-shortage-price 40
+contact 0 4 raw-shortage-price 0
+contact 1 3 raw-shortage-price 40
+contact 2 2 raw-shortage-price 80
+contact 3 1 raw-shortage-price 80
+visibility tests 30394
+single lists 3944475 after d4 filter 399828 kept 10740 by repeats 8488 1852 400 0
+1 9059 5801
+2 10270 4730
+3 10499 4423
+4 14503 5488
+5 20902 5953
+6 28513 8383
+7 44304 12113
+8 60162 15617
+9 85315 19448
+10 120195 24813
+11 241905 31710
+12 505149 35040
+segments 184259
+contexts 315459 wide 138741
+step 1 forwards 416354 backwards 416354 middles 180392
+step 2 forwards 414794 backwards 414794 middles 111249
+step 3 forwards 356088 backwards 356088 middles 68278
+step 4 forwards 276035 backwards 276035 middles 42413
+step 5 forwards 172910 backwards 172910 middles 22197
+step 6 forwards 66026 backwards 66026 middles 8383
+reverse fixed point: round 26 peak 2266992 cap 2268000
+window price sum >= 416 * starts - 1496
+PASS

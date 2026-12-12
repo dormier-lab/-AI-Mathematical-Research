@@ -1,0 +1,10 @@
+num 51 den 13
+V residuals 0 6 10 0 58 28 0 0 0 0 0 0
+H residuals 0 5 16 27 25 7 0 0 0 0 0 0
+S residuals 1 11 0 6 22 11 4 4 4 4 4 4
+rows 9 charged 10 placements 288 nodes 211629 branches 1288915 max room 1444 states 36472 pops 65600 skipped 44217 reopen 29128
+num 109 den 26
+V residuals 0 6 10 0 58 28 0 0 0 0 0 0 0 0 0
+H residuals 0 5 16 27 25 7 0 0 0 0 0 0 0 0 0
+S residuals 1 11 0 6 22 11 4 4 4 4 4 4 4 4 4
+rows 12 charged 13 placements 360 nodes 2755587 branches 13154401 max room 3218 states 304379 pops 470888 skipped 1248324 reopen 166509
