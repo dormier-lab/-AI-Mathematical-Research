@@ -1,0 +1,4 @@
+primal: front=33, common=17, holes=35, patches=27/7 or 4
+LP: targets=32, mass=292/14, capacity=14/14, block=[7,52]
+IP: disjoint targets=19, triple mass=13/7 < 2, block=[2,47]
+PASS: fixed-front prices per 46 columns: LP=377/7, IP=54
