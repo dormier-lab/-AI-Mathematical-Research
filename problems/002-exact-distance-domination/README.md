@@ -61,3 +61,6 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Sharp normal-tail value for period-46 four-bar repairs](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/H14.md): surplus 14, attained by an explicit five-layer replacement. The parallel sharp value is 12. Neither is asserted for general center sets.
 
 - [Six exact prices at period 46](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/TABLE.md) for partitions into four-bars and zero/one/two singleton groups: parallel (12,13,10), normal (14,11,12). All six bounds are attained and no such repair beats the benchmark 10.
+
+- [With exactly three exceptions at period 46](../../experiments/002-exact-distance-domination/boundary/mixed-bars-p46/HTHREE.md), the sharp arbitrary-depth surplus is 11 for the parallel tail and 13 for the normal tail. No period-46 improvement can admit a same-period four-bar partition leaving fewer than four singleton groups.
+- [Return by depth 17 with an outer period-11 subcover](../../experiments/002-exact-distance-domination/boundary/front11.md) cannot save centers in either orientation, regardless of extra centers. Deeper returns remain open.

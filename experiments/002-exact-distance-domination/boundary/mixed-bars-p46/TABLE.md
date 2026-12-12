@@ -72,4 +72,4 @@ record how the H one-exception construction was found; the width
 parameter in that search is $d_0$, not $w$. No numerical result
 is needed for the attainment argument.
 
-For a parallel tail with exactly three singleton groups, [the next exact price](THREE.md) is 11. The normal-tail value with three singleton groups is not covered here.
+For a parallel tail with exactly three singleton groups, [the next exact price](THREE.md) is 11. The corresponding [normal-tail exact price](HTHREE.md) is 13.

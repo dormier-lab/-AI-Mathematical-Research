@@ -1,0 +1,8 @@
+orientation 1 small duals 52 deep scaled bound 8699181 scale 10000
+orientation 7 small duals 25 deep scaled bound 8811931 scale 10000
+minimal profiles [(5, 11), (6, 2024), (7, 60841), (8, 448778)]
+up to translation [(5, 1), (6, 184), (7, 5531), (8, 40798)] total 46514
+assignment SHA256 3e1640cf09325ac3dea1a7a5228595e5bc43c55f6adf0bb2e2c4cd6f7c2cec9b
+orientation 1 used 52 minimum scaled bound 8586286 benchmark 8580000
+orientation 7 used 25 minimum scaled bound 8596286 benchmark 8580000
+PASS

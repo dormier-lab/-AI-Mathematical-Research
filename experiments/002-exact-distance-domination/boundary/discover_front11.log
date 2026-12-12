@@ -1,0 +1,6 @@
+case 0 a 1 highs-ipm seed [[0, 4], [1, 0], [1, 1], [1, 7], [2, 7], [3, 0]]
+scaled total 6195317 stored 6195317 identical True
+case 52 a 1 highs-ipm seed far
+scaled total 414471 stored 414471 identical True
+case 78 a 7 highs-ipm seed far
+scaled total 424721 stored 424721 identical True
