@@ -1,0 +1,13 @@
+depth 0 augmented alternatives 5 exposure masks 256
+depth 1 augmented alternatives 15 exposure masks 1024
+depth 2 augmented alternatives 15 exposure masks 4096
+depth 3 augmented alternatives 15 exposure masks 8192
+depth 4 augmented alternatives 17 exposure masks 8192
+depth 5 augmented alternatives 17 exposure masks 8192
+depth 6 augmented alternatives 17 exposure masks 8192
+depth 7 augmented alternatives 17 exposure masks 8192
+shapes 40 options 91 119 146 166 174
+period 15 group bill 730 repeats 128 total 858
+N 286 D 5 keys 141593 expansions 151738 calls 317512 peak 3871 net deficit 1802
+projected keys 99454 room sum 82855439 room squares 98197090971
+PASS

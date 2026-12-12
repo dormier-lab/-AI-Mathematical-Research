@@ -1,0 +1,7 @@
+[(2, 3), (2, 4), (2, 5), (2, 6)] r 144 h 16 L 16 bonus 0
+[(0, 11), (0, 12), (0, 13)] r 184 h 20 L 20 bonus 40
+[(4, 12)] r 135 h 4 L 3 bonus 0
+[(6, 9)] r 49 h 2 L 2 bonus 0
+[(6, 12)] r 49 h 6 L 6 bonus 80
+[(6, 0)] r 49 h 2 L 2 bonus 0
+period 15 duplicates 128 bill 858 first holes [(5, 0), (5, 1), (5, 8), (5, 9), (5, 12)]
