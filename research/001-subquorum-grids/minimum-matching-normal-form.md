@@ -1,0 +1,11 @@
+# Normal form for minimum-matching optima
+
+**Status: AI-REVIEWED.** The proof and parity conditions were independently checked. The local operations are related to promotion/absorption in the [upstream archive](https://github.com/the-omega-institute/subquorum-colorings/tree/48728b42d39ab3de5de251c61da5a404ec418a69); priority is not claimed. This does not settle the rectangular-grid conjecture.
+
+Let $G$ have maximum degree at most four. Choose an optimum of the [exact representative-pair model](degree-four-reduction.md) minimizing $|M|$ among optima, and write $P=V(M)$, $S=T\cup P$.
+
+1. Every $p\in P$ has support degree exactly three. If $d_S(p)\le2$, delete its partner from the support and promote $p$ to $T$. The promoted singleton has at most one occupied neighbor and other retained vertices only lose neighbors. The objective is unchanged and $|M|$ drops.
+2. The subgraph $G[P]$ has the unique perfect matching $M$. Otherwise the symmetric difference with another perfect matching contains an even $M$-alternating cycle on $2r$ distinct vertices. Drop every other vertex on the cycle and promote the $r$ remaining cycle vertices to singletons. Each loses its partner and its other cycle neighbor, so its support degree falls from at most three to at most one. All other constraints survive by support deletion. The $r$ removed matching edges are replaced by $r$ singleton classes, contradicting minimality. Extra cycle chords cannot invalidate the degree decrease.
+3. If $G$ is bipartite, contract the matched edges and orient each nonmatching $P$-edge from the pair containing its black endpoint to the pair containing its white endpoint. The digraph is acyclic: a directed cycle lifts to an alternating cycle. Its in- and out-degrees are at most two. The white endpoint of a source and the black endpoint of a sink each have two singleton neighbors, since their partner is their only $P$-neighbor. More generally, if there are $A$ arcs, the number of edges from $P$ to $T$ is $4|M|-2A$; each such singleton meets exactly one $P$-vertex.
+
+On a grid, a matched corner is impossible. A matched interior vertex has exactly one vacant neighbor, and a matched noncorner boundary vertex has none. These conditions constrain a potential extremizer but do not yet bound the number of all singleton classes by the number of vacant vertices.
