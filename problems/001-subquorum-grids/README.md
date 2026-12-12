@@ -28,3 +28,5 @@ Let $M$ be a matching, $T\cap V(M)=\varnothing$, and every $t\in T$ have at most
 
 - [Widths 12 and 13, all lengths](../../proofs/001-subquorum-grids/strip-widths-12-13.md): independently audited and replayed integer transfer certificates (`AI-REVIEWED`, not Lean formalized).
 - [Even-grid straight-segment case](../../research/001-subquorum-grids/straight-segment-case.md): conditional structural upper bound when a minimum-matching optimum has no full square of matching endpoints.
+
+- [Widths 14–16, all lengths](../../proofs/001-subquorum-grids/strip-widths-14-16.md): a normalized integer decision-diagram verifier, independently audited, rebuilt, and replayed (`AI-REVIEWED`).

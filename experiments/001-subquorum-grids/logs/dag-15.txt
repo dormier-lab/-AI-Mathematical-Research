@@ -1,0 +1,26 @@
+width=15 n=1 live=12432009 terminal=20 target=20 nodes=267 memo=243 root=266 bias=21
+width=15 n=2 live=202034017 terminal=32 target=32 nodes=4134 memo=4161 root=4133 bias=34
+width=15 n=3 live=202034017 terminal=50 target=50 nodes=30553 memo=32310 root=30552 bias=51
+width=15 n=4 live=202034017 terminal=62 target=62 nodes=129068 memo=140678 root=129067 bias=66
+width=15 n=5 live=202034017 terminal=80 target=80 nodes=435216 memo=494090 root=435215 bias=81
+width=15 n=6 live=202034017 terminal=92 target=92 nodes=790086 memo=885764 root=790085 bias=96
+width=15 n=7 live=202034017 terminal=110 target=110 nodes=1281942 memo=1449848 root=1281941 bias=112
+width=15 n=8 live=202034017 terminal=124 target=124 nodes=1726702 memo=1940608 root=1726701 bias=126
+width=15 n=9 live=202034017 terminal=140 target=140 nodes=2216350 memo=2496909 root=2216349 bias=142
+width=15 n=10 live=202034017 terminal=154 target=154 nodes=2640494 memo=2964319 root=2640493 bias=158
+width=15 n=11 live=202034017 terminal=170 target=170 nodes=3042892 memo=3413655 root=3042891 bias=172
+width=15 n=12 live=202034017 terminal=184 target=184 nodes=3337904 memo=3740368 root=3337903 bias=188
+width=15 n=13 live=202034017 terminal=200 target=200 nodes=3589407 memo=4017579 root=3589406 bias=204
+width=15 n=14 live=202034017 terminal=216 target=216 nodes=3782793 memo=4226433 root=3782792 bias=218
+width=15 n=15 live=202034017 terminal=230 target=230 nodes=3918716 memo=4377019 root=3918715 bias=234
+width=15 n=16 live=202034017 terminal=246 target=246 nodes=4006681 memo=4472669 root=4006680 bias=250
+width=15 n=17 live=202034017 terminal=262 target=262 nodes=4066404 memo=4536787 root=4066403 bias=264
+width=15 n=18 live=202034017 terminal=276 target=276 nodes=4102971 memo=4576949 root=4102970 bias=280
+width=15 n=19 live=202034017 terminal=292 target=292 nodes=4121944 memo=4597673 root=4121943 bias=296
+width=15 n=20 live=202034017 terminal=308 target=308 nodes=4132651 memo=4608961 root=4132650 bias=310
+width=15 n=21 live=202034017 terminal=322 target=322 nodes=4138803 memo=4615630 root=4138802 bias=326
+width=15 n=22 live=202034017 terminal=338 target=338 nodes=4141286 memo=4618344 root=4141285 bias=342
+width=15 n=23 live=202034017 terminal=354 target=354 nodes=4142358 memo=4619458 root=4142357 bias=356
+width=15 n=24 live=202034017 terminal=368 target=368 nodes=4143039 memo=4620196 root=4143038 bias=372
+width=15 n=25 live=202034017 terminal=384 target=384 nodes=4143119 memo=4620298 root=4141285 bias=388
+PASS width=15 base=22 period=3 gain=46

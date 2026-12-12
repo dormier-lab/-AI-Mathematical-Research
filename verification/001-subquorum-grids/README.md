@@ -13,3 +13,5 @@ Separate AI reviewers checked the degree-four reduction and the seam-averaging p
 
 - A separate reviewer audited the compressed transfer and replayed widths 12 and 13, with byte-identical logs. The archived source was also rebuilt with GCC 14.2.0 and both outputs compared byte-for-byte. Independent brute-force matching-and-singleton enumeration agreed on 2×1, 2×2, 2×3, 3×3, 3×4 and 4×3, with respective optima 2, 2, 4, 5, 7 and 7.
 - The minimum-matching normal form and straight-segment restriction were independently AI-reviewed. The full-square interaction remains unresolved.
+
+- The second integer transfer was independently audited for exact tuple identity, inferred node depth, shift equivariance, boundary rules, terminal admissibility, and integer ranges. Rebuilt and replayed widths 12–16 with identical stdout. The dense and compressed readouts agree wherever their logs overlap through width 14. This is not a same-index cross-format vector comparison or a Lean verification.

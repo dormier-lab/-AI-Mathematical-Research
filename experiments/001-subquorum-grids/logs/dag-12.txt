@@ -1,0 +1,18 @@
+width=12 n=1 live=485385 terminal=16 target=16 nodes=192 memo=171 root=191 bias=17
+width=12 n=2 live=4612213 terminal=24 target=24 nodes=2568 memo=2591 root=2567 bias=27
+width=12 n=3 live=4612213 terminal=40 target=40 nodes=13643 memo=14769 root=13642 bias=41
+width=12 n=4 live=4612213 terminal=48 target=48 nodes=37120 memo=40876 root=37119 bias=51
+width=12 n=5 live=4612213 terminal=64 target=64 nodes=80727 memo=92487 root=80726 bias=65
+width=12 n=6 live=4612213 terminal=72 target=72 nodes=118619 memo=134663 root=118618 bias=75
+width=12 n=7 live=4612213 terminal=88 target=88 nodes=156309 memo=179089 root=156308 bias=89
+width=12 n=8 live=4612213 terminal=96 target=96 nodes=178945 memo=204798 root=178944 bias=99
+width=12 n=9 live=4612213 terminal=112 target=112 nodes=194773 memo=222942 root=194772 bias=113
+width=12 n=10 live=4612213 terminal=120 target=120 nodes=204044 memo=233145 root=204043 bias=123
+width=12 n=11 live=4612213 terminal=136 target=136 nodes=209861 memo=239785 root=209860 bias=137
+width=12 n=12 live=4612213 terminal=144 target=144 nodes=212431 memo=242585 root=212430 bias=147
+width=12 n=13 live=4612213 terminal=160 target=160 nodes=214305 memo=244534 root=214304 bias=161
+width=12 n=14 live=4612213 terminal=168 target=168 nodes=215276 memo=245674 root=215275 bias=171
+width=12 n=15 live=4612213 terminal=184 target=184 nodes=215491 memo=245901 root=215490 bias=185
+width=12 n=16 live=4612213 terminal=192 target=192 nodes=215648 memo=246062 root=215647 bias=195
+width=12 n=17 live=4612213 terminal=208 target=208 nodes=215730 memo=246155 root=215490 bias=209
+PASS width=12 base=15 period=2 gain=24

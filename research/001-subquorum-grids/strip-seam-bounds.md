@@ -23,3 +23,7 @@ Next use all ten residues on each axis. A nonempty odd phase on columns yields t
 ## Improvement after the width-12 certificate
 
 Replace 10 by 12 in the phase construction, using all even strips through width 12 and, for the odd phases, the already known odd strips through width 11. Six even phases on each axis give $12q\le |M_{\mathrm{even}}|$, hence coefficient $11/12$ without a boundary correction. All twelve phases on both axes give $24q\le |M|+6(B(m)+B(n))$, hence coefficient $23/24$ with the same boundary correction. The actual-coloring argument now requires at least $12q$ two-vertex classes. See the [width-12 certificate](../../proofs/001-subquorum-grids/strip-widths-12-13.md).
+
+## Improvement after the width-16 certificate
+
+The same construction with modulus 16 gives eight even phases per axis. In the first inequality replace $10q$ by $16q$, so the no-boundary coefficient is $15/16$. In the second replace $20q$ by $32q$ and the coefficient $5$ in the boundary term by $8$, giving $31/32$ with the same boundary correction. An optimal coloring with excess $q>0$ needs at least $16q$ two-vertex classes. Dependencies: [widths 12 and 13](../../proofs/001-subquorum-grids/strip-widths-12-13.md), [widths 14–16](../../proofs/001-subquorum-grids/strip-widths-14-16.md), and published smaller widths.

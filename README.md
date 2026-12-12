@@ -6,7 +6,7 @@ This repository records AI-assisted investigations of mathematical research prob
 
 | ID | Problem | Status |
 | --- | --- | --- |
-| 001 | [Sub-quorum coloring of rectangular grids](problems/001-subquorum-grids/README.md) | `OPEN` for unrestricted widths. Prior work covers widths 2–11; [computer-assisted extension to widths 12–13](proofs/001-subquorum-grids/strip-widths-12-13.md) is AI-reviewed. |
+| 001 | [Sub-quorum coloring of rectangular grids](problems/001-subquorum-grids/README.md) | `OPEN` for unrestricted widths. Prior work covers widths 2–11; our AI-reviewed computer-assisted certificates extend the range through [width 16](proofs/001-subquorum-grids/strip-widths-14-16.md). |
 
 ## Archive
 

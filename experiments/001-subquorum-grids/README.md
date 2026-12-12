@@ -25,3 +25,5 @@ The accompanying [MILP pilot](grid_milp.py) tests the feasibility of $F+1$ color
 ## Exact all-length certificate extension
 
 See the [proof and state audit](../../proofs/001-subquorum-grids/strip-widths-12-13.md), the [independently implemented integer verifier](strip-verifier.cpp), and the [logs](logs/). The width-12 exact result supersedes the earlier floating-point pilot at 12×12 and 12×13.
+
+The [decision-diagram implementation](strip-verifier-dag.cpp) and [proof of its compression](../../proofs/001-subquorum-grids/strip-widths-14-16.md) carry the all-length range through width 16. Logs for the dense and compressed width-14 checks are retained separately.
