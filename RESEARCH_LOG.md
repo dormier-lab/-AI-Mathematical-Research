@@ -89,3 +89,5 @@
 - **001:** Recorded the project lead's operator attestation that Claude Opus 5.5 conducted the independent mathematical review and computation checks. It is not a runtime-verified identity. The frozen proof-only head and its precheck were not changed.
 
 - **002:** [Exact rational boundary certificates](experiments/002-exact-distance-domination/boundary/layer-replacement/README.md) rule out saving below ten extra centers per 46 sites by arbitrary, even nonperiodic, replacements confined to the first two layers of the fixed bulk pattern. The perpendicular costs are at least 61/6 and 10. Screening at periods 46 and 92 with deeper layers found no improvement; several cases timed out, so the numerical results are not unrestricted lower bounds.
+
+- **002:** [Exact min-plus witnesses](experiments/002-exact-distance-domination/boundary/deep-replacement/README.md) pin down the asymptotic cost of arbitrary replacements in the first three to six layers of the fixed bulk: the restricted square optimum is ($(2n^2+20n)/23+O(1)$). Two Astra routes agreed through depth six; exact replay and a finite-square regression are archived. No unrestricted square bound is claimed.

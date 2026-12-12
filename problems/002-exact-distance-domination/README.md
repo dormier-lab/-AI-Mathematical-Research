@@ -31,3 +31,4 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 
 - [Strengthened four-bar boundary certificate](../../experiments/002-exact-distance-domination/boundary/four_bar_weights.md), giving a square lower bound of $\lceil(2n^2+3n+8)/23\rceil$ for $n\ge20$.
 - [Classification of the translation-invariant minimal-density laws](../../proofs/002-exact-distance-domination/invariant-minimizers.md).
+- [Exact boundary replacement obstruction to depth six](../../experiments/002-exact-distance-domination/boundary/deep-replacement/README.md): the fixed-bulk restricted square has first-order boundary coefficient $20/23$, even with arbitrary nonperiodic replacements.
