@@ -1,0 +1,11 @@
+# Exact period-46 add-only boundary repair
+
+**Status: UNVERIFIED by an independent reviewer.** The exact search was run once by the project coordinator. This is a restricted optimum, not a lower bound for arbitrary exact-distance dominating sets.
+
+Keep every center of the fixed vertical-bar pattern in the half-plane, and allow only added centers invariant under tangential translation by 46. Let the inward coordinate be d and the tangential coordinate j. The inherited centers satisfy ad+bj modulo 46 in {0,7,14,21}, with (a,b)=(1,7) or (7,1). A general phase is no different: since gcd(b,46)=1, it is removed by translating j. Reflections also give the same cost for each opposing side.
+
+At d≥3, all twelve original distance-three offsets and the zero offset are available; only d=0,1,2 can contain holes. A useful new center lies at depth at most 5. Thus the exhaustive set-cover model enumerates every possible useful center and every hole on d≥0 with tangential coordinate taken modulo 46. It uses actual lattice offsets before taking residues, not graph distance in the quotient. In the two orientations there are 32 and 29 holes, and 122 and 136 useful unselected center orbits, respectively.
+
+The search proves a minimum of **10 added centers per 46 tangential sites in both orientations**, for each phase. For any uncovered hole, every completion must choose one center covering it, so branching over those centers is exhaustive. A branch is pruned only by a previously infeasible state with at least as large a remaining budget, or when the largest single-center contribution times the budget is less than the number of holes. All masks and arithmetic are exact. `node period46.js` reproduces the search; the captured result includes a witnessing assignment and node counts. Identical tangential periods mean changing only the global phase of this fixed bulk cannot reduce the leading side-repair cost. It can affect the ends. The previously certified construction attains the restricted optimum.
+
+This does not cover longer tangential periods, replacing inherited centers, reconstructed boundary layers, changes in bulk orientation, or unrestricted finite-square optimality. The result directs further search to those options rather than to additional period-46 add-only masks.
