@@ -143,3 +143,64 @@ g++ -O3 -march=native -std=c++17 -Wall -Wextra -pedantic donor_deep.cpp -o donor
 ./donor_deep > donor_deep.replay
 cmp donor_deep.replay donor_deep.log
 ```
+
+## Local follow-up: a residual budget behind the charged front
+
+**Status: UNVERIFIED by independent review.** This uses the checked
+front and the same EC budget, without rerunning or extending the
+state enumeration. It does not improve the unrestricted coefficient.
+
+Consider a legal period-$p=46m$ standard-backed side with surplus
+$s=K-4wm$. Group its centers exactly as in the main proof, using
+whole ordinary straight three- and four-components and treating
+the rest as singletons. Write $a(P)$ for anchor depth and $C_P$
+for the full group footprint, counted without internal duplicates.
+All counts below are per tangential period. Let $S_{\ge11}$ count
+singleton groups at depth at least 11 and let
+$R_{\ge17}=\sum_{x\ge17,y\bmod p}(\mu(x,y)-1)_+$, where $\mu$
+counts all groups covering the site. Also put
+$$
+ D_{\rm shallow}=\sum_{P:a(P)\ge11}
+   \bigl(6|C_P\cap\{x=8\}|+7|C_P\cap\{x=9\}|\bigr)
+$$
+with multiplicities across footprint translates in one period.
+Even a bar crossing the tangential seam is counted once per period,
+using its unquotiented footprint. Then
+$$
+ 16(S_{\ge11}+R_{\ge17})+D_{\rm shallow}
+ \le 1104s-6072m. \tag{R}
+$$
+In particular for $p=46$ and $s=6$, the combined count of deep
+singleton groups and deep repeated hits is at most 34.
+
+To see this, use DONOR's opposite-side doubling at fixed transverse
+width $T$, chosen large enough to retain both defect regions
+and their local neighborhoods separately. Take length $qp$ and
+fill its end strips as usual, so $G=46qs+O(T)$. Away from an
+$O(1)$ number of end columns, the defects and group types at
+either long side agree with the original periodic side. The
+staged certificate pays at least $64qp-O(1)$ on each long side
+using only anchor depths at most 10 and repeated sites at depths
+at most 16. In the nonnegative EC budget these entries are
+disjoint from the residual entries counted below, and the two
+long-side regions can be kept disjoint by the choice of $T$.
+
+A group anchored at depth at least 11 has no exterior hits and
+has footprints only at depths at least eight. Behind this side
+the weight is 16 except for weights 10 and 9 at depths eight
+and nine. The EC baseline slack of an interior singleton is
+$184+40-16\cdot13=16$; that of a straight three-bar is
+$3\cdot184+40-16\cdot37=0$; and that of a straight four-bar is
+$4\cdot184-16\cdot46=0$. Thus the static slack on the deep groups
+is exactly $16S_{\ge11}+D_{\rm shallow}$ per period away from
+tangential ends. Repeated sites at depths at least 17 have weight
+16; they charge an additional $16R_{\ge17}$. The eventual perfect
+tail gives no residual contribution at arbitrarily large depth.
+The EC budget gives
+$$
+ 128qp+2q\bigl(16(S_{\ge11}+R_{\ge17})+D_{\rm shallow}\bigr)
+ \le 48\cdot46qs-136qp+O(T)+O(1).
+$$
+Divide by $2q$ and let $q$ grow. This proves (R). The budget
+does not charge all deep straight triples a positive amount, and
+does not exclude $s=6$; use it as a filter, not a sharp theorem.
