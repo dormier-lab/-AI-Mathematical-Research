@@ -1,0 +1,12 @@
+Centers 57; unique uncovered target (0, 35)
+Forced witness alternatives [(0, 32), (0, 35), (0, 38), (1, 33), (1, 37), (2, 34), (2, 36), (3, 35)]
+(0, 32) residual demands 416 max load 10000 weight 431217 budget 430000
+(0, 35) residual demands 416 max load 10000 weight 433542 budget 430000
+(0, 38) residual demands 416 max load 10000 weight 431930 budget 430000
+(1, 33) residual demands 414 max load 10000 weight 431531 budget 430000
+(1, 37) residual demands 414 max load 10000 weight 432477 budget 430000
+(2, 34) residual demands 412 max load 10000 weight 432573 budget 430000
+(2, 36) residual demands 412 max load 10000 weight 433037 budget 430000
+(3, 35) residual demands 411 max load 10000 weight 432061 budget 430000
+Minimum weight 431217 at scale 10000
+Each forced branch: at least 13 + 1 + 44 = 58 centers; 58 suffice.

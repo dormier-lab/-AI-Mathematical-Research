@@ -47,3 +47,5 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Best reviewed unconditional lower bound](../../experiments/002-exact-distance-domination/boundary/boundary_reserve.md): $E_n\ge\lceil(1088n-391)/192\rceil$ for $n\ge24$, and $\liminf E_n/n\ge17/3$.
 - [Reviewed five-column boundary charge](../../experiments/002-exact-distance-domination/boundary/edge_charge.md): $\liminf E_n/n\ge199/33$.
 - [Independently replayed depth-ten fixed-bulk obstruction](../../experiments/002-exact-distance-domination/boundary/deep-replacement/depth-ten/WIDTH-10.md).
+- [A reproducible one-hole near-witness and a conditional 13-pin obstruction](../../experiments/002-exact-distance-domination/boundary/attached-interface-search/PIN.md).
+- [A linear-in-period depth ceiling for counterexamples](../../proofs/002-exact-distance-domination/linear-width-for-side-counterexamples.md), allowing a change of tail orientation.
