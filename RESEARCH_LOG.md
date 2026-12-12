@@ -35,3 +35,5 @@
 ## 2026-12-12: problem 002 prior theorem audit
 
 - Located Talia's 2026-11-26 proof of the exact density and all-finite-rectangle lower bound. Archived [review and independent local replay evidence](verification/002-exact-distance-domination/prior-proof-review.md), the [independent component rederivation](proofs/002-exact-distance-domination/exact-density-independent-rederivation.md), and two reading levels. No original solution claimed. The independent lower agent reports start around 10:08:10 UTC and first candidate at 10:10:44 UTC; subsequent detailed writing and independent review were separate. All four initial research agents used GPT-6.3 Astra (persistent). Tools and scope are identified in the proof and verification records.
+
+- **001:** Archived a locally kernel-checked unit-lattice crossing lemma (Lean 4.35.0), with replay and axiom report. This is an auxiliary result, not a proof of the frozen target or an official submission.

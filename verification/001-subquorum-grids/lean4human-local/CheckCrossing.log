@@ -1,0 +1,25 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d  Sahbi/Crossing.lean
+ff1f0eb6c6b74460109d43d5e5e3fd18ef2b382aaf6c169b632992d57bf67c3d  CheckCrossing.lean
+inductive Sahbi.Crossing.Walk : (Sahbi.Crossing.Point → Prop) → Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop
+number of parameters: 2
+constructors:
+Sahbi.Crossing.Walk.start : ∀ {A : Sahbi.Crossing.Point → Prop} {a : Sahbi.Crossing.Point},
+  A a → Sahbi.Crossing.Walk A a a
+Sahbi.Crossing.Walk.next : ∀ {A : Sahbi.Crossing.Point → Prop} {a b c : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Walk A a b → Sahbi.Crossing.Step b c → A c → Sahbi.Crossing.Walk A a c
+def Sahbi.Crossing.Step : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => Sahbi.Crossing.Hor u v ∨ Sahbi.Crossing.Ver u v
+def Sahbi.Crossing.Ver : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => u.fst = v.fst ∧ (u.snd + 1 = v.snd ∨ v.snd + 1 = u.snd)
+def Sahbi.Crossing.Hor : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => u.snd = v.snd ∧ (u.fst + 1 = v.fst ∨ v.fst + 1 = u.fst)
+Sahbi.Crossing.meet {A B : Sahbi.Crossing.Point → Prop} {a b p q : Sahbi.Crossing.Point} (h : Sahbi.Crossing.Walk A a b)
+  (k : Sahbi.Crossing.Walk B p q) (hy : ∀ (z : Sahbi.Crossing.Point), A z → p.snd ≤ z.snd ∧ z.snd < q.snd)
+  (hx : ∀ (z : Sahbi.Crossing.Point), B z → a.fst < z.fst ∧ z.fst ≤ b.fst) : ∃ z, A z ∧ B z
+Sahbi.Crossing.meet_closed {A B : Sahbi.Crossing.Point → Prop} {a b p q : Sahbi.Crossing.Point}
+  (h : Sahbi.Crossing.Walk A a b) (k : Sahbi.Crossing.Walk B p q)
+  (hy : ∀ (z : Sahbi.Crossing.Point), A z → p.snd ≤ z.snd ∧ z.snd ≤ q.snd)
+  (hx : ∀ (z : Sahbi.Crossing.Point), B z → a.fst ≤ z.fst ∧ z.fst ≤ b.fst) : ∃ z, A z ∧ B z
+'Sahbi.Crossing.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.meet_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
