@@ -43,3 +43,4 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Unconditional boundary lower coefficient](../../experiments/002-exact-distance-domination/boundary/free_side20.md): $\liminf E_n/n\ge3398/1125>3$.
 - [Effective bounds for each fixed gap below 20](../../proofs/002-exact-distance-domination/effective-side-extraction.md).
 - [Residue flux and mixed-side necessary conditions](../../experiments/002-exact-distance-domination/boundary/residue-flux/FLUX.md): pure parallel and perpendicular four-bar boundary minima of 12 and 18 extra centers per 46 sites.
+- [Stronger unconditional lower bound](../../experiments/002-exact-distance-domination/boundary/split_stability.md): $E_n\ge\lceil(1731n+397)/393\rceil$ for $n\ge24$, so $\liminf E_n/n\ge577/131$.
