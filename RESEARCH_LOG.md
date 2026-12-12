@@ -42,3 +42,6 @@
 
 - **001:** Independently replayed the degree-four color reduction, degree-two color-to-dissociation conversion, and constructive lower bounds on the pinned Lean and Mathlib. Their bridge to the frozen target and the upper bounds remain in progress.
 - **002:** Independently reviewed periodic equality classification: equality forces straight four-bar footprints to partition the lattice, and the geometric local rules force the original lattice pattern up to translation and a square-grid symmetry. No classification of all sets with merely asymptotic optimal density is claimed.
+
+- **001:** Replayed the precise equivalence with the frozen Lean4Human target, the full positive one-row/one-column cases, and the doubled-grid incompatibility theorem for port routes. The combinatorial construction of its traversal witnesses remains open in the formalization; there is no complete `wishpool_solution`.
+- **002:** Quantitative bar stability is independently AI-reviewed: the number of selected vertices off the ordinary straight four-bars is at most three times `23M-2N` per period.

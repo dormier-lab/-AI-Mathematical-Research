@@ -1,0 +1,55 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d  Sahbi/Crossing.lean
+d0f64d25f84afe8730fcbdbcce9975b96e9247a198cb619e0cccf9015ee41fb4  Sahbi/PortGeometry.lean
+ba9af76d3614c1a8414f25760ef99a3cf251b2e62d2075f38e3a8d4c2e07f330  CheckPortGeometry.lean
+inductive Sahbi.Crossing.Route : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) →
+    (Sahbi.Crossing.Point → Prop) → Int → Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop
+number of parameters: 4
+constructors:
+Sahbi.Crossing.Route.stay : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h x y : Int},
+  Sahbi.Crossing.Port B h x y → Sahbi.Crossing.Route O A B h (x, y) (x, y)
+Sahbi.Crossing.Route.send : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h x y : Int},
+  Sahbi.Crossing.Port B h x y →
+    Sahbi.Crossing.Port B h (x + 1) y → Sahbi.Crossing.Request O x y → Sahbi.Crossing.Route O A B h (x, y) (x + 1, y)
+Sahbi.Crossing.Route.bridge : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t u v : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Port B h s.fst s.snd →
+    Sahbi.Crossing.Port B h t.fst t.snd →
+      Sahbi.Crossing.Touches s u →
+        Sahbi.Crossing.Touches t v → Sahbi.Crossing.Walk A u v → Sahbi.Crossing.Route O A B h s t
+Sahbi.Crossing.Route.symm : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Route O A B h s t → Sahbi.Crossing.Route O A B h t s
+Sahbi.Crossing.Route.trans : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t r : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Route O A B h s t → Sahbi.Crossing.Route O A B h t r → Sahbi.Crossing.Route O A B h s r
+def Sahbi.Crossing.Traversal : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → Int → Int → Prop :=
+fun O A B w h =>
+  ∃ y z,
+    Sahbi.Crossing.Port B h 0 y ∧
+      Sahbi.Crossing.Port B h (w - 1) z ∧
+        Sahbi.Crossing.Request O (-1) y ∧
+          Sahbi.Crossing.Request O (w - 1) z ∧ Sahbi.Crossing.Route O A B h (0, y) (w - 1, z)
+def Sahbi.Crossing.Port : (Sahbi.Crossing.Point → Prop) → Int → Int → Int → Prop :=
+fun B h x y => 0 ≤ y ∧ y + 1 < h ∧ ¬Sahbi.Crossing.Full B x y
+def Sahbi.Crossing.Request : (Sahbi.Crossing.Point → Prop) → Int → Int → Prop :=
+fun O x y =>
+  Sahbi.Crossing.Full O x y ∧ Sahbi.Crossing.EmptyPair O (x + 1) y ∨
+    Sahbi.Crossing.EmptyPair O x y ∧ Sahbi.Crossing.Full O (x + 1) y
+Sahbi.Crossing.separated {O A B : Sahbi.Crossing.Point → Prop} {z : Sahbi.Crossing.Point}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (ha : Sahbi.Crossing.Allowed O A B z)
+  (hb :
+    Sahbi.Crossing.Allowed (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A)
+      (Prod.swap z)) :
+  False
+Sahbi.Crossing.not_both {O A B : Sahbi.Crossing.Point → Prop} {w h : Int}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hh : Sahbi.Crossing.Across O A B w h)
+  (hv : Sahbi.Crossing.Across (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w) :
+  False
+Sahbi.Crossing.incompatible {O A B : Sahbi.Crossing.Point → Prop} {w h : Int}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hA : Sahbi.Crossing.InHeight A h)
+  (hB : Sahbi.Crossing.InHeight (Sahbi.Crossing.flipSet B) w) (r : Sahbi.Crossing.Traversal O A B w h)
+  (s : Sahbi.Crossing.Traversal (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w) :
+  False
+'Sahbi.Crossing.separated' depends on axioms: [propext]
+'Sahbi.Crossing.not_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]

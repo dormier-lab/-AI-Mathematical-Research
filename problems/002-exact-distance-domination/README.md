@@ -19,3 +19,9 @@ Proposition 2.2 proves the limit equals the infimum of finite square ratios, by 
 Seek a sharp charging inequality or a certified local obstruction; search for periodic improvements; archive exact methods, both successful and failed. Numerical optimization is evidence only until linked to a checked certificate and a mathematical theorem on its scope. The dated literature review will be maintained separately.
 
 **Literature watch (2026-12-12):** A [public research-log entry](https://github.com/spacexun2/bb6-research/commit/678fd71b0bad7dd96fa9f51f7de91c11f0df5598) and a [subsequent report](https://open-author-production.up.railway.app/files/272eef57-4375-4d39-a63e-f802f10263bc.pdf) cite an earlier radius-three theorem. This initial lead was confirmed: the [proof review](../../verification/002-exact-distance-domination/prior-proof-review.md) records the exact source, replays and scope. See the [independent rederivation](../../proofs/002-exact-distance-domination/exact-density-independent-rederivation.md), [research summary](../../proofs/002-exact-distance-domination/research-overview.md), and [M2 reading guide](../../proofs/002-exact-distance-domination/m2-reading-guide.md).
+
+## Further results (AI-reviewed)
+
+- [Finite upper bound with sparse boundary repair](../../experiments/002-exact-distance-domination/boundary/boundary.md), with an integer certificate.
+- [Classification of periodic minimizers](../../proofs/002-exact-distance-domination/periodic-equality.md).
+- [Quantitative stability](../../proofs/002-exact-distance-domination/bar-stability.md): of $M$ centers per period of $N$ lattice sites, at most $3(23M-2N)$ lie outside straight four-site components.

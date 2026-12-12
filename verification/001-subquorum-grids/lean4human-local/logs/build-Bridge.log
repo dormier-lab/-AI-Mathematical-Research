@@ -1,0 +1,9 @@
+Sat Dec 12 10:21:14 UTC 2026
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+4a73444796550f12be99e43eed2895fe912c179dd76db4c7fe202580de3241fa  Bridge.lean
+'target_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.106s
+user	0m4.706s
+sys	0m2.375s
+Sat Dec 12 10:21:21 UTC 2026

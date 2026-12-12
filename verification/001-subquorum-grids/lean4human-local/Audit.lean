@@ -1,5 +1,4 @@
-import Sahbi.Reduction
-import Sahbi.Lower
+import Sahbi.Paths
 
 #check Sahbi.reduction
 #check Sahbi.reduced
@@ -10,3 +9,12 @@ import Sahbi.Lower
 #print axioms Sahbi.degree_two
 #print axioms Sahbi.bound_diss
 #print axioms Sahbi.bound_colors
+
+#check Sahbi.grid_degree
+#check Sahbi.grid_reduction
+#check Sahbi.one_row
+#check Sahbi.one_column
+#print axioms Sahbi.grid_degree
+#print axioms Sahbi.grid_reduction
+#print axioms Sahbi.one_row
+#print axioms Sahbi.one_column

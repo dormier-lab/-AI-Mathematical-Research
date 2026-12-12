@@ -1,0 +1,106 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+17e7016c8ee986f72fad9723871517d58a83c5d4f621e974cda520b76cb31eca  Sahbi/Degrees.lean
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d  Sahbi/Crossing.lean
+4a73444796550f12be99e43eed2895fe912c179dd76db4c7fe202580de3241fa  Bridge.lean
+4bab4e9b9e76b62da72c061ca8d628ba264d0f92793bf170ff43f46788633386  Sahbi/Lower.lean
+53b17cef8b96f65240ab84db2427f3c5e26e748d59b6d580a6328f023b671696  Audit.lean
+ba9af76d3614c1a8414f25760ef99a3cf251b2e62d2075f38e3a8d4c2e07f330  CheckPortGeometry.lean
+c38cf373d88bd54d7f249a7f9ad95a0152de59d973fd8cbf2023fa50d5fa9fbc  Sahbi/Model.lean
+cc64fcbdf1656f0a84ceabd97839f1dcbe02e93f42cb2fa66c73513477c72974  Sahbi/Reduction.lean
+d0f64d25f84afe8730fcbdbcce9975b96e9247a198cb619e0cccf9015ee41fb4  Sahbi/PortGeometry.lean
+d7f5bb321261c50926c1d8aa69b865cfa8d03f3b96e13ed04b22f0329707fa14  Sahbi/Paths.lean
+e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8  Target.lean
+ff1f0eb6c6b74460109d43d5e5e3fd18ef2b382aaf6c169b632992d57bf67c3d  CheckCrossing.lean
+Sahbi.reduction {V : Type} {k : ℕ} {R : V → V → Prop} (hir : ∀ (v : V), ¬R v v) (hsym : ∀ {x y : V}, R x y → R y x)
+  (hd : Sahbi.DegBound R 4) (h : k ∈ Sahbi.Colors R) : ∃ T c, Sahbi.reduced R T c
+Sahbi.reduced {V : Type} {k : ℕ} (R : V → V → Prop) (A : Finset V) (c : V → Fin k) : Prop
+Sahbi.degree_two {V : Type} {k : ℕ} {R : V → V → Prop} (hir : ∀ (v : V), ¬R v v) (hsym : ∀ {x y : V}, R x y → R y x)
+  (hd : Sahbi.DegBound R 2) (h : k ∈ Sahbi.Colors R) : k ∈ Sahbi.Diss R
+Sahbi.bound_diss (m n : ℕ) : Sahbi.bound m n ∈ Sahbi.Diss Sahbi.Adj
+Sahbi.bound_colors {m n : ℕ} (hm : 1 ≤ m) (hn : 1 ≤ n) : Sahbi.bound m n ∈ Sahbi.Colors Sahbi.Adj
+'Sahbi.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.bound_diss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.bound_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.grid_degree {m n : ℕ} : Sahbi.DegBound Sahbi.Adj 4
+Sahbi.grid_reduction {m n k : ℕ} (h : k ∈ Sahbi.Colors Sahbi.Adj) : ∃ T c, Sahbi.reduced Sahbi.Adj T c
+Sahbi.one_row {n : ℕ} (hn : 1 ≤ n) : Sahbi.Goal 1 n
+Sahbi.one_column {m : ℕ} (hm : 1 ≤ m) : Sahbi.Goal m 1
+'Sahbi.grid_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.grid_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.one_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.one_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+inductive Sahbi.Crossing.Walk : (Sahbi.Crossing.Point → Prop) → Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop
+number of parameters: 2
+constructors:
+Sahbi.Crossing.Walk.start : ∀ {A : Sahbi.Crossing.Point → Prop} {a : Sahbi.Crossing.Point},
+  A a → Sahbi.Crossing.Walk A a a
+Sahbi.Crossing.Walk.next : ∀ {A : Sahbi.Crossing.Point → Prop} {a b c : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Walk A a b → Sahbi.Crossing.Step b c → A c → Sahbi.Crossing.Walk A a c
+def Sahbi.Crossing.Step : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => Sahbi.Crossing.Hor u v ∨ Sahbi.Crossing.Ver u v
+def Sahbi.Crossing.Ver : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => u.fst = v.fst ∧ (u.snd + 1 = v.snd ∨ v.snd + 1 = u.snd)
+def Sahbi.Crossing.Hor : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => u.snd = v.snd ∧ (u.fst + 1 = v.fst ∨ v.fst + 1 = u.fst)
+Sahbi.Crossing.meet {A B : Sahbi.Crossing.Point → Prop} {a b p q : Sahbi.Crossing.Point} (h : Sahbi.Crossing.Walk A a b)
+  (k : Sahbi.Crossing.Walk B p q) (hy : ∀ (z : Sahbi.Crossing.Point), A z → p.snd ≤ z.snd ∧ z.snd < q.snd)
+  (hx : ∀ (z : Sahbi.Crossing.Point), B z → a.fst < z.fst ∧ z.fst ≤ b.fst) : ∃ z, A z ∧ B z
+Sahbi.Crossing.meet_closed {A B : Sahbi.Crossing.Point → Prop} {a b p q : Sahbi.Crossing.Point}
+  (h : Sahbi.Crossing.Walk A a b) (k : Sahbi.Crossing.Walk B p q)
+  (hy : ∀ (z : Sahbi.Crossing.Point), A z → p.snd ≤ z.snd ∧ z.snd ≤ q.snd)
+  (hx : ∀ (z : Sahbi.Crossing.Point), B z → a.fst ≤ z.fst ∧ z.fst ≤ b.fst) : ∃ z, A z ∧ B z
+'Sahbi.Crossing.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.meet_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+inductive Sahbi.Crossing.Route : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) →
+    (Sahbi.Crossing.Point → Prop) → Int → Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop
+number of parameters: 4
+constructors:
+Sahbi.Crossing.Route.stay : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h x y : Int},
+  Sahbi.Crossing.Port B h x y → Sahbi.Crossing.Route O A B h (x, y) (x, y)
+Sahbi.Crossing.Route.send : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h x y : Int},
+  Sahbi.Crossing.Port B h x y →
+    Sahbi.Crossing.Port B h (x + 1) y → Sahbi.Crossing.Request O x y → Sahbi.Crossing.Route O A B h (x, y) (x + 1, y)
+Sahbi.Crossing.Route.bridge : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t u v : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Port B h s.fst s.snd →
+    Sahbi.Crossing.Port B h t.fst t.snd →
+      Sahbi.Crossing.Touches s u →
+        Sahbi.Crossing.Touches t v → Sahbi.Crossing.Walk A u v → Sahbi.Crossing.Route O A B h s t
+Sahbi.Crossing.Route.symm : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Route O A B h s t → Sahbi.Crossing.Route O A B h t s
+Sahbi.Crossing.Route.trans : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t r : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Route O A B h s t → Sahbi.Crossing.Route O A B h t r → Sahbi.Crossing.Route O A B h s r
+def Sahbi.Crossing.Traversal : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → Int → Int → Prop :=
+fun O A B w h =>
+  ∃ y z,
+    Sahbi.Crossing.Port B h 0 y ∧
+      Sahbi.Crossing.Port B h (w - 1) z ∧
+        Sahbi.Crossing.Request O (-1) y ∧
+          Sahbi.Crossing.Request O (w - 1) z ∧ Sahbi.Crossing.Route O A B h (0, y) (w - 1, z)
+def Sahbi.Crossing.Port : (Sahbi.Crossing.Point → Prop) → Int → Int → Int → Prop :=
+fun B h x y => 0 ≤ y ∧ y + 1 < h ∧ ¬Sahbi.Crossing.Full B x y
+def Sahbi.Crossing.Request : (Sahbi.Crossing.Point → Prop) → Int → Int → Prop :=
+fun O x y =>
+  Sahbi.Crossing.Full O x y ∧ Sahbi.Crossing.EmptyPair O (x + 1) y ∨
+    Sahbi.Crossing.EmptyPair O x y ∧ Sahbi.Crossing.Full O (x + 1) y
+Sahbi.Crossing.separated {O A B : Sahbi.Crossing.Point → Prop} {z : Sahbi.Crossing.Point}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (ha : Sahbi.Crossing.Allowed O A B z)
+  (hb :
+    Sahbi.Crossing.Allowed (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A)
+      (Prod.swap z)) :
+  False
+Sahbi.Crossing.not_both {O A B : Sahbi.Crossing.Point → Prop} {w h : Int}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hh : Sahbi.Crossing.Across O A B w h)
+  (hv : Sahbi.Crossing.Across (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w) :
+  False
+Sahbi.Crossing.incompatible {O A B : Sahbi.Crossing.Point → Prop} {w h : Int}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hA : Sahbi.Crossing.InHeight A h)
+  (hB : Sahbi.Crossing.InHeight (Sahbi.Crossing.flipSet B) w) (r : Sahbi.Crossing.Traversal O A B w h)
+  (s : Sahbi.Crossing.Traversal (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w) :
+  False
+'Sahbi.Crossing.separated' depends on axioms: [propext]
+'Sahbi.Crossing.not_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]

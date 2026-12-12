@@ -24,3 +24,11 @@ The following modules were separately replayed successfully with Lean 4.35.0 and
 - `Sahbi.bound_diss` and `Sahbi.bound_colors` prove the two-direction periodic lower bounds for the auxiliary grid model.
 
 Compile `Model`, `Reduction` and `Lower`, in that order, using the same `lean -o Modules/Sahbi/<Name>.olean Modules/Sahbi/<Name>.lean` command with the pinned Mathlib package paths also on `LEAN_PATH`, then run `lean Audit.lean`. The axiom report contains only the same three standard dependencies. These modules use an auxiliary formulation; they do not yet prove the locked target or all upper bounds.
+
+## Frozen target, path cases and port geometry
+
+- `Bridge.lean` checks `wishpool_target_prop ↔ ∀ m n, 1 ≤ m → 1 ≤ n → Sahbi.Goal m n` over the frozen upstream `Target.lean` (see [readiness report](../lean4human-readiness.md)). The bridge is an equivalence, not a proof of either side for all dimensions.
+- `Sahbi.one_row` and `Sahbi.one_column` prove the auxiliary goal in all positive dimensions with one side equal to one, including 1×1. The proof uses the degree-two reduction, the bound in triples, and the explicit construction.
+- `Sahbi.Crossing.incompatible` formalizes the port-route geometry of the odd-by-odd proof: full and half requests plus the bridges can be realized on the doubled integer lattice. Opposing traversals with disjoint bridge supports and the stated height bounds cannot coexist. The counting derivation of those assumptions is not yet formalized.
+
+For the whole replay, place an unchanged copy of upstream `Target.lean` from the pinned commit in this directory (do not edit it). In the configured Lean and Mathlib environment, build `Model Reduction Lower Degrees Paths Crossing PortGeometry` in that order, then run `lean -o Target.olean Target.lean` and `lean` on each of `Audit.lean Bridge.lean CheckCrossing.lean CheckPortGeometry.lean`. See [clean-directory replay](logs/replay-all-2026-12-12.log). These proof modules, bridge, tests and log are checkpoints only. There is no complete submission tree or official validation receipt.
