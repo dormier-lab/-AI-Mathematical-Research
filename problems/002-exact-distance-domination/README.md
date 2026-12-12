@@ -37,3 +37,5 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Best archived finite-square upper bound](../../experiments/002-exact-distance-domination/boundary/twenty-corners/TWENTY.md): subtractive constant 90 for every $n\ge24$, including the separate 82-center certificate for $n=27$.
 - [Depth-nine fixed-core theorem](../../experiments/002-exact-distance-domination/boundary/deep-replacement/independent/WIDTH-9.md): exact certificate with unrestricted nonperiodic replacements outside the prescribed interior.
 - [Six-layer collar transplantation](../../proofs/002-exact-distance-domination/six-layer-collar.md): with the collar fixed, optimizing or fixing the interior gives the same finite optimum. The assertion remains conditional on that collar being present.
+- [24-by-24 corner certificate](../../experiments/002-exact-distance-domination/boundary/twentyfour-corners/TWENTYFOUR.md): uniform $E_n\le20n-101$ for $n\ge24$.
+- [Robust collar inequality](../../experiments/002-exact-distance-domination/boundary/robust-collar/ROBUST.md): controlled repair for deviations from one phase.
