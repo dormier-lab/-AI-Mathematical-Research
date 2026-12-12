@@ -5,7 +5,7 @@
 - [Exact Solution.lean](lean/proofs/proposition/Solution.lean) and [54 required helpers](lean/proofs/proposition/Modules/Sahbi).
 - [Exact Lean check and axiom log](verification/local-exact-target.log), [source digests](verification/source-manifest.sha256), and [independent helper replay](verification/helper-replay.md).
 - [Local reproducibility instructions](verification/LOCAL_REPLAY.md), [mathematical proof changes](PROOF-CHANGES.md), and [draft PR text](PR-DRAFT.md).
-- [Independent Claude manuscript review](../../verification/001-subquorum-grids/claude-independent-review.md) and [licensing checklist](../../verification/001-subquorum-grids/third-party-materials.md).
+- [Independent Claude manuscript review](../../../verification/001-subquorum-grids/claude-independent-review.md) and [licensing checklist](../../../verification/001-subquorum-grids/third-party-materials.md).
 
 The submission-shaped content is only the 55 Lean files under `lean/proofs/proposition/`. Keep everything else in this research archive, outside the actual proof PR. The physical upstream base is `a3a50c998c2228e5d111b0f025d580d6375966de`; frozen target SHA-256 `e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8`; Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`; Mathesis `d1b183641e0034958572fd9d11ea0f424bd7d938`. The compiled `Solution.lean` hash is `915f98f708ef41b0ddf2a39e7674e85e09ced8afd1e71bc7a967db1b422793e7`. The locally computed Mathesis project digest is `c5a7535e8fc63eb95b633b5f69a154293e48ff9241e0564648a14613111e2559`, not a platform receipt.
 
