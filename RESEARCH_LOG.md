@@ -27,3 +27,7 @@
 ## 2026-12-12: problem 002
 
 - Registered [problem 002](problems/002-exact-distance-domination/README.md) against Das, Das and Sadhukhan, arXiv:2607.29648v2, §5. Opened separate literature, lower-bound, construction, and exact-search tracks using GPT-6.3 Astra (persistent). No change to problem 001 or its proof status.
+
+## 2026-12-12: project 001 formalization track
+
+- Started the separate [Lean4Human readiness audit](verification/001-subquorum-grids/lean4human-readiness.md); exact target and version are pinned. Added a [path boundary proof](proofs/001-subquorum-grids/positive-dimensions-completion.md) for positive sides equal to one. Local Lean work is ongoing. No fork, PR, public resolution announcement or official verification receipt.
