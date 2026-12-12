@@ -1,9 +1,9 @@
 # Width ten by compressing identical future clauses
 
-**Status: UNVERIFIED candidate.** This is an exact computer-assisted
+**Status: AI-REVIEWED, not formally verified.** The coordinator reviewed the compression, full period seam identification and transition accounting, and independently rebuilt and reran both orientations; the output matched byte for byte. This is an exact computer-assisted
 extension for a prescribed core, not a result of this order for
 unrestricted domination. It builds on the width-seven/eight event
-reductions and the [width-nine dominance argument](WIDTH-9.md).
+reductions and the [width-nine dominance argument](../independent/WIDTH-9.md).
 
 ## Claim
 

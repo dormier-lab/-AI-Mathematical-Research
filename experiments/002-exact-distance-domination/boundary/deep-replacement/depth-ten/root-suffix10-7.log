@@ -1,0 +1,3 @@
+a=7 w=10 pass=1 total=46 step=46 live=62 keys=145191 peak=9238945 stable=0
+a=7 w=10 pass=2 total=96 step=50 live=62 keys=406753 peak=4393522 stable=0
+a=7 w=10 pass=3 total=146 step=50 live=62 keys=406753 peak=5844296 stable=1
