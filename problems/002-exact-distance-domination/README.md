@@ -25,3 +25,6 @@ Seek a sharp charging inequality or a certified local obstruction; search for pe
 - [Finite upper bound with sparse boundary repair](../../experiments/002-exact-distance-domination/boundary/boundary.md), with an integer certificate.
 - [Classification of periodic minimizers](../../proofs/002-exact-distance-domination/periodic-equality.md).
 - [Quantitative stability](../../proofs/002-exact-distance-domination/bar-stability.md): of $M$ centers per period of $N$ lattice sites, at most $3(23M-2N)$ lie outside straight four-site components.
+
+- [Positive linear boundary cost](../../experiments/002-exact-distance-domination/boundary/boundary_lower.md). For squares the error above $2n^2/23$ is of order $n$, not merely bounded above by a linear term.
+- [Planar path-neighborhood rigidity](../../proofs/002-exact-distance-domination/planar-path-rigidity.md), for ordinary Manhattan neighborhoods of all radii and bar lengths at least three, extending the geometric part of the periodic equality proof.

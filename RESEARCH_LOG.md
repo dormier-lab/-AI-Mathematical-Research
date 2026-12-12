@@ -45,3 +45,6 @@
 
 - **001:** Replayed the precise equivalence with the frozen Lean4Human target, the full positive one-row/one-column cases, and the doubled-grid incompatibility theorem for port routes. The combinatorial construction of its traversal witnesses remains open in the formalization; there is no complete `wishpool_solution`.
 - **002:** Quantitative bar stability is independently AI-reviewed: the number of selected vertices off the ordinary straight four-bars is at most three times `23M-2N` per period.
+
+- **002:** The signed-boundary certificate forces `23M-2mn >= (m+n)/2+18` for both dimensions at least 14. With the verified upper construction this proves a genuine linear finite-size correction. Independent validation covered the finite-boundary credit argument and the complete (8×8) weight table.
+- **002:** The planar tiling rigidity argument extends to every radius at least one and every bar length at least three. This concerns ordinary closed neighborhoods, not every exact-distance domination problem. Independent review passed; priority is unclaimed.
