@@ -10,8 +10,71 @@
   "workflow_url": "https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423",
   "state_at_trigger": "queued",
   "intended_job": "Fork proof precheck",
-  "official_result": null,
+  "official_result": "success",
   "target_digest": "e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8",
   "local_solution_digest": "c5a7535e8fc63eb95b633b5f69a154293e48ff9241e0564648a14613111e2559",
-  "proof_pr_submitted": false
+  "proof_pr_submitted": false,
+  "checked_base_sha": "a3a50c998c2228e5d111b0f025d580d6375966de",
+  "job_id": 150616469088,
+  "job_url": "https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088",
+  "step": {
+    "name": "Verified against a3a50c998c2228e5d111b0f025d580d6375966de without trureturing",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 8
+  },
+  "run_started_at": "2026-12-12T11:35:07Z",
+  "run_updated_at": "2026-12-12T11:46:24Z",
+  "comparator": {
+    "stages": [
+      {
+        "stage": "startup",
+        "elapsed_ms": 75
+      },
+      {
+        "stage": "resolve",
+        "elapsed_ms": 1622
+      },
+      {
+        "stage": "build_challenge",
+        "elapsed_ms": 50904
+      },
+      {
+        "stage": "export_challenge",
+        "elapsed_ms": 19071
+      },
+      {
+        "stage": "build_solution",
+        "elapsed_ms": 64749
+      },
+      {
+        "stage": "export_solution",
+        "elapsed_ms": 5923
+      },
+      {
+        "stage": "compare_declarations",
+        "elapsed_ms": 1694
+      },
+      {
+        "stage": "nanoda",
+        "elapsed_ms": 3017
+      },
+      {
+        "stage": "lean_kernel",
+        "elapsed_ms": 6939
+      }
+    ],
+    "last_stage": "complete",
+    "elapsed_ms": 154003,
+    "deadline_ms": 21600000,
+    "outcome": "accepted",
+    "resources": {
+      "cpu_max": "200000 100000",
+      "memory_max": "5368709120",
+      "memory_peak_bytes": 5368709120,
+      "pids_max": "128",
+      "oom_kills": 0
+    }
+  },
+  "trusted_pr_receipt": false
 }

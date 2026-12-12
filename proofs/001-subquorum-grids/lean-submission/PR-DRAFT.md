@@ -19,7 +19,7 @@ Proposed diff: only `lean/proofs/proposition/Solution.lean` and its necessary he
 ## Verification to be bound to the exact head
 
 - Local Lean compilation, exact statement audit, independent Lean export replay and NanoDa: see the accompanying manifests and logs for the current candidate.
-- Fork proof precheck: add the actual run link, commit and result once obtained; never infer a pass.
+- [Official fork proof precheck](https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088): passed, attempt 1, exact head `aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8`, upstream base `a3a50c998c2228e5d111b0f025d580d6375966de`; Mathesis comparator reported `accepted` in 154.003 s. The run is not an upstream PR receipt.
 - Trusted PR replay and original Mathesis receipt: pending an authorized PR and successful platform checks. Local logs and fork precheck do not substitute for the PR receipt.
 
 ## Sources and licenses
