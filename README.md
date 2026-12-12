@@ -7,7 +7,7 @@ This repository preserves precise statements, reproducible computations, proof r
 | ID | Goal and current status | Latest verified evidence | Next action |
 | --- | --- | --- | --- |
 | 001 | [Sub-quorum coloring of rectangular grids](problems/001-subquorum-grids/README.md). Frozen Lean result **FORMALIZED**; upstream submission **BLOCKED**. | Exact theorem at unchanged frozen head; accepted fork precheck, no trusted upstream receipt. | Check both contributor-disclosure questions before submission. [State](problems/001-subquorum-grids/STATE.md) · [Handoff](problems/001-subquorum-grids/HANDOFF.md) |
-| 002 | [Exact-distance-three domination](problems/002-exact-distance-domination/README.md). Prior density $2/23$ **AI-REVIEWED**; sharp finite coefficient 20 **OPEN**. | $11\le\liminf E_n/n\le20$; all-depth period-46 surcharge at least 6. | Explore unrestricted surcharge 6–9, deep mixed seams and larger periods. [State](problems/002-exact-distance-domination/STATE.md) · [Handoff](problems/002-exact-distance-domination/HANDOFF.md) |
+| 002 | [Exact-distance-three domination](problems/002-exact-distance-domination/README.md). Prior density $2/23$ **AI-REVIEWED**; sharp finite coefficient 20 **OPEN**. | $11\le\liminf E_n/n\le20$; all-depth period-46 surcharge at least 6. | Consolidate: literature and proof review, internal manuscript, and low-frequency structural questions. [State](problems/002-exact-distance-domination/STATE.md) · [Handoff](problems/002-exact-distance-domination/HANDOFF.md) |
 
 ## Start or resume research
 
