@@ -80,4 +80,13 @@ For a normal tail with five singleton groups, [the sharp price](HFIVE.md) is 11.
 
 With six or seven singleton groups and a parallel tail, [the sharp prices](VSEVEN.md) are 10 and 11. The normal-tail classes with six or seven exceptions are not decided by these notes.
 
-[Additional exact prices](EXTRA.md) are 12 for V with eight exceptions, and 12, 10 and 11 for H with respectively six, eight and nine exceptions. The prices for V with nine and H with seven are each known to be either 9 or 13.
+[Additional exact prices](EXTRA.md) are 12 for V with eight exceptions, and 12, 10 and 11 for H with respectively six, eight and nine exceptions. The remaining [critical prices](CRITICAL.md) for V with nine and H with seven are each 13.
+
+## Consolidated exact prices through nine singleton groups
+
+| Tail | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| V | 12 | 13 | 10 | 11 | 12 | 13 | 10 | 11 | 12 | 13 |
+| H | 14 | 11 | 12 | 13 | 10 | 11 | 12 | 13 | 10 | 11 |
+
+Every minimum holds at all finite repair depths and is attained by a genuine disjoint pattern. Any period-46 improvement needs at least ten singleton groups in every same-period four-bar partition.

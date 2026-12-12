@@ -185,3 +185,5 @@ cmp h.replay hnine_fixed.log
 ```
 
 See also the [separate proof audit and exact replay](EXTRA-REVIEW.md).
+
+**Subsequent result:** [CRITICAL.md](CRITICAL.md) excludes price 9 in both H7 and V9, so 13 is sharp in both classes.
