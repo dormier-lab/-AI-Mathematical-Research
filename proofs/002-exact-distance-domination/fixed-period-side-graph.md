@@ -1,10 +1,10 @@
 # Arbitrary side depths reduce to a finite shortest-path problem at fixed period
 
-**Status: UNVERIFIED by independent review.** This does not bound the period, solve the resulting large computational problem, or decide coefficient 20.
+**Status: AI-REVIEWED, not formally verified.** An independent worker checked the boundary/source condition, the terminal padding, and the lift of any directed cycle. This does not bound the period, solve the resulting large computational problem, or decide coefficient 20.
 
 Fix a tangential period $p\in46\mathbb N$, and either orientation $(a,b)=(1,7)$ or $(7,1)$ for the bulk selections $ad+bj-t\bmod46\in\{0,7,14,21\}$. In the half-plane $d\ge0$, let $U_{p,a}$ be the infimum of $23K-2wp$ over choices of a width $w$, a periodic selection of $K$ centers in its first $w$ rows per tangential period, and a phase of this bulk retained at depths at least $w$, subject to exact-distance-three coverage.
 
-**Proposition.** The infimum is a minimum, attained at width $w\le 2^{6p}+5$. It is a finite shortest-path value in a directed graph with $2^{6p}$ vertices, at most $2^{7p}$ edges, and no negative directed cycle. In particular a better side of this period exists exactly when the shortest-path value is below $5p$.
+**Proposition.** The infimum is a minimum, attained at width $w\le 2^{6p}-1$. It is a finite shortest-path value in a directed graph with $2^{6p}$ vertices, at most $2^{7p}$ edges, and no negative directed cycle. In particular a better side of this period exists exactly when the shortest-path value is below $5p$.
 
 ## Graph
 
@@ -14,6 +14,6 @@ Attach a super-source by one arc to each six-row state that, with all negative-d
 
 ## No negative cycles
 
-Take any directed cycle in the six-row graph and repeat it indefinitely in the normal direction, with tangential period $p$. Shift consistency of consecutive six-mask windows gives a doubly periodic vertex set (including for cycles shorter than six). Every row is checked when it is the fourth row of the transition's seven-row window; repeating the masks therefore gives valid full-plane exact-distance-three coverage. All checks use true displacement offsets, not quotient-graph distances. If the cycle had negative total cost, its selection density would be less than $2/23$, contradicting the [periodic density lower bound](exact-density-independent-rederivation.md). Therefore cycles can be removed from any source-to-terminal walk without increasing its cost. Depth is six plus the number of six-row transitions, and a simple path uses at most $2^{6p}-1$ such transitions. This proves the claimed finite bound and attainability. The threshold $5p$ is the surplus corresponding to ten extra sites per 46 columns.
+Take any directed cycle in the six-row graph and repeat it indefinitely in the normal direction, with tangential period $p$. Shift consistency of consecutive six-mask windows gives a doubly periodic vertex set (including for cycles shorter than six). Every row is checked when it is the fourth row of the transition's seven-row window; repeating the masks therefore gives valid full-plane exact-distance-three coverage. All checks use true displacement offsets, not quotient-graph distances. If the cycle had negative total cost, its selection density would be less than $2/23$, contradicting the [periodic density lower bound](exact-density-independent-rederivation.md). Therefore cycles can be removed from any source-to-terminal walk without increasing its cost. A path with $h$ transitions ends with six pure rows at depths $h,\ldots,h+5$. Those six rows each have zero cost, so the effective width is $h$, not $h+6$. A simple path uses at most $2^{6p}-1$ transitions. This proves the claimed finite bound and attainability. The threshold $5p$ is the surplus corresponding to ten extra sites per 46 columns.
 
 The width bound is enormous, and the proof is not a computational recommendation. In particular it does not reduce the conjecture to a fixed finite set of periods.
