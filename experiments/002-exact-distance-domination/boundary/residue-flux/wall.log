@@ -1,0 +1,6 @@
+axial-four singleton: six distinct single extra overlaps; none suffice
+r 4 c 9 type V pair counts [2, 2, 2, 3, 4, 4, 3, 2, 2, 2] subproblems 904
+r 4 c 9 type H pair counts [2, 2, 2, 4, 2, 2, 2] subproblems 1029
+r 6 c 3 type V pair counts [2, 2, 2, 2, 2, 2, 2, 2, 2, 2] subproblems 672
+r 6 c 3 type H pair counts [2, 2, 2, 2, 2, 2, 2] subproblems 863
+Contact, moment, and singleton checks passed.
