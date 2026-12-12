@@ -32,3 +32,13 @@ Compile `Model`, `Reduction` and `Lower`, in that order, using the same `lean -o
 - `Sahbi.Crossing.incompatible` formalizes the port-route geometry of the odd-by-odd proof: full and half requests plus the bridges can be realized on the doubled integer lattice. Opposing traversals with disjoint bridge supports and the stated height bounds cannot coexist. The counting derivation of those assumptions is not yet formalized.
 
 For the whole replay, place an unchanged copy of upstream `Target.lean` from the pinned commit in this directory (do not edit it). In the configured Lean and Mathlib environment, build `Model Reduction Lower Degrees Paths Crossing PortGeometry` in that order, then run `lean -o Target.olean Target.lean` and `lean` on each of `Audit.lean Bridge.lean CheckCrossing.lean CheckPortGeometry.lean`. See [clean-directory replay](logs/replay-all-2026-12-12.log). These proof modules, bridge, tests and log are checkpoints only. There is no complete submission tree or official validation receipt.
+
+## Round 1 closing checkpoint
+
+- `grid_normal_form` produces the normalized occupied set, the **unique** perfect matching of the endpoint graph, and the exact signed objective. The proof of uniqueness avoids cycle decomposition: use a competing matching to decide which white vertices to remove and contradict minimal support.
+- `Local` proves that neither a row nor a column can contain a triple whose signed score exceeds one. `Closing` deduces the full signed line bounds and proves `odd_goal_of_normalized_boundary`: the two-direction signed boundary alternative for a normalized grid suffices for the odd-by-odd target.
+- `PortCut` derives the signed boundary alternative from supplies of disjoint port packets, their component-level directional quotas, and disjointness of the active bridges in opposing directions. It uses a reachable-set cut, not explicit slot pairings.
+
+The principal gap between these compiled modules is the grid-specific proof that the normalized components furnish those supplies (ladder structure, quota and separateness). The even-dimension upper bounds are not yet formalized. None of these checkpoints claims the full target or platform verification.
+
+For the latest replay, in the same pinned environment build the modules in order: `Model Reduction Lower Degrees Paths Matching Count Local Crossing PortGeometry PortCut Closing`, then build the unchanged `Target.lean`. Run the eight external check drivers `Audit AuditMatching AuditLocal Bridge CheckCrossing CheckPortGeometry CheckPortCut CheckClosing`. See [complete clean-directory log](logs/replay-round1.log) for all checks and source hashes. Audit drivers are intentionally outside the proposed submission file set.

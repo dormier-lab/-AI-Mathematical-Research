@@ -48,3 +48,6 @@
 
 - **002:** The signed-boundary certificate forces `23M-2mn >= (m+n)/2+18` for both dimensions at least 14. With the verified upper construction this proves a genuine linear finite-size correction. Independent validation covered the finite-boundary credit argument and the complete (8×8) weight table.
 - **002:** The planar tiling rigidity argument extends to every radius at least one and every bar length at least three. This concerns ordinary closed neighborhoods, not every exact-distance domination problem. Independent review passed; priority is unclaimed.
+
+- **001:** Round 1 clean Lean replay: normalized unique perfect matching and exact objective; real grid triple bounds and odd-dimensional closing arithmetic; packet quotas to a boundary alternative by a reachability cut. The remaining connection is the normalized grid's ladder and supply estimates. Even-dimensional upper bounds still need Lean work. No official validation or external submission.
+- **002:** Archived the reproducible negative search of oblique periods and the optimization discovery inputs for side and corner repair. The negative search is not used as a proof of the known density or the new bounds.

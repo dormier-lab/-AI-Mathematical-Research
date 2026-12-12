@@ -1,0 +1,236 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+17e7016c8ee986f72fad9723871517d58a83c5d4f621e974cda520b76cb31eca  Sahbi/Degrees.lean
+231f809f264c53fa9c2e1a3da9801426e574f38648f55260bc6e9082770c74ef  Sahbi/PortCut.lean
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d  Sahbi/Crossing.lean
+4a73444796550f12be99e43eed2895fe912c179dd76db4c7fe202580de3241fa  Bridge.lean
+4bab4e9b9e76b62da72c061ca8d628ba264d0f92793bf170ff43f46788633386  Sahbi/Lower.lean
+4fafe6296e48d1637fe2addf0425c584bdbe123812d13b5910a96dacf6d44e77  AuditMatching.lean
+4fdf5a544ad81d9451e7f74fa271e29cb01ddc048b9091aefb183e988e2771cf  Sahbi/Closing.lean
+53b17cef8b96f65240ab84db2427f3c5e26e748d59b6d580a6328f023b671696  Audit.lean
+620b46ac23af4f3e102e5da5fa2164aeed34a4fc0aac8c334e25376c89dc65a1  CheckPortCut.lean
+707d25c616891a4d7eccbd4bd15d9b696cd1f417fbedbf67a501e1de09b964bb  Sahbi/Matching.lean
+71ae176dd9ea6986214a9706e039dd63646d2b9115f118d766afd7e10d7e382b  CheckClosing.lean
+7e919d1900fd40e9731037d091960ce3341ee19e6e17267882eaf7880659fedb  Sahbi/Local.lean
+a215eefa5400fe63c3053f8fb4e068d9612f3141f6c769ca65552852a8a861a8  AuditLocal.lean
+ba9af76d3614c1a8414f25760ef99a3cf251b2e62d2075f38e3a8d4c2e07f330  CheckPortGeometry.lean
+c38cf373d88bd54d7f249a7f9ad95a0152de59d973fd8cbf2023fa50d5fa9fbc  Sahbi/Model.lean
+cc64fcbdf1656f0a84ceabd97839f1dcbe02e93f42cb2fa66c73513477c72974  Sahbi/Reduction.lean
+d0f64d25f84afe8730fcbdbcce9975b96e9247a198cb619e0cccf9015ee41fb4  Sahbi/PortGeometry.lean
+d7f5bb321261c50926c1d8aa69b865cfa8d03f3b96e13ed04b22f0329707fa14  Sahbi/Paths.lean
+e1c6c2f5d3389c2c6247017d73e8f87d4b70384e41d6688553b6e41f36d997d8  Target.lean
+e3a9e70a5e126f1b0efed39bd9dba8d98a0b988a047a8a33a3a9c8d0ab77bd8e  Sahbi/Count.lean
+ff1f0eb6c6b74460109d43d5e5e3fd18ef2b382aaf6c169b632992d57bf67c3d  CheckCrossing.lean
+Sahbi.reduction {V : Type} {k : ℕ} {R : V → V → Prop} (hir : ∀ (v : V), ¬R v v) (hsym : ∀ {x y : V}, R x y → R y x)
+  (hd : Sahbi.DegBound R 4) (h : k ∈ Sahbi.Colors R) : ∃ T c, Sahbi.reduced R T c
+Sahbi.reduced {V : Type} {k : ℕ} (R : V → V → Prop) (A : Finset V) (c : V → Fin k) : Prop
+Sahbi.degree_two {V : Type} {k : ℕ} {R : V → V → Prop} (hir : ∀ (v : V), ¬R v v) (hsym : ∀ {x y : V}, R x y → R y x)
+  (hd : Sahbi.DegBound R 2) (h : k ∈ Sahbi.Colors R) : k ∈ Sahbi.Diss R
+Sahbi.bound_diss (m n : ℕ) : Sahbi.bound m n ∈ Sahbi.Diss Sahbi.Adj
+Sahbi.bound_colors {m n : ℕ} (hm : 1 ≤ m) (hn : 1 ≤ n) : Sahbi.bound m n ∈ Sahbi.Colors Sahbi.Adj
+'Sahbi.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.bound_diss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.bound_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.grid_degree {m n : ℕ} : Sahbi.DegBound Sahbi.Adj 4
+Sahbi.grid_reduction {m n k : ℕ} (h : k ∈ Sahbi.Colors Sahbi.Adj) : ∃ T c, Sahbi.reduced Sahbi.Adj T c
+Sahbi.one_row {n : ℕ} (hn : 1 ≤ n) : Sahbi.Goal 1 n
+Sahbi.one_column {m : ℕ} (hm : 1 ≤ m) : Sahbi.Goal m 1
+'Sahbi.grid_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.grid_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.one_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.one_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.perfect {V : Type} (R : V → V → Prop) (A : Finset V) (N : V → V) : Prop
+Sahbi.uniquePerfect {V : Type} (R : V → V → Prop) (A : Finset V) (M : V → V) : Prop
+Sahbi.every_match_monochrome {V : Type} {k : ℕ} {R : V → V → Prop} {A : Finset V} {c : V → Fin k} {W : V → Prop}
+  {N : V → V} (hir : ∀ (v : V), ¬R v v) (hs : ∀ {x y : V}, R x y → R y x) (h : Sahbi.leastSupport R A c)
+  (hb : Sahbi.bipartition R W) (hn : Sahbi.perfect R A N) (x : V) : Sahbi.endpoint R A x → c (N x) = c x
+Sahbi.unique_of_minimum {V : Type} {k : ℕ} {R : V → V → Prop} {A : Finset V} {c : V → Fin k} {W : V → Prop}
+  (hir : ∀ (v : V), ¬R v v) (hs : ∀ {x y : V}, R x y → R y x) (h : Sahbi.leastSupport R A c)
+  (hb : Sahbi.bipartition R W) : ∃ M, Sahbi.uniquePerfect R A M
+Sahbi.grid_unique_reduction {k m n : ℕ} (h : k ∈ Sahbi.Colors Sahbi.Adj) :
+  ∃ A c M, Sahbi.reduced Sahbi.Adj A c ∧ Sahbi.uniquePerfect Sahbi.Adj A M
+Sahbi.score_eq {V : Type} {k : ℕ} {R : V → V → Prop} {A : Finset V} {c : V → Fin k} {W : V → Prop}
+  (hir : ∀ (v : V), ¬R v v) (hs : ∀ {x y : V}, R x y → R y x) (h : Sahbi.reduced R A c) (hb : Sahbi.bipartition R W) :
+  A.card + (Sahbi.singles R A).card = 2 * k
+Sahbi.grid_normal_form {k m n : ℕ} (h : k ∈ Sahbi.Colors Sahbi.Adj) :
+  ∃ A M,
+    Sahbi.controlled Sahbi.Adj A ∧ Sahbi.uniquePerfect Sahbi.Adj A M ∧ A.card + (Sahbi.singles Sahbi.Adj A).card = 2 * k
+Sahbi.goal_of_upper {m n : ℕ} (hm : 1 ≤ m) (hn : 1 ≤ n) (hu : Sahbi.Upper m n) : Sahbi.Goal m n
+Sahbi.all_of_interior (hu : ∀ (m n : ℕ), 2 ≤ m → 2 ≤ n → Sahbi.Upper m n) (m n : ℕ) : 1 ≤ m → 1 ≤ n → Sahbi.Goal m n
+'Sahbi.every_match_monochrome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.unique_of_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.grid_unique_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.score_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.grid_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.goal_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.all_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.no_tpt {m n : ℕ} {A : Finset (Sahbi.Grid m n)} {M : Sahbi.Grid m n → Sahbi.Grid m n} {u v w : Sahbi.Grid m n}
+  {b : Bool} (hc : Sahbi.controlled Sahbi.Adj A) (hm : Sahbi.perfect Sahbi.Adj A M) (hu : u ∈ Sahbi.singles Sahbi.Adj A)
+  (hv : v ∈ A) (hw : w ∈ Sahbi.singles Sahbi.Adj A) (hvu : Sahbi.axis b v u) (hvw : Sahbi.axis b v w) (hne : u ≠ w) :
+  False
+Sahbi.row_triple {m n : ℕ} {A : Finset (Sahbi.Grid m n)} {M : Sahbi.Grid m n → Sahbi.Grid m n}
+  (hc : Sahbi.controlled Sahbi.Adj A) (hm : Sahbi.perfect Sahbi.Adj A M) (i : Fin m) (x y z : Fin n) (hxy : ↑x + 1 = ↑y)
+  (hyz : ↑y + 1 = ↑z) : Sahbi.site A (i, x) + Sahbi.site A (i, y) + Sahbi.site A (i, z) ≤ 1
+Sahbi.column_triple {m n : ℕ} {A : Finset (Sahbi.Grid m n)} {M : Sahbi.Grid m n → Sahbi.Grid m n}
+  (hc : Sahbi.controlled Sahbi.Adj A) (hm : Sahbi.perfect Sahbi.Adj A M) (j : Fin n) (x y z : Fin m) (hxy : ↑x + 1 = ↑y)
+  (hyz : ↑y + 1 = ↑z) : Sahbi.site A (x, j) + Sahbi.site A (y, j) + Sahbi.site A (z, j) ≤ 1
+'Sahbi.no_tpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.row_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.column_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+inductive Sahbi.Crossing.Walk : (Sahbi.Crossing.Point → Prop) → Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop
+number of parameters: 2
+constructors:
+Sahbi.Crossing.Walk.start : ∀ {A : Sahbi.Crossing.Point → Prop} {a : Sahbi.Crossing.Point},
+  A a → Sahbi.Crossing.Walk A a a
+Sahbi.Crossing.Walk.next : ∀ {A : Sahbi.Crossing.Point → Prop} {a b c : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Walk A a b → Sahbi.Crossing.Step b c → A c → Sahbi.Crossing.Walk A a c
+def Sahbi.Crossing.Step : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => Sahbi.Crossing.Hor u v ∨ Sahbi.Crossing.Ver u v
+def Sahbi.Crossing.Ver : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => u.fst = v.fst ∧ (u.snd + 1 = v.snd ∨ v.snd + 1 = u.snd)
+def Sahbi.Crossing.Hor : Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun u v => u.snd = v.snd ∧ (u.fst + 1 = v.fst ∨ v.fst + 1 = u.fst)
+Sahbi.Crossing.meet {A B : Sahbi.Crossing.Point → Prop} {a b p q : Sahbi.Crossing.Point} (h : Sahbi.Crossing.Walk A a b)
+  (k : Sahbi.Crossing.Walk B p q) (hy : ∀ (z : Sahbi.Crossing.Point), A z → p.snd ≤ z.snd ∧ z.snd < q.snd)
+  (hx : ∀ (z : Sahbi.Crossing.Point), B z → a.fst < z.fst ∧ z.fst ≤ b.fst) : ∃ z, A z ∧ B z
+Sahbi.Crossing.meet_closed {A B : Sahbi.Crossing.Point → Prop} {a b p q : Sahbi.Crossing.Point}
+  (h : Sahbi.Crossing.Walk A a b) (k : Sahbi.Crossing.Walk B p q)
+  (hy : ∀ (z : Sahbi.Crossing.Point), A z → p.snd ≤ z.snd ∧ z.snd ≤ q.snd)
+  (hx : ∀ (z : Sahbi.Crossing.Point), B z → a.fst ≤ z.fst ∧ z.fst ≤ b.fst) : ∃ z, A z ∧ B z
+'Sahbi.Crossing.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.meet_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+inductive Sahbi.Crossing.Route : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) →
+    (Sahbi.Crossing.Point → Prop) → Int → Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop
+number of parameters: 4
+constructors:
+Sahbi.Crossing.Route.stay : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h x y : Int},
+  Sahbi.Crossing.Port B h x y → Sahbi.Crossing.Route O A B h (x, y) (x, y)
+Sahbi.Crossing.Route.send : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h x y : Int},
+  Sahbi.Crossing.Port B h x y →
+    Sahbi.Crossing.Port B h (x + 1) y → Sahbi.Crossing.Request O x y → Sahbi.Crossing.Route O A B h (x, y) (x + 1, y)
+Sahbi.Crossing.Route.bridge : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t u v : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Port B h s.fst s.snd →
+    Sahbi.Crossing.Port B h t.fst t.snd →
+      Sahbi.Crossing.Touches s u →
+        Sahbi.Crossing.Touches t v → Sahbi.Crossing.Walk A u v → Sahbi.Crossing.Route O A B h s t
+Sahbi.Crossing.Route.symm : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Route O A B h s t → Sahbi.Crossing.Route O A B h t s
+Sahbi.Crossing.Route.trans : ∀ {O A B : Sahbi.Crossing.Point → Prop} {h : Int} {s t r : Sahbi.Crossing.Point},
+  Sahbi.Crossing.Route O A B h s t → Sahbi.Crossing.Route O A B h t r → Sahbi.Crossing.Route O A B h s r
+def Sahbi.Crossing.Traversal : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → Int → Int → Prop :=
+fun O A B w h =>
+  ∃ y z,
+    Sahbi.Crossing.Port B h 0 y ∧
+      Sahbi.Crossing.Port B h (w - 1) z ∧
+        Sahbi.Crossing.Request O (-1) y ∧
+          Sahbi.Crossing.Request O (w - 1) z ∧ Sahbi.Crossing.Route O A B h (0, y) (w - 1, z)
+def Sahbi.Crossing.Port : (Sahbi.Crossing.Point → Prop) → Int → Int → Int → Prop :=
+fun B h x y => 0 ≤ y ∧ y + 1 < h ∧ ¬Sahbi.Crossing.Full B x y
+def Sahbi.Crossing.Request : (Sahbi.Crossing.Point → Prop) → Int → Int → Prop :=
+fun O x y =>
+  Sahbi.Crossing.Full O x y ∧ Sahbi.Crossing.EmptyPair O (x + 1) y ∨
+    Sahbi.Crossing.EmptyPair O x y ∧ Sahbi.Crossing.Full O (x + 1) y
+Sahbi.Crossing.separated {O A B : Sahbi.Crossing.Point → Prop} {z : Sahbi.Crossing.Point}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (ha : Sahbi.Crossing.Allowed O A B z)
+  (hb :
+    Sahbi.Crossing.Allowed (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A)
+      (Prod.swap z)) :
+  False
+Sahbi.Crossing.not_both {O A B : Sahbi.Crossing.Point → Prop} {w h : Int}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hh : Sahbi.Crossing.Across O A B w h)
+  (hv : Sahbi.Crossing.Across (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w) :
+  False
+Sahbi.Crossing.incompatible {O A B : Sahbi.Crossing.Point → Prop} {w h : Int}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hA : Sahbi.Crossing.InHeight A h)
+  (hB : Sahbi.Crossing.InHeight (Sahbi.Crossing.flipSet B) w) (r : Sahbi.Crossing.Traversal O A B w h)
+  (s : Sahbi.Crossing.Traversal (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w) :
+  False
+'Sahbi.Crossing.separated' depends on axioms: [propext]
+'Sahbi.Crossing.not_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Sahbi.Crossing.Packet (O A B : Sahbi.Crossing.Point → Prop) (w h : ℤ) (blanks : Finset Sahbi.Crossing.Point) :
+  Type
+number of parameters: 6
+fields:
+  Sahbi.Crossing.Packet.left : Finset Sahbi.Crossing.Point
+  Sahbi.Crossing.Packet.right : Finset Sahbi.Crossing.Point
+  Sahbi.Crossing.Packet.weight : ℤ
+  Sahbi.Crossing.Packet.left_ok : ∀ u ∈ self.left, Sahbi.Crossing.CanLeft O B h blanks u
+  Sahbi.Crossing.Packet.right_ok : ∀ v ∈ self.right, Sahbi.Crossing.CanRight O B w h blanks v
+  Sahbi.Crossing.Packet.join : ∀ u ∈ self.left, ∀ v ∈ self.right, Sahbi.Crossing.Route O A B h u v
+  Sahbi.Crossing.Packet.quotaL : self.weight ≤ 2 * ↑self.left.card
+  Sahbi.Crossing.Packet.quotaR : self.weight ≤ 2 * ↑self.right.card
+constructor:
+  Sahbi.Crossing.Packet.mk {O A B : Sahbi.Crossing.Point → Prop} {w h : ℤ} {blanks : Finset Sahbi.Crossing.Point}
+    (left right : Finset Sahbi.Crossing.Point) (weight : ℤ)
+    (left_ok : ∀ u ∈ left, Sahbi.Crossing.CanLeft O B h blanks u)
+    (right_ok : ∀ v ∈ right, Sahbi.Crossing.CanRight O B w h blanks v)
+    (join : ∀ u ∈ left, ∀ v ∈ right, Sahbi.Crossing.Route O A B h u v) (quotaL : weight ≤ 2 * ↑left.card)
+    (quotaR : weight ≤ 2 * ↑right.card) : Sahbi.Crossing.Packet O A B w h blanks
+def Sahbi.Crossing.CanLeft : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → ℤ → Finset Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun O B h blanks u =>
+  Sahbi.Crossing.Port B h u.1 u.2 ∧
+    Sahbi.Crossing.Request O (u.1 - 1) u.2 ∧
+      (u.1 = 0 ∨ Sahbi.Crossing.west u ∈ blanks ∧ Sahbi.Crossing.Port B h (u.1 - 1) u.2)
+def Sahbi.Crossing.CanRight : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → Finset Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun O B w h blanks u =>
+  Sahbi.Crossing.Port B h u.1 u.2 ∧
+    Sahbi.Crossing.Request O u.1 u.2 ∧
+      (u.1 = w - 1 ∨ Sahbi.Crossing.east u ∈ blanks ∧ Sahbi.Crossing.Port B h (u.1 + 1) u.2)
+def Sahbi.Crossing.Supplies : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → ℤ → Prop :=
+fun O A B w h excess =>
+  ∃ blanks ι I f, ((↑I).PairwiseDisjoint fun i => (f i).support) ∧ excess + 2 * ↑blanks.card ≤ ∑ i ∈ I, (f i).weight
+Sahbi.Crossing.quota_bound {O A B : Sahbi.Crossing.Point → Prop} {w h : ℤ} {blanks : Finset Sahbi.Crossing.Point}
+  {ι : Type} {I : Finset ι} {f : ι → Sahbi.Crossing.Packet O A B w h blanks} (hn : ¬Sahbi.Crossing.Traversal O A B w h)
+  (hd : (↑I).PairwiseDisjoint fun i => (f i).support) : ∑ i ∈ I, (f i).weight ≤ 2 * ↑blanks.card
+Sahbi.Crossing.traversal_of_excess {O A B : Sahbi.Crossing.Point → Prop} {w h : ℤ}
+  {blanks : Finset Sahbi.Crossing.Point} {ι : Type} {I : Finset ι} {f : ι → Sahbi.Crossing.Packet O A B w h blanks}
+  (hd : (↑I).PairwiseDisjoint fun i => (f i).support) (he : 2 * ↑blanks.card < ∑ i ∈ I, (f i).weight) :
+  Sahbi.Crossing.Traversal O A B w h
+Sahbi.Crossing.boundary_alternative {O A B : Sahbi.Crossing.Point → Prop} {w h D r₀ r₁ c₀ c₁ : ℤ}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hA : Sahbi.Crossing.InHeight A h)
+  (hB : Sahbi.Crossing.InHeight (Sahbi.Crossing.flipSet B) w) (hh : Sahbi.Crossing.Supplies O A B w h (2 * D - r₀ - r₁))
+  (hv :
+    Sahbi.Crossing.Supplies (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w
+      (2 * D - c₀ - c₁)) :
+  2 * D ≤ r₀ + r₁ ∨ 2 * D ≤ c₀ + c₁
+'Sahbi.Crossing.quota_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.traversal_of_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.boundary_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.signed_line_bound (s : ℕ → ℤ) (n : ℕ) (hu : ∀ i < n, s i ≤ 1)
+  (ht : ∀ (i : ℕ), i + 2 < n → s i + s (i + 1) + s (i + 2) ≤ 1) : ∑ i ∈ Finset.range n, s i ≤ Sahbi.lineBound n
+Sahbi.odd_goal_of_boundary {m n : ℕ} (hm : m % 2 = 1) (hn : n % 2 = 1)
+  (h :
+    ∀ k ∈ Sahbi.Colors Sahbi.Adj,
+      ∃ rt rb cl cr,
+        rt ≤ Sahbi.lineBound n ∧
+          rb ≤ Sahbi.lineBound n ∧
+            cl ≤ Sahbi.lineBound m ∧
+              cr ≤ Sahbi.lineBound m ∧ (2 * (2 * ↑k - ↑m * ↑n) ≤ rt + rb ∨ 2 * (2 * ↑k - ↑m * ↑n) ≤ cl + cr)) :
+  Sahbi.Goal m n
+'Sahbi.signed_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.twice_oriented_odd' depends on axioms: [propext, Quot.sound]
+'Sahbi.odd_goal_of_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.rowScore_le {m n : ℕ} (A : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n)
+  (hc : Sahbi.controlled Sahbi.Adj A) (hM : Sahbi.perfect Sahbi.Adj A M) (i : Fin m) :
+  Sahbi.rowScore A i ≤ Sahbi.lineBound n
+Sahbi.columnScore_le {m n : ℕ} (A : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n)
+  (hc : Sahbi.controlled Sahbi.Adj A) (hM : Sahbi.perfect Sahbi.Adj A M) (j : Fin n) :
+  Sahbi.columnScore A j ≤ Sahbi.lineBound m
+Sahbi.odd_goal_of_normalized_boundary {m n : ℕ} (hm : m % 2 = 1) (hn : n % 2 = 1)
+  (hb :
+    ∀ (A : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n),
+      Sahbi.controlled Sahbi.Adj A →
+        Sahbi.uniquePerfect Sahbi.Adj A M →
+          2 * Sahbi.normalizedScore A ≤ Sahbi.rowScore A ⟨0, ⋯⟩ + Sahbi.rowScore A ⟨m - 1, ⋯⟩ ∨
+            2 * Sahbi.normalizedScore A ≤ Sahbi.columnScore A ⟨0, ⋯⟩ + Sahbi.columnScore A ⟨n - 1, ⋯⟩) :
+  Sahbi.Goal m n
+'Sahbi.rowScore_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.columnScore_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.odd_goal_of_normalized_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

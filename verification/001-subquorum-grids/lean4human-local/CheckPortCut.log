@@ -1,0 +1,57 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+44bb645de71c106a16ecea775a570885627f0396edf89a24334aca2f7916ef0d  Sahbi/Crossing.lean
+d0f64d25f84afe8730fcbdbcce9975b96e9247a198cb619e0cccf9015ee41fb4  Sahbi/PortGeometry.lean
+231f809f264c53fa9c2e1a3da9801426e574f38648f55260bc6e9082770c74ef  Sahbi/PortCut.lean
+620b46ac23af4f3e102e5da5fa2164aeed34a4fc0aac8c334e25376c89dc65a1  CheckPortCut.lean
+structure Sahbi.Crossing.Packet (O A B : Sahbi.Crossing.Point → Prop) (w h : ℤ) (blanks : Finset Sahbi.Crossing.Point) :
+  Type
+number of parameters: 6
+fields:
+  Sahbi.Crossing.Packet.left : Finset Sahbi.Crossing.Point
+  Sahbi.Crossing.Packet.right : Finset Sahbi.Crossing.Point
+  Sahbi.Crossing.Packet.weight : ℤ
+  Sahbi.Crossing.Packet.left_ok : ∀ u ∈ self.left, Sahbi.Crossing.CanLeft O B h blanks u
+  Sahbi.Crossing.Packet.right_ok : ∀ v ∈ self.right, Sahbi.Crossing.CanRight O B w h blanks v
+  Sahbi.Crossing.Packet.join : ∀ u ∈ self.left, ∀ v ∈ self.right, Sahbi.Crossing.Route O A B h u v
+  Sahbi.Crossing.Packet.quotaL : self.weight ≤ 2 * ↑self.left.card
+  Sahbi.Crossing.Packet.quotaR : self.weight ≤ 2 * ↑self.right.card
+constructor:
+  Sahbi.Crossing.Packet.mk {O A B : Sahbi.Crossing.Point → Prop} {w h : ℤ} {blanks : Finset Sahbi.Crossing.Point}
+    (left right : Finset Sahbi.Crossing.Point) (weight : ℤ)
+    (left_ok : ∀ u ∈ left, Sahbi.Crossing.CanLeft O B h blanks u)
+    (right_ok : ∀ v ∈ right, Sahbi.Crossing.CanRight O B w h blanks v)
+    (join : ∀ u ∈ left, ∀ v ∈ right, Sahbi.Crossing.Route O A B h u v) (quotaL : weight ≤ 2 * ↑left.card)
+    (quotaR : weight ≤ 2 * ↑right.card) : Sahbi.Crossing.Packet O A B w h blanks
+def Sahbi.Crossing.CanLeft : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → ℤ → Finset Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun O B h blanks u =>
+  Sahbi.Crossing.Port B h u.1 u.2 ∧
+    Sahbi.Crossing.Request O (u.1 - 1) u.2 ∧
+      (u.1 = 0 ∨ Sahbi.Crossing.west u ∈ blanks ∧ Sahbi.Crossing.Port B h (u.1 - 1) u.2)
+def Sahbi.Crossing.CanRight : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → Finset Sahbi.Crossing.Point → Sahbi.Crossing.Point → Prop :=
+fun O B w h blanks u =>
+  Sahbi.Crossing.Port B h u.1 u.2 ∧
+    Sahbi.Crossing.Request O u.1 u.2 ∧
+      (u.1 = w - 1 ∨ Sahbi.Crossing.east u ∈ blanks ∧ Sahbi.Crossing.Port B h (u.1 + 1) u.2)
+def Sahbi.Crossing.Supplies : (Sahbi.Crossing.Point → Prop) →
+  (Sahbi.Crossing.Point → Prop) → (Sahbi.Crossing.Point → Prop) → ℤ → ℤ → ℤ → Prop :=
+fun O A B w h excess =>
+  ∃ blanks ι I f, ((↑I).PairwiseDisjoint fun i => (f i).support) ∧ excess + 2 * ↑blanks.card ≤ ∑ i ∈ I, (f i).weight
+Sahbi.Crossing.quota_bound {O A B : Sahbi.Crossing.Point → Prop} {w h : ℤ} {blanks : Finset Sahbi.Crossing.Point}
+  {ι : Type} {I : Finset ι} {f : ι → Sahbi.Crossing.Packet O A B w h blanks} (hn : ¬Sahbi.Crossing.Traversal O A B w h)
+  (hd : (↑I).PairwiseDisjoint fun i => (f i).support) : ∑ i ∈ I, (f i).weight ≤ 2 * ↑blanks.card
+Sahbi.Crossing.traversal_of_excess {O A B : Sahbi.Crossing.Point → Prop} {w h : ℤ}
+  {blanks : Finset Sahbi.Crossing.Point} {ι : Type} {I : Finset ι} {f : ι → Sahbi.Crossing.Packet O A B w h blanks}
+  (hd : (↑I).PairwiseDisjoint fun i => (f i).support) (he : 2 * ↑blanks.card < ∑ i ∈ I, (f i).weight) :
+  Sahbi.Crossing.Traversal O A B w h
+Sahbi.Crossing.boundary_alternative {O A B : Sahbi.Crossing.Point → Prop} {w h D r₀ r₁ c₀ c₁ : ℤ}
+  (sep : ∀ (t : Sahbi.Crossing.Point), A t → ¬B t) (hA : Sahbi.Crossing.InHeight A h)
+  (hB : Sahbi.Crossing.InHeight (Sahbi.Crossing.flipSet B) w) (hh : Sahbi.Crossing.Supplies O A B w h (2 * D - r₀ - r₁))
+  (hv :
+    Sahbi.Crossing.Supplies (Sahbi.Crossing.flipSet O) (Sahbi.Crossing.flipSet B) (Sahbi.Crossing.flipSet A) h w
+      (2 * D - c₀ - c₁)) :
+  2 * D ≤ r₀ + r₁ ∨ 2 * D ≤ c₀ + c₁
+'Sahbi.Crossing.quota_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.traversal_of_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.Crossing.boundary_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]

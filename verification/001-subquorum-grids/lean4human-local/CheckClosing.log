@@ -1,0 +1,31 @@
+Sahbi.signed_line_bound (s : ℕ → ℤ) (n : ℕ) (hu : ∀ i < n, s i ≤ 1)
+  (ht : ∀ (i : ℕ), i + 2 < n → s i + s (i + 1) + s (i + 2) ≤ 1) : ∑ i ∈ Finset.range n, s i ≤ Sahbi.lineBound n
+Sahbi.odd_goal_of_boundary {m n : ℕ} (hm : m % 2 = 1) (hn : n % 2 = 1)
+  (h :
+    ∀ k ∈ Sahbi.Colors Sahbi.Adj,
+      ∃ rt rb cl cr,
+        rt ≤ Sahbi.lineBound n ∧
+          rb ≤ Sahbi.lineBound n ∧
+            cl ≤ Sahbi.lineBound m ∧
+              cr ≤ Sahbi.lineBound m ∧ (2 * (2 * ↑k - ↑m * ↑n) ≤ rt + rb ∨ 2 * (2 * ↑k - ↑m * ↑n) ≤ cl + cr)) :
+  Sahbi.Goal m n
+'Sahbi.signed_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.twice_oriented_odd' depends on axioms: [propext, Quot.sound]
+'Sahbi.odd_goal_of_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sahbi.rowScore_le {m n : ℕ} (A : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n)
+  (hc : Sahbi.controlled Sahbi.Adj A) (hM : Sahbi.perfect Sahbi.Adj A M) (i : Fin m) :
+  Sahbi.rowScore A i ≤ Sahbi.lineBound n
+Sahbi.columnScore_le {m n : ℕ} (A : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n)
+  (hc : Sahbi.controlled Sahbi.Adj A) (hM : Sahbi.perfect Sahbi.Adj A M) (j : Fin n) :
+  Sahbi.columnScore A j ≤ Sahbi.lineBound m
+Sahbi.odd_goal_of_normalized_boundary {m n : ℕ} (hm : m % 2 = 1) (hn : n % 2 = 1)
+  (hb :
+    ∀ (A : Finset (Sahbi.Grid m n)) (M : Sahbi.Grid m n → Sahbi.Grid m n),
+      Sahbi.controlled Sahbi.Adj A →
+        Sahbi.uniquePerfect Sahbi.Adj A M →
+          2 * Sahbi.normalizedScore A ≤ Sahbi.rowScore A ⟨0, ⋯⟩ + Sahbi.rowScore A ⟨m - 1, ⋯⟩ ∨
+            2 * Sahbi.normalizedScore A ≤ Sahbi.columnScore A ⟨0, ⋯⟩ + Sahbi.columnScore A ⟨n - 1, ⋯⟩) :
+  Sahbi.Goal m n
+'Sahbi.rowScore_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.columnScore_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sahbi.odd_goal_of_normalized_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
