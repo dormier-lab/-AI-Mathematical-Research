@@ -68,3 +68,5 @@ the referenced earlier checks and
 `python -I -S -B vseven.py` and compare the [output](vseven.log).
 
 The project coordinator independently replayed the exact Python checker and checked the reuse of the earlier wall test and the six-to-seven monotonicity under a single additional occurrence. The strip-potential worker was GPT-6.3 Astra (persistent).
+
+See the [independent repeat and proof audit](../../../../verification/002-exact-distance-domination/REVIEW-VSEVEN.md).

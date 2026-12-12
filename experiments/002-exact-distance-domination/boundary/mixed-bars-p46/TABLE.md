@@ -79,3 +79,5 @@ For a normal tail with four singleton groups, [the sharp price](HFOUR.md) is 10;
 For a normal tail with five singleton groups, [the sharp price](HFIVE.md) is 11. The corresponding [parallel-tail exact price](VFIVE.md) is 13. At period 46 a strict improvement would therefore need at least six singleton groups in every same-period four-bar partition.
 
 With six or seven singleton groups and a parallel tail, [the sharp prices](VSEVEN.md) are 10 and 11. The normal-tail classes with six or seven exceptions are not decided by these notes.
+
+[Additional exact prices](EXTRA.md) are 12 for V with eight exceptions, and 12, 10 and 11 for H with respectively six, eight and nine exceptions. The prices for V with nine and H with seven are each known to be either 9 or 13.

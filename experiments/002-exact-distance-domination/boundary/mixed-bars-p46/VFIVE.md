@@ -98,7 +98,7 @@ zero together with a singleton filling its missing end, as in
 the four centers of the missing V: regroup them into that V and
 split an edge-reaching older bar, which again exists because the
 fifth singleton cannot cover the full edge. Both regroupings
-preserve coverage, number of each group type and every deeper
+preserve coverage, total bar count and singleton count and every deeper
 standard anchor.
 
 ## 3. Last-missing-anchor tests
