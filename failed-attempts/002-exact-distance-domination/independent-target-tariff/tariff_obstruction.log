@@ -1,0 +1,10 @@
+period 14 bill 148 holes [0, 0, 0, 0, 0, 0, 0, 1, 0] residual 75/23
+period 7 bill 69 holes [0, 0, 0, 0, 1, 1, 1, 0, 0] residual 305/46
+period 9 bill 82 holes [2, 2, 2, 2, 0, 0, 0, 0, 1] residual 701/46
+period 13 bill 128 holes [0, 0, 0, 2, 2, 0, 0, 0, 4] residual 573/46
+period 8 bill 82 holes [0, 0, 0, 2, 0, 2, 0, 0, 0] residual 102/23
+weighted holes [32, 32, 32, 46, 66, 56, 54, 46, 40]
+singleton depth 2 bill 13 multiplicities [2, 2, 3, 2, 2, 1, 0, 0, 0]
+singleton depth 6 bill 12 multiplicities [0, 0, 0, 1, 2, 2, 3, 2, 2]
+singleton depth 7 bill 10 multiplicities [0, 0, 0, 0, 1, 2, 2, 3, 2]
+remaining coefficients [0, 0, -16, 0, 0, 0, 0, 0, 0] lower bound 4543/414
