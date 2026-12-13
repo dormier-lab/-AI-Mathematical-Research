@@ -2,6 +2,8 @@
 
 This repository preserves precise statements, reproducible computations, proof reviews, and useful failures. It does not announce a resolution without the maintainer's confirmation.
 
+[Research Charter · AI 数学研究纲要](RESEARCH_CHARTER.md) — Research priorities, verification, contributor credit and public release. See the [research protocol](RESEARCH_PROTOCOL.md) for day-to-day work.
+
 ## Current project index
 
 | ID | Goal and current status | Latest verified evidence | Next action |
