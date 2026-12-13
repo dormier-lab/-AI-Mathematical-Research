@@ -30,7 +30,7 @@
 
 ### 4. 公开发布
 
-**公开仓库中的提交已经向公众披露。** 新课题开始时先确定公开范围。002 及后续项目的内部稿件、源码和保密审稿材料归档到负责人指定的独立私有仓库。每次推送前核实目标仓库及其私有状态。无法确认时，保留在原有私有位置，禁止推送到公开仓库的任何分支或 PR。已授权的日常归档按项目约定执行。
+**公开仓库中的提交已经向公众披露。** 新课题开始时先确定公开范围。002 及后续项目的内部稿件、源码和保密审稿材料归档到负责人指定的独立私有仓库 `huyueyang095-lab/AI-Mathematical-Research-Private`。每次推送前核实目标仓库及其私有状态。无法确认时，保留在原有私有位置，禁止推送到公开仓库的任何分支或 PR。已授权的日常归档按项目约定执行。
 
 正式发布前，由负责人核对以下四个问题。
 
@@ -71,7 +71,7 @@ Agents explore within delegated authority. The maintainer decides resource alloc
 
 ### 4. Public release
 
-**A commit to a public repository already discloses its contents.** Define the public scope at the start of each project. Archive internal manuscripts, their sources and confidential reviews for project 002 and subsequent projects in the separate private repository designated by the maintainer. Verify the destination and its private visibility before each push. If either is uncertain, keep the materials in their existing private location. Never send these materials to any branch or pull request of a public repository. Follow existing project authorizations for routine archiving.
+**A commit to a public repository already discloses its contents.** Define the public scope at the start of each project. Archive internal manuscripts, their sources and confidential reviews for project 002 and subsequent projects in the maintainer’s designated private repository `huyueyang095-lab/AI-Mathematical-Research-Private`. Verify the destination and its private visibility before each push. If either is uncertain, keep the materials in their existing private location. Never send these materials to any branch or pull request of a public repository. Follow existing project authorizations for routine archiving.
 
 Before a formal release, the maintainer reviews four questions.
 
