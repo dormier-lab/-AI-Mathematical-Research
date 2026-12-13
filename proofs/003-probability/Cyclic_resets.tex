@@ -1,0 +1,125 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,lmodern,microtype,xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{153450}
+\definecolor{sea}{HTML}{08625F}
+\hypersetup{pdftitle={Cyclic resets and the infinite divisibility of persistence tails},pdfauthor={Project 003 | Candidate argument}}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\Ee}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\tagline}[1]{{\sffamily\bfseries\color{sea}#1}}
+\newcommand{\sect}[2]{\par\addvspace{11pt}\noindent{\color{ink}\sffamily\large\bfseries #1\quad #2}\par\nobreak\smallskip}
+\newtheoremstyle{mathnote}{6pt}{6pt}{\itshape}{}{\sffamily\bfseries\color{sea}}{.}{.55em}{}
+\theoremstyle{mathnote}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\setlength\parindent{0pt}
+\setlength\parskip{4pt}
+\setlength\headsep{16pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}003 \enspace / \enspace STOCHASTIC PROCESSES}
+\fancyhead[R]{\small\sffamily\color{ink}AI-reviewed candidate \enspace\textbullet\enspace 13 December 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}AI-generated proof candidate \enspace / \enspace Human and priority checks pending}
+\fancyfoot[R]{\sffamily\small\color{sea}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\raggedbottom
+\begin{document}
+{\color{ink}\sffamily\bfseries\fontsize{23}{26}\selectfont
+Cyclic resets and the infinite divisibility\\[2pt]of persistence tails\par}
+\vspace{2pt}
+\textbf{Abstract.} For a recurrence with i.i.d.\ innovations and coefficient in $[-1,0)$, we identify the logarithmic coefficients of the persistence generating function as probabilities of nonnegative periodic solutions. The normalized tail law is therefore compound Poisson whenever it exists. This gives a proposed proof of the conjecture following Theorem C of Donnart and Simon [1], allowing also for atoms. The argument counts strict resets on a labelled circle and extends to nonlinear nonexpansive recursions.
+
+\sect{1}{The recurrence and the tail law}
+Let $X_1,X_2,\ldots$ be i.i.d.\ finite real random variables. For $t>0$ put
+\[
+ Z_0=0,\qquad Z_j=X_j-tZ_{j-1},\qquad
+ p_n=\Pp(Z_1,\ldots,Z_n\ge0),\qquad p_0=1 .
+\]
+Thus $\theta=-t$ in [1]. Define $\Phi(z)=\sum_{n\ge0}p_nz^n$ and $a_n=n[z^n]\log\Phi(z)$ for $n\ge1$, initially as formal coefficients. When $\Phi(1)<\infty$ the random variable of interest is $\widehat T$ with mass $p_n/\Phi(1)$ at $n\ge0$. This normalization matters. The first-failure mass itself is $p_n-p_{n+1}$ at $n$ under the time shift in [1].
+
+Write $E_n$ for the event that there exist $x_0,\ldots,x_n\ge0$ satisfying
+\[
+ x_n=x_0,\qquad x_i=X_i-tx_{i-1}\qquad(1\le i\le n).
+\]
+\begin{theorem}\label{main}
+For $0<t\le1$ and any innovation law,
+\[
+ \boxed{\quad a_n=\Pp(E_n)\qquad(n\ge1).\quad}
+\]
+Unless $p_n=1$ for every $n$, $\Phi(1)<\infty$ and
+\[
+ \Ee z^{\widehat T}
+ =\exp\left\{\sum_{n\ge1}\frac{\Pp(E_n)}{n}(z^n-1)\right\},
+ \qquad |z|\le1.
+\]
+In particular $\widehat T$ is infinitely divisible.
+\end{theorem}
+For example, at $t=1$ one has $a_2=\Pp(X_1=X_2\ge0)$. Thus the convention at equality affects the answer even in length two. For atomless innovations we obtain the full sign pattern asked about in [1, Remark 4(e)] on page 3 below.
+
+\sect{2}{A counting identity on a labelled circle}
+Clip each update at zero by setting $H_i(x)=(X_i-tx)_+$. In a cyclic trajectory of these maps, a \emph{strict reset} is a step for which $X_i-tx_{i-1}<0$. An update equal to zero is a surviving step. Let $N_n$ count cyclic trajectories of the clipped maps with at least one strict reset, keeping the labels $1,\ldots,n$ fixed. The reset set determines the trajectory, since the state at any of its resets is zero. In particular this count is finite.
+\newpage
+\begin{lemma}\label{count}
+For every $t>0$ and $n\ge1$ one has $a_n=1-\Ee N_n$.
+\end{lemma}
+\begin{proof}
+Put $q_k=p_{k-1}-p_k$ for $k\ge1$ and $Q(z)=\sum_{k\ge1}q_k z^k$. For a prescribed nonempty reset set $S$, the consecutive lengths $k_1,\ldots,k_m$ between its $m$ resets are positive and sum to $n$. After each reset, begin at zero, survive $k_j-1$ steps and fail strictly at the next. These events concern disjoint blocks of innovations. They suffice to glue the blocks into a cyclic trajectory, so the probability of realizing this set is $\prod_j q_{k_j}$.
+
+The renewal log transform here is classical [2], as is marking visits in loop measures [3]. Mark one reset. Each set has $m$ choices for the mark. Conversely a label for the mark and an ordered composition of $n$ determine the marked set, including when lengths repeat. Summing the indicators for the different sets gives
+\[
+ \Ee N_n=\sum_{m=1}^n\frac nm[z^n]Q(z)^m
+       =-n[z^n]\log(1-Q(z))=1-a_n ,
+\]
+where the last equality follows from $1-Q(z)=(1-z)\Phi(z)$. No disjointness between different reset sets is required.
+\end{proof}
+\begin{proof}[Proof of Theorem \ref{main}]
+The continuous composition $C=H_n\circ\cdots\circ H_1$ maps $[0,X_n^+]$ into itself, so there is a cyclic trajectory. Distances between two trajectories cannot increase at any step when $0<t\le1$. Around a cycle those distances must then be constant. Yet if one trajectory has a strict reset, two distinct inputs at that step would have strictly smaller output distance. Indeed if both outputs vanish the claim is immediate, and otherwise clipping a strictly negative value reduces the distance strictly. Thus a trajectory with a strict reset is unique whenever it exists.
+
+A trajectory without a strict reset is exactly a solution in $E_n$. It follows that $N_n=\one_{E_n^c}$, even when there are several trajectories without strict resets. Lemma \ref{count} gives the claimed coefficients.
+
+For normalization, if $\Pp(X_1<0)>0$, then $p_n\le \Pp(X_1\ge0)^n$. Otherwise, if $p_2=1$ then $X_{j+1}\ge tX_j$ almost surely for every $j$, whence $0\le Z_j\le X_j$ by induction. In the remaining case $p_2<1$, choose $L,H\ge0$ such that
+\[
+ \Pp(X_1\le L)\Pp(X_1\ge H)>0,\qquad \delta=tH-L>0 .
+\]
+Such thresholds exist by the strict inequality on the failure event and a countable union over rational thresholds. We adapt the alternating block in [4, p.~5] to strict failure and $t\le1$. A low innovation ($\le L$) followed by $k$ high--low pairs ($\ge H$, then $\le L$) forces failure from any nonnegative starting value if $k>L/\delta$. Indeed the first surviving state is at most $L$ and each surviving pair takes $y$ to at most $t^2 y-\delta\le y-\delta$. This block has positive probability. Independent disjoint blocks give exponential decay of $p_n$.
+
+Finally $0\le a_n\le1$ gives $\Phi(z)=\exp(\sum a_nz^n/n)$ on $|z|<1$ by equality of the Taylor coefficients. Monotone convergence at $z\uparrow1$ shows $\sum a_n/n=\log\Phi(1)<\infty$. Division by $\Phi(1)$ gives the asserted compound Poisson law with jump intensities $a_n/n$.
+\end{proof}
+\newpage
+\sect{3}{Signs beyond the contraction regime}
+\begin{cor}
+Suppose the innovations are atomless and $\Pp(X_1>0)>0$. For every $t>0$,
+\[
+ a_n=\operatorname{sgn}(1-(-t)^n)\,\Pp(E_n).
+\]
+The odd coefficients are strictly positive. Even coefficients are positive for $t<1$, zero for $t=1$, and negative for $t>1$.
+\end{cor}
+\begin{proof}
+For odd $n$, $C$ is nonincreasing and hence has exactly one fixed point, giving the same counting argument as before. If $t=1$ and $n$ is even, closure of the unclipped recurrence requires $\sum_{j=1}^n(-1)^{n-j}X_j=0$, a null event. For $(-t)^n\ne1$, the unique real cyclic solution is linear in the input vector, with
+\[
+ x_i=\frac{\sum_{j=0}^{n-1}(-t)^j X_{i-j}}{1-(-t)^n}
+\]
+using cyclic subscripts. Each coordinate has no atom at zero by independence. For a positive support point $c$, the constant input $c$ yields the strictly positive solution $c/(1+t)$. A neighborhood of this input has positive probability, proving strictness.
+
+The reciprocal factorization [5, Theorem 2] also transfers signs for atomless inputs. We give a direct count for $t>1$ and even $n$. Extend $C$ to the real line. The continuous function $C(x)-x$ is positive far to the left and negative far to the right since $0\le C(x)\le X_n^+$. At each fixed point with a strict reset, that reset persists locally, so $C$ is locally constant and the crossing is downward. Any other fixed point is almost surely strictly positive at every step by the preceding formula. Near such a point $C$ has slope $t^n>1$, giving an upward crossing. There are finitely many crossings by the reset-set bound and uniqueness of the unclipped solution. Thus $N_n=1+\one_{E_n}$ almost surely. Apply Lemma \ref{count}.
+\end{proof}
+\sect{4}{Two checks on the scope}
+\textbf{A nonlinear extension.} Let an i.i.d.\ sequence of random continuous $1$-Lipschitz maps $F_i:[0,\infty)\to\R$ govern the updates. Start at zero and kill when an update is negative. The same block count applies to $H_i=(F_i)_+$. A strict reset still forbids any second cycle. Thus $N_n\le1$ and $0\le a_n\le1$ even without existence of a cyclic trajectory. Whenever $\Phi(1)<\infty$, the normalized tail law is compound Poisson. For bounded-above maps, existence follows as in Theorem \ref{main} and the probability formula also holds.
+
+\textbf{Why the block estimate is needed.} The submultiplicativity asserted in [1, Remark 1(b)] fails for $t=1$, $X_i$ uniform on $[1,2]$. Here $p_2=1/2$. On two-step survival, $d=X_2-X_1$ has unnormalized density $1-d$ on $[0,1]$. Step three survives, and step four requires $X_4\ge X_3-d$. Hence
+\[
+ p_4=\int_0^1(1-d)\bigl(1-(1-d)^2/2\bigr)\,dd=3/8>p_2^2.
+\]
+\small\textbf{[1]} T. Donnart and T. Simon, \emph{Persistence probabilities of autoregressive chains with continuous innovations}, \href{https://arxiv.org/abs/2604.05670v1}{arXiv:2604.05670v1}, 7 April 2026, pp.\ 3, 5, 8, 13--14.
+
+\textbf{[2]} B. Kolesnik, \href{https://doi.org/10.1007/s00493-023-00037-4}{The asymptotic number of score sequences}, Lemma 8.
+
+\textbf{[3]} G. Lawler and V. Limic, \emph{Random Walk: A Modern Introduction}, Lemma 9.3.2.
+
+\textbf{[4]} M. Vlasiou, \emph{A non-increasing Lindley-type equation}, \href{https://arxiv.org/abs/1404.5531}{arXiv:1404.5531}.
+
+\textbf{[5]} G. Alsmeyer, A. Bostan, K. Raschel and T. Simon, \emph{Persistence for a class of order-one autoregressive processes and Mallows--Riordan polynomials}, \href{https://arxiv.org/abs/2112.03016}{arXiv:2112.03016}.
+\end{document}

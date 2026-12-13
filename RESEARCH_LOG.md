@@ -196,3 +196,9 @@
 - **Research continuity:** Audited 001 and 002 against the public repository, including exact proof provenance and scoped failures. The [preflight audit](research/recovery-checks/2026-12-12-preflight.md) records the stale summaries corrected and distinguishes peer review, formal verification, public events, and submission. No new mathematics or upstream acceptance is claimed. The [recovery protocol](research/RECOVERY-TEST.md) makes the current repository checkpoint the starting point for fresh workers.
 
 - **002 phase change:** Routine numerical-bound escalation and wider/deeper enumeration are paused. Preserve the checked classification, stability, finite estimates and side reductions; the coefficient-20 question remains open. Next phase is independent literature and proof review, evaluation of publication value and a private manuscript. Retain low-frequency structural questions without changing any verification grade.
+
+
+## 2026-12-13
+
+- **003**. Archived [probability candidates](problems/003-probability/README.md) with three prior-art reviews. The proposed AR(1) proof concerns normalized survival probabilities. The stopped Brownian problem separates independent coordinates from arbitrary co-adapted couplings. The strict Rademacher endpoint remains open here.
+- Checked [four Lean declarations](verification/003-probability/README.md) at 1df7a41c5c7a8fb242786e04acffd4be29abbbb3 and replayed three finite checks. No full formalization or priority claim. [Evidence and next obligations](problems/003-probability/STATE.md).

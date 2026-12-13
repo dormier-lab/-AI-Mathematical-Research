@@ -8,6 +8,7 @@ This repository preserves precise statements, reproducible computations, proof r
 | --- | --- | --- | --- |
 | 001 | [Sub-quorum coloring of rectangular grids](problems/001-subquorum-grids/README.md). Frozen Lean result **FORMALIZED**; upstream submission **BLOCKED**. | Exact theorem at unchanged frozen head; accepted fork precheck, no trusted upstream receipt. | Check both contributor-disclosure questions before submission. [State](problems/001-subquorum-grids/STATE.md) · [Handoff](problems/001-subquorum-grids/HANDOFF.md) |
 | 002 | [Exact-distance-three domination](problems/002-exact-distance-domination/README.md). Prior density $2/23$ **AI-REVIEWED**; sharp finite coefficient 20 **OPEN**. | $11\le\liminf E_n/n\le20$; all-depth period-46 surcharge at least 6. | Consolidate: literature and proof review, internal manuscript, and low-frequency structural questions. [State](problems/002-exact-distance-domination/STATE.md) · [Handoff](problems/002-exact-distance-domination/HANDOFF.md) |
+| 003 | [Probability research](problems/003-probability/README.md). Persistence-tail and martingale candidates **AI-REVIEWED**. Rademacher endpoint **OPEN**. | [Four supporting Lean declarations](verification/003-probability/README.md), limited finite checks and three literature reviews. | Audit the probabilistic bridge and check priority. [State](problems/003-probability/STATE.md) · [Handoff](problems/003-probability/HANDOFF.md) |
 
 ## Start or resume research
 

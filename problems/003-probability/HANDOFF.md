@@ -1,0 +1,10 @@
+# Handoff · 003
+
+Read [STATE](STATE.md), [verification](../../verification/003-probability/README.md), and the [short proof](../../proofs/003-probability/cycles.md) first. Source of the primary question is [arXiv:2604.05670v1](https://arxiv.org/abs/2604.05670v1) immediately following Theorem C. Distinguish the normalized survival law from the first failure time. Check future versions and citation trails before attributing novelty. Do not treat absence from an index as a priority certificate.
+
+1. Reconstruct the distinguished-edge version of the reset bijection independently. Include a block ending at label 1, just one reset, periodic length lists and trajectories touching zero. For the Lean bridge, model block endpoints and the offset of update 1, then derive disjointness and independence for a finite product measure. Verify that every strict failure uses the **unclipped** input.
+2. Compare the upper bound on the log transform of the renewal sequence with the loop-measure literature identified in the [review](../../research/003-probability/ar_review.md). Check whether the normalized tail result for general nonexpansive updates has a prior formulation in regenerative process theory.
+3. For the martingale programme, independently audit the discrete transfer in the [review](../../research/003-probability/mart_review.md). The corresponding continuous problem with independent components is still distinct. For the uniform asymptotic bound, try to narrow the logarithmic gap without assuming independence after conditioning on a stopping event.
+4. Only if the Rademacher branch becomes active, check the exact Gaussian comparison constant and inclusive endpoints before building on the [two extensions](../../research/003-probability/rad_review.md). Existing tables do not cover the whole parameter space.
+
+Record a proof, a witness, a specific obstruction or a change in evidence grade. Preserve rejected claims with the reason. No larger finite search is needed to validate a general identity already supported by a structural argument.
