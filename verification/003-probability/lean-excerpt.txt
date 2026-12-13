@@ -22,3 +22,78 @@ Selected verbatim output lines (timestamps in UTC)
 2026-12-13T08:17:03.8407724Z 'CyclicResets.tail_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
 2026-12-13T08:17:03.8408131Z 'CyclicResets.normalize_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 2026-12-13T08:17:06.8688662Z 'CyclicResets.renewal_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GitHub Actions job 151065889864 on 8d1b486aa1259fb53256c1f25df2e7ec793069e9
+Selected verbatim output lines (timestamps in UTC)
+2026-12-13T12:28:39.9686802Z Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+2026-12-13T12:28:46.2319292Z f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+2026-12-13T12:29:33.9274572Z 'CyclicResets.reset_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:33.9275050Z 'CyclicResets.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:33.9275495Z 'CyclicResets.ar_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:33.9276059Z 'CyclicResets.extremes_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:33.9276567Z 'CyclicResets.extremes_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:33.9277043Z 'CyclicResets.extremes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:33.9277558Z 'CyclicResets.extremeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:37.4324533Z 'CyclicResets.tail_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:37.4325323Z 'CyclicResets.normalize_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:40.6132119Z 'CyclicResets.renewal_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3159795Z 'CyclicResets.measurableSet_firstSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3160603Z 'CyclicResets.measurableSet_endSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3161494Z 'CyclicResets.measurableSet_surviveSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3161990Z 'CyclicResets.firstSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3162502Z 'CyclicResets.endSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3163362Z 'CyclicResets.surviveSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3163862Z 'CyclicResets.wrapFirst_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:45.3164388Z 'CyclicResets.iid_block_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:49.0786063Z 'CyclicResets.measurableSet_not_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:49.0786841Z 'CyclicResets.measureReal_not_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:54.6560230Z 'CyclicResets.renewal_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:54.6560813Z 'CyclicResets.first_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:54.6561322Z 'CyclicResets.measurableSet_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:54.6561945Z 'CyclicResets.extremes_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:54.6562443Z 'CyclicResets.first_hit_renewal' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:29:54.6563149Z 'CyclicResets.ar_periodic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3875538Z 'CyclicResets.ar_reset_negative_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3876255Z 'CyclicResets.ar_forcing_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3877099Z 'CyclicResets.ar_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3877660Z 'CyclicResets.ar_survival_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3878224Z 'CyclicResets.ar_safe_of_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3878844Z 'CyclicResets.ar_failure_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3879410Z 'CyclicResets.exists_forcing_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3880051Z 'CyclicResets.measurableSet_forceSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3880627Z 'CyclicResets.forceSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3881188Z 'CyclicResets.forceSet_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3881779Z 'CyclicResets.ar_forcing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3882318Z 'CyclicResets.ar_tail_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:02.3883114Z 'CyclicResets.ar_normalized_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8109569Z 'CyclicResets.surviveSet_iff_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8110515Z 'CyclicResets.positive_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8111172Z 'CyclicResets.root_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8111779Z 'CyclicResets.normalized_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8112379Z 'CyclicResets.rawTail_eq_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8113478Z 'CyclicResets.ar_normalized_tail_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8114259Z 'CyclicResets.convolutionPower_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8115004Z 'CyclicResets.HasProbabilityRoots.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8115873Z 'CyclicResets.ar_intensity_le_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8116568Z 'CyclicResets.ar_intensity_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-13T12:30:09.8117439Z CyclicResets.ar_periodic_coefficient.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+2026-12-13T12:30:09.8118066Z   [MeasureTheory.IsProbabilityMeasure μ] {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : ProbabilityTheory.iIndepFun Z μ)
+2026-12-13T12:30:09.8118503Z   (hm : ∀ (i : ℕ), Measurable (Z i))
+2026-12-13T12:30:09.8119025Z   (hd : ∀ (i : ℕ), MeasureTheory.Measure.map (Z i) μ = MeasureTheory.Measure.map (Z 0) μ) (ht : 0 ≤ t) (ht' : t ≤ 1)
+2026-12-13T12:30:09.8119463Z   (n : ℕ) :
+2026-12-13T12:30:09.8119758Z   have P := PowerSeries.mk (CyclicResets.persist μ Z t);
+2026-12-13T12:30:09.8120524Z   (PowerSeries.coeff n) ((PowerSeries.derivative ℝ) P * P⁻¹) =
+2026-12-13T12:30:09.8120980Z     μ.real {ω | CyclicResets.Safe (CyclicResets.ar (fun i => Z i ω) t) (n + 1)}
+2026-12-13T12:30:09.8121519Z CyclicResets.ar_normalized_tail_id.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+2026-12-13T12:30:09.8122125Z   [MeasureTheory.IsProbabilityMeasure μ] {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : ProbabilityTheory.iIndepFun Z μ)
+2026-12-13T12:30:09.8122550Z   (hm : ∀ (i : ℕ), Measurable (Z i))
+2026-12-13T12:30:09.8123242Z   (hd : ∀ (i : ℕ), MeasureTheory.Measure.map (Z i) μ = MeasureTheory.Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1)
+2026-12-13T12:30:09.8123716Z   (h : ∃ n, CyclicResets.rawTail μ Z t n < 1) :
+2026-12-13T12:30:09.8124056Z   have p := CyclicResets.rawTail μ Z t;
+2026-12-13T12:30:09.8124553Z   Summable p ∧ 0 < ∑' (i : ℕ), p i ∧ CyclicResets.HasProbabilityRoots fun n => p n / ∑' (i : ℕ), p i
+2026-12-13T12:30:09.8125010Z def CyclicResets.HasProbabilityRoots : (ℕ → ℝ) → Prop :=
+2026-12-13T12:30:09.8125377Z fun p =>
+2026-12-13T12:30:09.8125613Z   (∀ (n : ℕ), 0 ≤ p n) ∧
+2026-12-13T12:30:09.8126015Z     HasSum p 1 ∧ ∀ (r : ℕ), 0 < r → ∃ q, (∀ (n : ℕ), 0 ≤ q n) ∧ HasSum q 1 ∧ PowerSeries.mk q ^ r = PowerSeries.mk p
+2026-12-13T12:30:09.8126718Z CyclicResets.HasProbabilityRoots.convolution {p : ℕ → ℝ} (h : CyclicResets.HasProbabilityRoots p) (r : ℕ) (hr : 0 < r) :
+2026-12-13T12:30:09.8127302Z   ∃ q, (∀ (n : ℕ), 0 ≤ q n) ∧ HasSum q 1 ∧ ∀ (n : ℕ), CyclicResets.convolutionPower q r n = p n

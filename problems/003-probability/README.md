@@ -6,6 +6,7 @@
 
 [Donnart and Simon](https://arxiv.org/abs/2604.05670v1) ask whether the normalized survival sequence of an autoregressive chain with coefficient in $[-1,0)$ is infinitely divisible. The proposed argument writes the jump intensities as probabilities of solving a finite cyclic recurrence divided by its length. It allows ties. The random variable is the **normalized tail law**, not the time of first failure.
 
+- **FORMALIZED** for the logarithmic derivative, normalization and infinite divisibility via probability convolution roots. [Exact statements and limits](../../verification/003-probability/README.md). The full compound Poisson representation remains outside the checked result.
 - [Short argument and alternative counting formula](../../proofs/003-probability/cycles.md)
 - [Three-page LaTeX source with references](../../proofs/003-probability/Cyclic_resets.tex)
 - [Finite-rank proof and atom corrections, in Chinese](../../proofs/003-probability/finite_rank.md)

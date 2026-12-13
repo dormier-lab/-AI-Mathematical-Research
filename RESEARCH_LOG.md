@@ -204,3 +204,5 @@
 - Checked [four Lean declarations](verification/003-probability/README.md) at 1df7a41c5c7a8fb242786e04acffd4be29abbbb3 and replayed three finite checks. No full formalization or priority claim. [Evidence and next obligations](problems/003-probability/STATE.md).
 
 - **003 A, round 1.** [Manning overlap, extreme labels and mixed-law corollary](research/003-probability/circular_codes.md). [Six additional supporting Lean checks](verification/003-probability/README.md) at 27822c2788064fdaf5b7d7c22b5575fe52657b8a. The product-measure argument remains outside Lean. Priority open.
+
+- **003 A, 13 December 2026.** [Lean replay](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) at 8d1b486aa1259fb53256c1f25df2e7ec793069e9. Derived the periodic coefficient, block bound and normalized convolution roots from the iid hypotheses. [Statement, dependencies and limits](verification/003-probability/README.md). The full compound Poisson representation and priority remain open.

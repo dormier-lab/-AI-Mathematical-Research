@@ -17,9 +17,16 @@ git fetch --depth 1 origin f897ebcf72cd16f89ab4577d0c826cd14afaafc7
 git checkout -q --detach FETCH_HEAD
 git rev-parse HEAD
 lake exe cache get
-status=0
-for file in "$src"/*.lean; do
-  lake env lean "$file" 2>&1 | tee "$work/output" || status=1
+# Put generated objects in the disposable workspace, never in the checkout.
+mkdir -p "$work/olean"
+export LEAN_PATH="$work/olean:$(lake env printenv LEAN_PATH)"
+for module in CyclicResets Normalization Renewal ResetEvents ResetSum Persistence Forcing Divisibility; do
+  file="$src/$module.lean"
+  echo "Checking $module"
+  lean -R "$src" -o "$work/olean/$module.olean" "$file" 2>&1 | tee "$work/output"
   if grep -Eq 'sorryAx|declaration uses .sorry.' "$work/output"; then exit 1; fi
+  while read -r decl; do
+    grep -Fq "'$decl' depends on axioms: [propext, Classical.choice, Quot.sound]" "$work/output" ||
+      { echo "Missing or unexpected axiom report for $decl" >&2; exit 1; }
+  done < <(awk '$1 == "#print" && $2 == "axioms" {print $3}' "$file")
 done
-exit "$status"
