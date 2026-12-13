@@ -206,3 +206,5 @@
 - **003 A, round 1.** [Manning overlap, extreme labels and mixed-law corollary](research/003-probability/circular_codes.md). [Six additional supporting Lean checks](verification/003-probability/README.md) at 27822c2788064fdaf5b7d7c22b5575fe52657b8a. The product-measure argument remains outside Lean. Priority open.
 
 - **003 A, 13 December 2026.** [Lean replay](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) at 8d1b486aa1259fb53256c1f25df2e7ec793069e9. Derived the periodic coefficient, block bound and normalized convolution roots from the iid hypotheses. [Statement, dependencies and limits](verification/003-probability/README.md). The full compound Poisson representation and priority remain open.
+
+- **004.** Registered [arithmetic tensor geometry](problems/004-arithmetic-tensor-geometry/README.md). Pinned the OpenAI manuscript and separated the shared-label stability estimate from the exact code formula. The extension question is open in this public archive.
