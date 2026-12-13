@@ -12,11 +12,14 @@ export PATH="$work/lean-4.24.0-linux/bin:$PATH"
 lean --version
 git init -q mathlib
 cd mathlib
-git fetch --depth 1 https://github.com/leanprover-community/mathlib4.git f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+git remote add origin https://github.com/leanprover-community/mathlib4.git
+git fetch --depth 1 origin f897ebcf72cd16f89ab4577d0c826cd14afaafc7
 git checkout -q --detach FETCH_HEAD
 git rev-parse HEAD
 lake exe cache get
+status=0
 for file in "$src"/*.lean; do
-  lake env lean "$file" 2>&1 | tee "$work/output"
+  lake env lean "$file" 2>&1 | tee "$work/output" || status=1
   if grep -Eq 'sorryAx|declaration uses .sorry.' "$work/output"; then exit 1; fi
 done
+exit "$status"
