@@ -202,3 +202,5 @@
 
 - **003**. Archived [probability candidates](problems/003-probability/README.md) with three prior-art reviews. The proposed AR(1) proof concerns normalized survival probabilities. The stopped Brownian problem separates independent coordinates from arbitrary co-adapted couplings. The strict Rademacher endpoint remains open here.
 - Checked [four Lean declarations](verification/003-probability/README.md) at 1df7a41c5c7a8fb242786e04acffd4be29abbbb3 and replayed three finite checks. No full formalization or priority claim. [Evidence and next obligations](problems/003-probability/STATE.md).
+
+- **003 A, round 1.** [Manning overlap, extreme labels and mixed-law corollary](research/003-probability/circular_codes.md). [Six additional supporting Lean checks](verification/003-probability/README.md) at 27822c2788064fdaf5b7d7c22b5575fe52657b8a. The product-measure argument remains outside Lean. Priority open.

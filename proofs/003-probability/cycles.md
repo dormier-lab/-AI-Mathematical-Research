@@ -14,7 +14,7 @@ Fix the innovations. Each update $H_i(x)=\max(X_i-tx,0)$ is nonexpansive. A **st
 
 ## A distinguished edge instead of a distinguished reset
 
-**UNVERIFIED** alternative to the marked-reset argument in the [main note](Cyclic_resets.tex). Write $q_k=p_{k-1}-p_k$ for $k\ge1$, $Q=\sum q_k z^k$ and $U=1/(1-Q)$. Partition resetting cycles into blocks starting just after a strict reset and ending with the next one. A block of size $k$ has probability $q_k$ when run from zero. For any prescribed reset pattern the block events use disjoint innovations, and their occurrence constructs the required cycle.
+**AI-REVIEWED** alternative to the marked-reset argument in the [main note](Cyclic_resets.tex). For the circular-code antecedent (Manning) and an equivalent partition by extreme labels, see the [round 1 comparison](../../research/003-probability/circular_codes.md). Write $q_k=p_{k-1}-p_k$ for $k\ge1$, $Q=\sum q_k z^k$ and $U=1/(1-Q)$. Partition resetting cycles into blocks starting just after a strict reset and ending with the next one. A block of size $k$ has probability $q_k$ when run from zero. For any prescribed reset pattern the block events use disjoint innovations, and their occurrence constructs the required cycle.
 
 Distinguish the fixed update labelled 1. Its containing block has length $k$, and the update can occupy any of the $k$ positions, including the final reset. For each such choice the remaining $n-k$ updates form an ordered linear sequence of complete blocks. The empty sequence contributes one. The choices recover the labelled reset set uniquely, including for $k=n$. Thus the expected number of resetting cycles is
 
