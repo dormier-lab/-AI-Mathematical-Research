@@ -255,6 +255,66 @@ def extremeEquiv (n : ℕ) :
     apply Subtype.ext
     apply Prod.ext <;> dsimp at * <;> omega
 
+/-- Distinct endpoint pairs cannot occur on a common word. -/
+theorem extremes_unique (lip : ∀ i u v, |G i u - G i v| ≤ |u-v|)
+    {i j c a b d : ℕ} (len : i+1+j+c = a+1+b+d)
+    (h : extremes G i j c) (h' : extremes G a b d) :
+    i = a ∧ j = b ∧ c = d := by
+  obtain ⟨x, cx, px, ix, bx, tx⟩ := h
+  obtain ⟨y, cy, py, iy, by', ty⟩ := h'
+  rw [← len] at cy
+  have eq := reset_unique lip cx cy ⟨i, by omega, ix⟩
+  subst y
+  have ia : i = a := by
+    rcases lt_trichotomy i a with l | e | g
+    · exact (py ⟨i, l, ix⟩).elim
+    · exact e
+    · exact (px ⟨a, g, iy⟩).elim
+  have jb : j = b := by
+    rcases lt_trichotomy j b with l | e | g
+    · exfalso
+      apply tx (b-j-1) (by omega)
+      rw [show i+1+j+(b-j-1) = a+b by omega]
+      exact by'
+    · exact e
+    · exfalso
+      apply ty (j-b-1) (by omega)
+      rw [show a+1+b+(j-b-1) = i+j by omega]
+      exact bx
+  exact ⟨ia, jb, by omega⟩
+
+theorem extremes_cover (n : ℕ) :
+    (∃ x, Closed G n x ∧ Reset G n x) ↔
+      ∃ i j c, i+1+j+c = n ∧ extremes G i j c := by
+  classical
+  constructor
+  · rintro ⟨x, hx, k, hk, hr⟩
+    let S := (Finset.range n).filter (hit G x)
+    have ne : S.Nonempty := ⟨k, Finset.mem_filter.mpr ⟨Finset.mem_range.mpr hk, hr⟩⟩
+    let i := S.min' ne
+    let b := S.max' ne
+    have mi : i ∈ S := S.min'_mem ne
+    have mb : b ∈ S := S.max'_mem ne
+    have ib : i ≤ b := S.min'_le b mb
+    have bn : b < n := Finset.mem_range.mp (Finset.mem_filter.mp mb).1
+    have e : i+1+(b-i)+(n-b-1) = n := by omega
+    refine ⟨i, b-i, n-b-1, e, x, (by rw [e]; exact hx), ?_, (Finset.mem_filter.mp mi).2, ?_, ?_⟩
+    · rintro ⟨l, hl, hh⟩
+      have m : l ∈ S := Finset.mem_filter.mpr ⟨Finset.mem_range.mpr (by omega), hh⟩
+      exact (not_lt.mpr (show i ≤ l from S.min'_le l m)) hl
+    · rw [show i+(b-i) = b by omega]
+      exact (Finset.mem_filter.mp mb).2
+    · intro l hl hh
+      have m : i+1+(b-i)+l ∈ S :=
+        Finset.mem_filter.mpr ⟨Finset.mem_range.mpr (by omega), hh⟩
+      have bad : i+1+(b-i)+l ≤ b := S.le_max' _ m
+      omega
+  · rintro ⟨i, j, c, rfl, x, hx, _, hi, _⟩
+    exact ⟨x, hx, i, by omega, hi⟩
+
+#print axioms CyclicResets.extremes_unique
+#print axioms CyclicResets.extremes_cover
+
 end
 #print axioms CyclicResets.extremes_iff
 #print axioms CyclicResets.extremeEquiv
