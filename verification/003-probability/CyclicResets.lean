@@ -148,3 +148,114 @@ end
 #print axioms CyclicResets.safe_iff
 #print axioms CyclicResets.ar_dichotomy
 end CyclicResets
+
+namespace CyclicResets
+noncomputable section
+
+/-- Raw input at update k, numbered from zero. -/
+def hit (F : ℕ → ℝ → ℝ) (x : ℝ) (k : ℕ) : Prop :=
+  F k (orbit F x k) < 0
+
+def shiftF (F : ℕ → ℝ → ℝ) (s : ℕ) (i : ℕ) := F (s+i)
+
+/-- Zero-length remainder is allowed. -/
+def endsHit (F : ℕ → ℝ → ℝ) (j : ℕ) : Prop :=
+  j = 0 ∨ ∃ l, j = l+1 ∧ hit F 0 l
+
+variable (G : ℕ → ℝ → ℝ)
+
+lemma restart (x : ℝ) (s k : ℕ) :
+    orbit G x (s+k) = orbit (shiftF G s) (orbit G x s) k := by
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    rw [← Nat.add_assoc, orbit, ih, orbit]
+    rfl
+
+lemma hit_restart (x : ℝ) (s k : ℕ) :
+    hit G x (s+k) ↔ hit (shiftF G s) (orbit G x s) k := by
+  unfold hit
+  rw [restart]
+  rfl
+
+lemma after_hit {x : ℝ} {k : ℕ} (h : hit G x k) : orbit G x (k+1) = 0 :=
+  max_eq_right (le_of_lt h)
+
+/-- The first hit has index i, the last has index i+j.
+There are c remaining updates. No restrictions between the hits. -/
+def extremes (i j c : ℕ) : Prop :=
+  ∃ x, Closed G (i+1+j+c) x ∧ ¬ Reset G i x ∧ hit G x i ∧
+    hit G x (i+j) ∧ ∀ k < c, ¬ hit G x (i+1+j+k)
+
+/-- Read c suffix updates from zero, then the prefix up to and including
+the first hit. The middle j updates are read separately from zero. -/
+def wrapFirst (i j c : ℕ) : Prop :=
+  let T := shiftF G (i+1+j)
+  ¬ Reset T c 0 ∧ ¬ Reset G i (orbit T 0 c) ∧ hit G (orbit T 0 c) i
+
+lemma middle_iff {x : ℝ} {i : ℕ} (hi : hit G x i) (j : ℕ) :
+    hit G x (i+j) ↔ endsHit (shiftF G (i+1)) j := by
+  cases j with
+  | zero => exact iff_of_true hi (Or.inl rfl)
+  | succ l =>
+    rw [show i+(l+1) = i+1+l by omega, hit_restart, after_hit G hi]
+    simp [endsHit]
+
+theorem extremes_iff (i j c : ℕ) :
+    extremes G i j c ↔ wrapFirst G i j c ∧ endsHit (shiftF G (i+1)) j := by
+  let s := i+1+j
+  let T := shiftF G s
+  have zeroAt : ∀ x, hit G x (i+j) → orbit G x s = 0 := by
+    intro x h
+    change orbit G x (i+1+j) = 0
+    rw [show i+1+j = i+j+1 by omega]
+    exact after_hit G h
+  constructor
+  · rintro ⟨x, ⟨_, hx⟩, hp, hi, hb, ht⟩
+    have hz := zeroAt x hb
+    have ex : orbit T 0 c = x := by
+      change orbit G x (s+c) = x at hx
+      rw [restart, hz] at hx
+      exact hx
+    refine ⟨?_, (middle_iff G hi j).mp hb⟩
+    change ¬ Reset T c 0 ∧ ¬ Reset G i (orbit T 0 c) ∧ hit G (orbit T 0 c) i
+    rw [ex]
+    refine ⟨?_, hp, hi⟩
+    rintro ⟨k, hk, h⟩
+    apply ht k hk
+    rw [hit_restart, hz]
+    exact h
+  · rintro ⟨⟨ht, hp, hi⟩, hm⟩
+    let x := orbit T 0 c
+    have hb : hit G x (i+j) := (middle_iff G hi j).mpr hm
+    have hz := zeroAt x hb
+    refine ⟨x, ⟨?_, ?_⟩, hp, hi, hb, ?_⟩
+    · change 0 ≤ orbit T 0 c
+      cases c with
+      | zero => exact le_rfl
+      | succ k => rw [orbit]; exact le_max_right _ _
+    · rw [restart, hz]
+    · intro k hk h
+      rw [hit_restart, hz] at h
+      exact ht ⟨k, hk, h⟩
+
+/-- For n+1 updates there are k+1 offsets for a wrap of length k+1.
+The pair on the left records the zero-based extreme hit indices. -/
+def extremeEquiv (n : ℕ) :
+    {p : ℕ × ℕ // p.1 ≤ p.2 ∧ p.2 ≤ n} ≃
+    {p : ℕ × ℕ // p.2 ≤ p.1 ∧ p.1 ≤ n} where
+  toFun := fun ⟨⟨i,b⟩,h⟩ => ⟨(i+(n-b),n-b), by dsimp at *; omega⟩
+  invFun := fun ⟨⟨k,c⟩,h⟩ => ⟨(k-c,n-c), by dsimp at *; omega⟩
+  left_inv := by
+    rintro ⟨⟨i,b⟩,h⟩
+    apply Subtype.ext
+    apply Prod.ext <;> dsimp at * <;> omega
+  right_inv := by
+    rintro ⟨⟨k,c⟩,h⟩
+    apply Subtype.ext
+    apply Prod.ext <;> dsimp at * <;> omega
+
+end
+#print axioms CyclicResets.extremes_iff
+#print axioms CyclicResets.extremeEquiv
+end CyclicResets
