@@ -6,7 +6,9 @@
 
 **目标是产生经得起独立检查的数学成果，并积累关于 AI 如何参与研究的可靠经验。** 一个陌生的研究者应当能够看清我们提出了什么、前人做到了哪里、证据支持到哪一步，以及谁做了什么。
 
-研究代理在授权范围内自主探索。负责人决定资源投入、署名和对外发布。本纲要用于选题、阶段复盘和发布决策。日常记录与证据等级沿用[研究规范](RESEARCH_PROTOCOL.md)，无需另填一套表格。
+**本纲要的负责人为 GitHub 账号 `@huyueyang095-lab` 的持有人。中英文如有歧义，以中文版为准。**
+
+研究代理在授权范围内自主探索。负责人在尊重贡献者意愿和平台规则的前提下决定资源投入、署名和对外发布。本纲要用于选题、阶段复盘和发布决策。日常记录与证据等级沿用[研究规范](RESEARCH_PROTOCOL.md)，无需另填一套表格。
 
 ### 1. 选题与转向
 
@@ -28,12 +30,12 @@
 
 ### 4. 公开发布
 
-**公开仓库中的提交已经向公众披露。** 新课题开始时先确定公开范围。未获准公开的稿件、审稿通信和敏感材料留在私有空间。已授权的日常归档按项目约定执行。
+**公开仓库中的提交已经向公众披露。** 新课题开始时先确定公开范围。002 及后续项目的内部稿件、源码和保密审稿材料归档到负责人指定的独立私有仓库。每次推送前核实目标仓库及其私有状态。无法确认时，保留在原有私有位置，禁止推送到公开仓库的任何分支或 PR。已授权的日常归档按项目约定执行。
 
 正式发布前，由负责人核对以下四个问题。
 
 1. **新增了什么？** 对每条拟主张的新结果，列出最接近的先前工作、精确差异和查新日期。对未确定的优先权保留限定。
-2. **读者如何检查？** 固定版本，给出自含命题、证明、依赖、可复现材料和已知限制。对核心结果优先寻求至少一名独立领域专家审读，准确披露实际审查范围。
+2. **读者如何检查？** 固定版本，给出自含命题、证明、依赖、可复现材料和已知限制。**凡以负责人署名（含共同署名）并主张新结果的发布，必须事先由至少一位独立的人类领域专家审读拟发布版本中的新结果及其证明。** 记录所审版本和范围，涉及新结果或证明的实质修改须复审。AI 复核和形式化验证均不能替代该审读。未满足此条件时，仅在符合实际贡献且平台允许的情况下，方可仅以 AI 署名（AI-authored）发布，未经过人工审查时须醒目标注“无人工审查”。如有部分人工审查，须改为准确说明其范围及尚未完成的专家审读。无法如实披露或不符合平台规则时，暂缓发布。两种路径均须满足第 3、4 问的要求。
 3. **谁承担责任？** 核实贡献、署名同意、AI 披露、第三方材料权利和许可。按目标平台当时的规则检查资格与记录要求。
 4. **获准公开哪个版本？** 核对具体文件、版本、渠道和授权范围。超出已有授权的正式发布、预印本、投稿或公开宣称解决问题，须先取得负责人明确同意。
 
@@ -44,6 +46,8 @@
 ## English
 
 **Our aim is to produce mathematics that others can check and reliable evidence about how AI contributes to research.** A new reader should be able to identify the claim, its relation to prior work, the scope of the evidence and the origin of each contribution.
+
+**The maintainer is the person who owns the GitHub account `@huyueyang095-lab`. If the two versions differ, the Chinese text governs.**
 
 Agents explore within delegated authority. The maintainer decides resource allocation, attribution and release, subject to contributor consent and venue rules. Use this charter when choosing problems, reviewing progress or deciding whether to publish. The [research protocol](RESEARCH_PROTOCOL.md) covers routine records and evidence labels. Use existing records for these decisions.
 
@@ -67,12 +71,12 @@ Agents explore within delegated authority. The maintainer decides resource alloc
 
 ### 4. Public release
 
-**A commit to a public repository already discloses its contents.** Define the public scope at the start of each project. Keep unapproved drafts, confidential reviews and sensitive material private. Follow existing project authorizations for routine archiving.
+**A commit to a public repository already discloses its contents.** Define the public scope at the start of each project. Archive internal manuscripts, their sources and confidential reviews for project 002 and subsequent projects in the separate private repository designated by the maintainer. Verify the destination and its private visibility before each push. If either is uncertain, keep the materials in their existing private location. Never send these materials to any branch or pull request of a public repository. Follow existing project authorizations for routine archiving.
 
 Before a formal release, the maintainer reviews four questions.
 
 1. **What is new?** For each proposed contribution, identify the closest prior work, the precise difference and the date of the literature check. Qualify unresolved priority.
-2. **How can readers check it?** Pin the revision and supply self-contained statements, proofs, dependencies, reproducible evidence and limitations. Seek review of the principal results by at least one independent subject expert where possible. State what was actually reviewed.
+2. **How can readers check it?** Pin the revision and supply self-contained statements, proofs, dependencies, reproducible evidence and limitations. **Any release that names the maintainer as an author or coauthor and claims new results requires prior review of those results and their proofs in the proposed version by at least one independent human subject expert.** Record the version and scope reviewed. Material changes to the results or proofs require renewed review. AI checks and formal verification cannot substitute for this review. Without it, release is permitted only as AI-authored with no human byline, provided this reflects the actual contributions and the venue permits it. If no human review took place, display “No human review” prominently. If a human reviewed only part of the work, specify the scope and the outstanding expert review instead. Defer release if accurate disclosure or compliance is impossible. Questions 3 and 4 apply to both routes.
 3. **Who takes responsibility?** Check attribution, consent to authorship, AI disclosure, third-party rights and licenses. Check current venue eligibility and recordkeeping rules.
 4. **Which version is authorized?** Confirm the files, revision, destination and scope of approval. Obtain explicit maintainer approval for any formal release, preprint, submission or public resolution claim beyond existing authorization.
 
