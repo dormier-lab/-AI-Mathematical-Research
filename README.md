@@ -11,7 +11,10 @@ This repository preserves precise statements, reproducible computations, proof r
 | 001 | [Sub-quorum coloring of rectangular grids](problems/001-subquorum-grids/README.md). Frozen Lean result **FORMALIZED**; upstream submission **BLOCKED**. | Exact theorem at unchanged frozen head; accepted fork precheck, no trusted upstream receipt. | Check both contributor-disclosure questions before submission. [State](problems/001-subquorum-grids/STATE.md) · [Handoff](problems/001-subquorum-grids/HANDOFF.md) |
 | 002 | [Exact-distance-three domination](problems/002-exact-distance-domination/README.md). Prior density $2/23$ **AI-REVIEWED**; sharp finite coefficient 20 **OPEN**. | $11\le\liminf E_n/n\le20$; all-depth period-46 surcharge at least 6. | Consolidate: literature and proof review, internal manuscript, and low-frequency structural questions. [State](problems/002-exact-distance-domination/STATE.md) · [Handoff](problems/002-exact-distance-domination/HANDOFF.md) |
 | 003 | [Probability research](problems/003-probability/README.md). Normalized tail convolution roots **FORMALIZED**. Martingale candidates **AI-REVIEWED**. Rademacher endpoint **OPEN**. | [Lean scope and replay](verification/003-probability/README.md), limited finite checks and three literature reviews. | Check priority and the compound Poisson representation. [State](problems/003-probability/STATE.md) · [Handoff](problems/003-probability/HANDOFF.md) |
-| 004 | [Arithmetic tensor geometry](problems/004-arithmetic-tensor-geometry/README.md). Stability beyond shared indices **OPEN**. | Pinned ATG finite-error theorem and exact abelian-code formula, with verification limits. | Test the extension and compare cut bounds. [State](problems/004-arithmetic-tensor-geometry/STATE.md) · [Handoff](problems/004-arithmetic-tensor-geometry/HANDOFF.md) |
+
+## Long-term research · 长期专题
+
+[000 · Arithmetic tensor geometry · 算术张量几何](problems/000-arithmetic-tensor-geometry/README.md) studies properties, extensions and applications of the theory. **OPEN** · Can the two-error bound for shared indices extend to abelian code tensors? [State](problems/000-arithmetic-tensor-geometry/STATE.md) · [Handoff](problems/000-arithmetic-tensor-geometry/HANDOFF.md)
 
 ## Start or resume research
 

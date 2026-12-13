@@ -1,4 +1,4 @@
-# 004 · Current state
+# 000 · Current state
 
 **OPEN** · 2026-12-13 · [Problem and pinned sources](README.md) · [Handoff](HANDOFF.md)
 
