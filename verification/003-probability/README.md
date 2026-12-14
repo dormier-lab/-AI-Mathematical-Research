@@ -2,7 +2,7 @@
 
 ## Lean 4
 
-**Current scope.** See the [probability and convolution-root checks](#probability-and-convolution-roots) below.
+**Current scope.** See [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
 
 **Original four supporting checks.** [Successful GitHub Actions job](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49045964225/job/150863337224) at [1df7a41](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/1df7a41c5c7a8fb242786e04acffd4be29abbbb3). [Log excerpt](lean-excerpt.txt). The experimental workflow is isolated on research/003-lean-check. No workflow is needed to replay on a Linux x86-64 machine with curl, git, tar and zstd.
 
@@ -34,7 +34,7 @@ Lean 4.24.0, mathlib4 revision f897ebcf72cd16f89ab4577d0c826cd14afaafc7 and its 
 
 ### Probability and convolution roots
 
-**FORMALIZED** for the statements below, 13 December 2026. [Fixed source revision](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/8d1b486aa1259fb53256c1f25df2e7ec793069e9) · [Clean replay](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) · [Output excerpt](lean-excerpt.txt). The unchanged supporting files and five additional Lean modules run in dependency order. The script checks 49 named axiom lists, including 39 additional checks. Each reports only `propext`, `Classical.choice` and `Quot.sound`. The old style warning in CyclicResets.lean is non-fatal.
+**FORMALIZED** for the statements below, 13 December 2026. [Fixed source revision](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/8d1b486aa1259fb53256c1f25df2e7ec793069e9) · [Clean replay](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) · [Output excerpt](lean-excerpt.txt). The unchanged supporting files and five additional Lean modules run in dependency order. At that revision the script checks 49 named axiom lists, including 39 additional checks. Each reports only `propext`, `Classical.choice` and `Quot.sound`. The old style warning in CyclicResets.lean is non-fatal.
 
 #### Statement audit
 
@@ -42,7 +42,7 @@ Let $Z_i$ denote the **innovations** in the Lean theorem, indexed from zero. On 
 
 - [ar_periodic_coefficient](Persistence.lean) gives $[z^n](P'P^{-1})=\Pr(E_{n+1})$ even at $t=0$, without requiring summability. Here [Safe](CyclicResets.lean) quantifies over nonnegative solutions of the original recurrence with equal endpoints. This is the formal logarithmic derivative version of the coefficient identity. `measurableSet_not_safe` checks the complement by a finite partition.
 - [ar_normalized_tail_id](Divisibility.lean) assumes $0<t\le1$ and $\exists n,\ p_n<1$. It proves summability, positive total mass and `HasProbabilityRoots` for $p_n/\sum_i p_i$. Both the target and each root have nonnegative masses summing to one. For each integer $r\ge1$, [HasProbabilityRoots.convolution](Divisibility.lean) unpacks the conclusion as an ordinary $r$-fold convolution of one probability mass function on the naturals. This checks infinite divisibility in the discrete mass formulation. It concerns the normalized survival sequence, distinct from the first-failure distribution.
-- **OPEN in Lean** for the full compound Poisson representation, including its analytic generating function on the closed unit disc. The summability of the proposed jump intensities is checked. No formal check of the mixed decomposition, expanding signs, nonlinear extension, B or C is claimed. Human review and priority remain open.
+- The 13 December build stops at summability of the jump intensities on the compound Poisson route. See the 14 December extension below. No formal check of the mixed decomposition, expanding signs, nonlinear extension, B or C is claimed. Human review and priority remain open.
 
 #### Reading the proof
 
@@ -60,7 +60,21 @@ The last step is a direct proof of the convolution-root conclusion. The [paper a
 
 #### Dependencies
 
-Lean and mathlib are pinned above. CyclicResets, Normalization and Renewal import Mathlib. ResetEvents and ResetSum each import CyclicResets. Persistence imports ResetEvents, Renewal and ResetSum. Forcing imports Persistence and Normalization. Divisibility imports Forcing. The replay makes fresh object files in a temporary directory, prints the two main signatures and expands the definition of `HasProbabilityRoots`. It does not use a precompiled project theorem.
+Lean and mathlib are pinned above. CyclicResets, Normalization and Renewal import Mathlib. ResetEvents and ResetSum each import CyclicResets. Persistence imports ResetEvents, Renewal and ResetSum. Forcing imports Persistence and Normalization. Divisibility imports Forcing. The replay makes fresh object files in a temporary directory, prints the main signatures and expands the definition of `HasProbabilityRoots`. It does not use a precompiled project theorem.
+
+### Compound Poisson masses and PGF
+
+**FORMALIZED** · 14 December 2026 · [Exact source](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) · [Local replay output](compound-replay.txt) · [Compound.lean](Compound.lean). The only new import is Divisibility, with its dependencies above. The same pinned Lean binary (SHA-256 checked), mathlib commit and cache were used. Ran the module loop from replay.sh with a fresh object directory for all nine project modules. The log removes the local checkout prefix. All 53 requested axiom lists contain exactly propext, Classical.choice and Quot.sound. The style warning at CyclicResets.lean:28 persists. This run used the local toolchain, with no new CI result claimed.
+
+Under the iid hypotheses above, $0<t\le1$ and some $p_n<1$, put $j_0=0$, $j_n=\Pr(E_n)/n$ for $n>0$, $L=\sum j_n$, $q_n=p_n/\sum p_i$. The quantifier in Safe counts a feasible word once even when the path is nonunique.
+
+- **exponential_coeff** proves $[z^n]P=\sum_{k\ge0}[z^n]J^k/k!$ by strong induction on $n$, using $P(0)=1$, $J(0)=0$ and $P'=J'P$. **exponential_mass** uses nonnegativity and summability to exchange the two sums.
+- **ar_compound_poisson** instantiates $J$ with jumpMass. It proves $j_n\ge0$, summability of both sequences $j,p$, $\sum p_i=e^L$ and the convergent mass formula $q_n=e^{-L}\sum_{k\ge0}j^{*k}(n)/k!$. The zeroth convolution is unit mass at zero. This also handles $L=0$.
+- **ar_compound_pgf** gives summability of the exponent series and
+  $\sum_{n\ge0}q_nz^n=\exp\left(\sum_{n\ge0}j_n(z^n-1)\right)\qquad(z\in\mathbb C,\ |z|\le1).$
+  The proof dominates the complex double series by the nonnegative mass series, then sums each convolution by the Cauchy product. An independent AI checked the signatures against the raw path, indexing, ties, normalization and boundary hypotheses.
+
+This identifies the law in two equivalent forms. Constructing independent Poisson variables on a common space is outside these declarations. None of the expanding, mixed-factor or nonlinear extensions is claimed as formalized.
 
 ## Finite checks
 
@@ -70,8 +84,12 @@ Lean and mathlib are pinned above. CyclicResets, Normalization and Renewal impor
 python3 experiments/003-probability/check_cycles.py | diff -u verification/003-probability/cycles.txt -
 python3 experiments/003-probability/check_bounds.py | diff -u verification/003-probability/bounds.txt -
 python3 experiments/003-probability/check_rademacher.py
+python3 experiments/003-probability/check_atomic_threshold.py | diff -u verification/003-probability/atomic-threshold.txt -
+python3 experiments/003-probability/check_germs.py
 ~~~
 
 - [A](../../experiments/003-probability/check_cycles.py) checks 42,612 words across 11 weighted laws, 74 law/length pairs. Eight three-symbol laws use lengths 1 through 7 and three four-symbol laws use 1 through 6. The script compares a coefficient recurrence with an affine feasibility calculation. Numerators are scaled by the total symbol weight raised to the word length. Some samples concern the extended formula outside the main theorem.
 - [B](../../experiments/003-probability/check_bounds.py) bounds both roots in dimension two by rational truncation with a geometric remainder. Printed differences and the bounds involving exponentials use floating point for illustration.
 - [C](../../experiments/003-probability/check_rademacher.py) verifies the new threshold table and six-coordinate inequalities with rational arithmetic conditional on the cited probability comparisons. It prints a pass message once all assertions succeed.
+- [Thresholds](../../experiments/003-probability/check_atomic_threshold.py) uses scaled integer survival masses and exact rational bisection. The [witnesses](atomic-threshold.txt) on $0,1,3$ at $t=2$ have their first negative coefficient at each even degree 4 through 32. For all nonnegative integer weights totaling eight on $-1,0,1,2,3,4$ at $t=3/2,2,5/2$, the second-order identity agrees in 3,861 cases (3,274 negative, 108 zero, 479 positive).
+- [Germs](../../experiments/003-probability/check_germs.py) uses the uniform alphabet $-1,0,1,2$ and $t=1/2,1,3/2,2$. Each parameter prints 5,460 words passed for lengths 1 through 6. The open-domain trace, closed solutions, alternating cuts, renewal and logarithmic recurrences are compared in exact arithmetic. The first test implementation omitted the positive singleton term in its expanding reference value and failed on $(0,0)$ at $t=3/2$. The reference now computes both parity zeros from the closed solution independently of the open trace. See [derivations](../../research/003-probability/expanding.md).

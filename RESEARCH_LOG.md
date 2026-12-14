@@ -208,3 +208,7 @@
 - **003 A, 13 December 2026.** [Lean replay](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) at 8d1b486aa1259fb53256c1f25df2e7ec793069e9. Derived the periodic coefficient, block bound and normalized convolution roots from the iid hypotheses. [Statement, dependencies and limits](verification/003-probability/README.md). The full compound Poisson representation and priority remain open.
 
 - **000 · Long-term research.** Registered [arithmetic tensor geometry](problems/000-arithmetic-tensor-geometry/README.md). Pinned the OpenAI manuscript and separated the shared-label stability estimate from the exact code formula. The extension question is open in this public archive.
+
+## 2026-12-14
+
+- **003 A, round 2.** [Compound Poisson masses and closed-disc PGF](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) **FORMALIZED**. [Local replay](verification/003-probability/compound-replay.txt) covers nine modules and 53 named axiom lists. [Ruelle specialization, tie corrections and an expanding three-point threshold](research/003-probability/expanding.md) narrow the attribution and rule out any universal initial sign test. Human review and priority remain open.

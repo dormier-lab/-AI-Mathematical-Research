@@ -30,3 +30,19 @@ The AI platform was ChatGPT Work. Exact model snapshots and effort settings were
 | Statement review and intensity estimate | Compared definitions and hypotheses with the intended raw law and reviewed the proposed convolution formulation. Supplied the coefficient estimate for total jump intensity. |
 
 This was a source-informed AI review of the statement and proof strategy. It did not constitute an independent reconstruction of all Lean proofs. The human review status is unchanged.
+
+## 14 December 2026 · round 2
+
+Baseline 326fbe6ef60405af7f6fd492938be698b7540269. The coordinating AI integrated and checked the [mathematical note](expanding.md), deduced the uniform mass guarantee, wrote the [germ checks](../../experiments/003-probability/check_germs.py), proved the [Lean extension](../../verification/003-probability/Compound.lean) and ran the [replay](../../verification/003-probability/compound-replay.txt). Each worker below reported to the coordinator. Exact model snapshots and effort settings for all these AI roles are unattested. No public model event or human validation is claimed.
+
+| AI role | Contribution |
+|---|---|
+| Atomic examples | Derived the fixed-support family, delayed first obstruction and finite-horizon smoothing. |
+| Independent atomic review | Audited the survival language and sign thresholds in [§3](expanding.md). |
+| Prior-art search | Located Ruelle's Theorem A and derived the germ reduction, parity correction and reciprocal bridge identity in [§§1–2](expanding.md). |
+| Independent determinant review | Checked the two rows, resonance and parity parsing directly against Ruelle pp. 64–66. |
+| Threshold replay | Wrote and tested the [integer and rational verifier](../../experiments/003-probability/check_atomic_threshold.py). |
+| Lean statement review | Compared both new AR declarations with the intended survival law, including ties and zero intensity. |
+| Independent final mathematical review | Audited the reciprocal correction and §3, including the zero-positive-mass exception and smoothing. |
+
+Earlier independent AI feedback prompted the strict-band and atom-at-zero checks, and clarification of the scope of the odd signs and prior counting formula. The coordinator reran the [3,861 cases](../../verification/003-probability/atomic-threshold.txt). Two details for reading the [earlier argument](circular_codes.md) are worth retaining. Before the first strict failure the clipped and raw paths agree by induction, including at ties. The failure update itself sends the clipped path to zero, so it belongs to the ending block. The index set in the mixed product is at most countable and depends on $t$ through feasibility. No assertion of a finite or parameter-independent product is intended.
