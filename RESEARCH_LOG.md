@@ -212,3 +212,7 @@
 ## 2026-12-14
 
 - **003 A, round 2.** [Compound Poisson masses and closed-disc PGF](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) **FORMALIZED**. [Local replay](verification/003-probability/compound-replay.txt) covers nine modules and 53 named axiom lists. [Ruelle specialization, tie corrections and an expanding three-point threshold](research/003-probability/expanding.md) narrow the attribution and rule out any universal initial sign test. Human review and priority remain open.
+
+## 2026-12-15
+
+- **003 A, round 3.** [Spectral test and isolated even obstruction](research/003-probability/spectrum.md) **AI-REVIEWED**. Distinguished [two reciprocal products](research/003-probability/expanding.md). [Truncation bounds](verification/003-probability/Truncation.lean) **FORMALIZED** for the contracting range, including the endpoint. [Replay](verification/003-probability/truncation-replay.txt). Priority open.

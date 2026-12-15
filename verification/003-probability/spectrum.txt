@@ -1,0 +1,4 @@
+3.12.16
+72 laws through n=16, all identities passed
+only nonpositive order through 15 is 6, a6 = -14119798063772938983981191557/44923424602383140899838672111488443
+all n >= 16 strictly positive by rational spectral bounds

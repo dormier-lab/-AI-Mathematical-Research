@@ -74,13 +74,25 @@ Under the iid hypotheses above, $0<t\le1$ and some $p_n<1$, put $j_0=0$, $j_n=\P
   $\sum_{n\ge0}q_nz^n=\exp\left(\sum_{n\ge0}j_n(z^n-1)\right)\qquad(z\in\mathbb C,\ |z|\le1).$
   The proof dominates the complex double series by the nonnegative mass series, then sums each convolution by the Cauchy product. An independent AI checked the signatures against the raw path, indexing, ties, normalization and boundary hypotheses.
 
-This identifies the law in two equivalent forms. Constructing independent Poisson variables on a common space is outside these declarations. None of the expanding, mixed-factor or nonlinear extensions is claimed as formalized.
+The conversion from nonnegative log coefficients to compound Poisson masses and a PGF is standard. The AR input is the identification of those coefficients. Constructing independent Poisson variables on a common space is outside these declarations. None of the expanding, mixed-factor or nonlinear extensions is claimed as formalized.
+
+### Truncation · 15 December 2026
+
+**FORMALIZED** [ar_truncation](Truncation.lean) imports Compound and its dependencies listed above. [Local replay](truncation-replay.txt) at the revision containing this file, from a fresh object directory with the pinned compiler, mathlib and cache. The module loop of replay.sh checked ten files and 54 named axiom lists. Only propext, Classical.choice and Quot.sound appeared. Local path prefix removed. The previous style warning persists. No CI or human validation claimed.
+
+For the same iid raw survival law with $0<t\le1$ and some $p_n<1$, put $S=\sum p_i$. There exist $B\ge1$ and $0\le r<1$ such that for every $k\ge0$, $p_{i+kB}\le r^k p_i$ for all $i\ge0$. Hence
+$$
+ \sum_{n\ge kB}p_n/S\le r^k,\qquad
+ \sum_{n\ge kB} j_n\le S-\sum_{i<kB}p_i\le r^k S.
+$$
+The second bound uses $j_0=0$ and $j_n\le p_n$. These are inclusive tails. The parameters are existential. This does not bound total variation in Lean.
 
 ## Finite checks
 
 **Finite evidence** with Python 3.12.16 and the standard library, run from the project root without optimization. These checks do not replace the proofs.
 
 ~~~sh
+python3 experiments/003-probability/check_spectrum.py | diff -u verification/003-probability/spectrum.txt -
 python3 experiments/003-probability/check_cycles.py | diff -u verification/003-probability/cycles.txt -
 python3 experiments/003-probability/check_bounds.py | diff -u verification/003-probability/bounds.txt -
 python3 experiments/003-probability/check_rademacher.py
