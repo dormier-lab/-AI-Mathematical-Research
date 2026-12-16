@@ -2,7 +2,7 @@
 
 ## Lean 4
 
-**Current scope.** See [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
+**Current scope.** See [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
 
 **Original four supporting checks.** [Successful GitHub Actions job](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49045964225/job/150863337224) at [1df7a41](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/1df7a41c5c7a8fb242786e04acffd4be29abbbb3). [Log excerpt](lean-excerpt.txt). The experimental workflow is isolated on research/003-lean-check. No workflow is needed to replay on a Linux x86-64 machine with curl, git, tar and zstd.
 
@@ -85,13 +85,28 @@ $$
  \sum_{n\ge kB}p_n/S\le r^k,\qquad
  \sum_{n\ge kB} j_n\le S-\sum_{i<kB}p_i\le r^k S.
 $$
-The second bound uses $j_0=0$ and $j_n\le p_n$. These are inclusive tails. The parameters are existential. This does not bound total variation in Lean.
+The second bound uses $j_0=0$ and $j_n\le p_n$. These are inclusive tails. The parameters are existential. The next module uses this intensity estimate.
+
+### Total variation · 16 December 2026
+
+**FORMALIZED** [Variation.lean](Variation.lean) imports Truncation and its dependencies above. [Local replay](variation-replay.txt) at the revision containing this module. The compiler checksum and mathlib revision are pinned in replay.sh. Git transport failed during setup, so this run used source archives at the pinned revisions, verified the mathlib Git tree, and populated the cache using the mathlib cache functions. With a fresh project object directory the module loop of replay.sh compiled all eleven files and checked 57 named axiom lists. The path-normalized first ten modules matched the previous log byte for byte. Only propext, Classical.choice and Quot.sound appeared. The existing style warning at CyclicResets.lean:28 persists. This is a local check, with no new CI or human validation claimed.
+
+For the same iid assumptions, $0<t\le1$ and some $p_n<1$, put $Q_n=p_n/S$. For any natural cutoff $N$, retain $u_i=j_i\mathbf1_{\{i<N\}}$, with omitted intensity $D=\sum_{i\ge N}j_i$. Define $C_u(n)=e^{-\sum_i u_i}\sum_{h\ge0}u^{*h}(n)/h!$.
+
+- **cp_distribution** checks nonnegativity, mass one and convergence of the defining series for any nonnegative summable intensity on the naturals. It sums the convolution powers first over the state and then over the count.
+- **ar_variation** checks these mass properties for the retained law, summability of absolute errors and
+  $\tfrac12\sum_n|Q_n-C_u(n)|\le 1-e^{-D}\le D$.
+  Indeed $Q_n\ge e^{-D}C_u(n)$ by monotonicity of convolution powers. Subtract this common lower bound from both distributions and add the two remaining masses.
+- **ar_variation_rate** combines this with ar_truncation. There exist $B\ge1$ and $0\le r<1$ such that at every $N=kB$ the same total variation distance is at most $S-\sum_{i<N}p_i\le r^kS$.
+
+The cutoff limits individual jump sizes. The sum of retained jumps need not lie below the cutoff. At $N=0,1$ the retained law is unit mass at zero, and $k=0$ is included even for $r=0$. The block parameters remain existential.
 
 ## Finite checks
 
 **Finite evidence** with Python 3.12.16 and the standard library, run from the project root without optimization. These checks do not replace the proofs.
 
 ~~~sh
+python3 experiments/003-probability/check_realization.py | diff -u verification/003-probability/realization.txt -
 python3 experiments/003-probability/check_spectrum.py | diff -u verification/003-probability/spectrum.txt -
 python3 experiments/003-probability/check_cycles.py | diff -u verification/003-probability/cycles.txt -
 python3 experiments/003-probability/check_bounds.py | diff -u verification/003-probability/bounds.txt -
@@ -100,6 +115,7 @@ python3 experiments/003-probability/check_atomic_threshold.py | diff -u verifica
 python3 experiments/003-probability/check_germs.py
 ~~~
 
+- [Realization](../../research/003-probability/realization.md) tests a rational squared spectrum with two separated negative orders and the [uniform square tail estimate](../../research/003-probability/spectrum.md) on 2,421 cases including the zero vector.
 - [A](../../experiments/003-probability/check_cycles.py) checks 42,612 words across 11 weighted laws, 74 law/length pairs. Eight three-symbol laws use lengths 1 through 7 and three four-symbol laws use 1 through 6. The script compares a coefficient recurrence with an affine feasibility calculation. Numerators are scaled by the total symbol weight raised to the word length. Some samples concern the extended formula outside the main theorem.
 - [B](../../experiments/003-probability/check_bounds.py) bounds both roots in dimension two by rational truncation with a geometric remainder. Printed differences and the bounds involving exponentials use floating point for illustration.
 - [C](../../experiments/003-probability/check_rademacher.py) verifies the new threshold table and six-coordinate inequalities with rational arithmetic conditional on the cited probability comparisons. It prints a pass message once all assertions succeed.

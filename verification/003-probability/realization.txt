@@ -1,0 +1,3 @@
+q=1/2, 16 spectral ratios, negative orders: [2, 6]
+All remaining signs positive. Tail certified from order 24.
+Square tail comparisons: 2421 equalities: 22

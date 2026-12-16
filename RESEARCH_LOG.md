@@ -216,3 +216,7 @@
 ## 2026-12-15
 
 - **003 A, round 3.** [Spectral test and isolated even obstruction](research/003-probability/spectrum.md) **AI-REVIEWED**. Distinguished [two reciprocal products](research/003-probability/expanding.md). [Truncation bounds](verification/003-probability/Truncation.lean) **FORMALIZED** for the contracting range, including the endpoint. [Replay](verification/003-probability/truncation-replay.txt). Priority open.
+
+## 2026-12-16
+
+- **003 A, round 4.** [Realizable spectra and all even sign patterns for expanding exponential mixtures](research/003-probability/realization.md) **AI-REVIEWED**. Separated [trace conservation from the threshold estimate](research/003-probability/spectrum.md) and clarified [endpoint conventions](research/003-probability/expanding.md). [Total variation error after omitting large jumps](verification/003-probability/Variation.lean) **FORMALIZED** for $0<t\le1$. [Local replay](verification/003-probability/variation-replay.txt) covers eleven modules and 57 axiom reports. Human review and priority open.
