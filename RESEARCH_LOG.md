@@ -220,3 +220,7 @@
 ## 2026-12-16
 
 - **003 A, round 4.** [Realizable spectra and all even sign patterns for expanding exponential mixtures](research/003-probability/realization.md) **AI-REVIEWED**. Separated [trace conservation from the threshold estimate](research/003-probability/spectrum.md) and clarified [endpoint conventions](research/003-probability/expanding.md). [Total variation error after omitting large jumps](verification/003-probability/Variation.lean) **FORMALIZED** for $0<t\le1$. [Local replay](verification/003-probability/variation-replay.txt) covers eleven modules and 57 axiom reports. Human review and priority open.
+
+## 2026-12-17
+
+- **003 A, round 5.** [Nonperiodic even signs for every expanding parameter](research/003-probability/oscillation.md) **AI-REVIEWED** with a smooth positive part and one atom at zero. [Exact finite checks](verification/003-probability/oscillation.txt). [Prefix recurrence and normalized total variation rate](verification/003-probability/Prefix.lean) **FORMALIZED** for $0<t\le1$. [Local replay](verification/003-probability/prefix-replay.txt) covers twelve modules and 60 axiom reports. Priority and human review remain open.

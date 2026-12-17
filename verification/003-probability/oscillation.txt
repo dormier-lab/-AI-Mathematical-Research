@@ -1,0 +1,8 @@
+t=4, half-width 1/512 positive survivors including empty: ['', 'H', 'L', 'LH', 'LHH']
+Atomic recursion through 256 matched. First 16 even signs: +-++-+-+-+--+-+-
+q = 1/20 certified K = 5
+q = 1/4 certified K = 8
+q = 1/2 certified K = 15
+q = 4/5 certified K = 48
+q = 19/20 certified K = 254
+q = 99/100 certified K = 1609

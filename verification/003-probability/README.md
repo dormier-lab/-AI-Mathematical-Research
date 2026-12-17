@@ -2,7 +2,7 @@
 
 ## Lean 4
 
-**Current scope.** See [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
+**Current scope.** See [prefix and normalized rate](#prefix-and-normalized-rate--17-december-2026), [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
 
 **Original four supporting checks.** [Successful GitHub Actions job](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49045964225/job/150863337224) at [1df7a41](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/1df7a41c5c7a8fb242786e04acffd4be29abbbb3). [Log excerpt](lean-excerpt.txt). The experimental workflow is isolated on research/003-lean-check. No workflow is needed to replay on a Linux x86-64 machine with curl, git, tar and zstd.
 
@@ -101,11 +101,27 @@ For the same iid assumptions, $0<t\le1$ and some $p_n<1$, put $Q_n=p_n/S$. For a
 
 The cutoff limits individual jump sizes. The sum of retained jumps need not lie below the cutoff. At $N=0,1$ the retained law is unit mass at zero, and $k=0$ is included even for $r=0$. The block parameters remain existential.
 
+### Prefix and normalized rate · 17 December 2026
+
+**FORMALIZED** [Prefix.lean](Prefix.lean) imports Variation and the dependencies listed above. [Local replay](prefix-replay.txt) at the revision containing this module. The same pinned Lean checksum, mathlib commit and dependency manifest were used. Setup used source archives with revision checks, a verified mathlib tree, local Lake package overrides, and mathlib cache functions. The module loop of replay.sh compiled twelve modules in a fresh project object directory. The path-normalized output through Variation matched the previous eleven-module log byte for byte. All 60 requested axiom reports give only propext, Classical.choice and Quot.sound. The previous style warning in CyclicResets persists. This is a local replay.
+
+With the same iid assumptions and $0<t\le1$, write $p_n$ for raw survival, $j_i$ for the periodic jump intensities, $S=\sum p_i$, $Q_n=p_n/S$. The last two declarations require some $p_n<1$.
+
+- **ar_prefix_recursion** gives $(n+1)p_{n+1}=\sum_{i=0}^n(i+1)j_{i+1}p_{n-i}$ even without nondegeneracy. This is the standard coefficient recursion obtained by multiplying the logarithmic derivative by the survival series.
+- **ar_prefix_certificate** takes any $N\ge0$. Keep $u_i=j_i$ for $i<N$ and zero otherwise. Put $D=\sum_{i\ge N}j_i$. It checks
+  $C_u(n)=p_n\exp(-\sum_{i<N}j_i)$ for $n<N$, and
+  $\tfrac12\sum_n|Q_n-C_u(n)|\le 1-e^{-D}\le\sum_{n\ge N}Q_n$.
+  Indeed, for $n<N$ each convolution power uses only indices below $N$, so $Q_n=e^{-D}C_u(n)$. Summing on this prefix gives the second inequality. The first is ar_variation.
+- **ar_normalized_rate** consequently gives total variation at most $r^k$ for $N=kB$ with the common existential block parameters, removing the previous factor $S$. At $N=0$ the prefix is empty. At $N=1$ the retained law is concentrated at zero and the tail inequality is exact.
+
+Given the first $N-1$ positive intensities, the first two statements determine the retained masses below $N$ by finite sums and an exponential, starting at $p_0=1$. The Lean statements certify identities over the reals. They supply neither a numerical oracle for cycle probabilities nor an algorithm for finding block parameters.
+
 ## Finite checks
 
 **Finite evidence** with Python 3.12.16 and the standard library, run from the project root without optimization. These checks do not replace the proofs.
 
 ~~~sh
+python3 experiments/003-probability/check_oscillation.py | diff -u verification/003-probability/oscillation.txt -
 python3 experiments/003-probability/check_realization.py | diff -u verification/003-probability/realization.txt -
 python3 experiments/003-probability/check_spectrum.py | diff -u verification/003-probability/spectrum.txt -
 python3 experiments/003-probability/check_cycles.py | diff -u verification/003-probability/cycles.txt -
@@ -115,6 +131,7 @@ python3 experiments/003-probability/check_atomic_threshold.py | diff -u verifica
 python3 experiments/003-probability/check_germs.py
 ~~~
 
+- [Oscillation](../../research/003-probability/oscillation.md) checks the finite positive runs at $t=4$, the atomic log coefficients through degree 256 and the interval estimates at six contraction parameters.
 - [Realization](../../research/003-probability/realization.md) tests a rational squared spectrum with two separated negative orders and the [uniform square tail estimate](../../research/003-probability/spectrum.md) on 2,421 cases including the zero vector.
 - [A](../../experiments/003-probability/check_cycles.py) checks 42,612 words across 11 weighted laws, 74 law/length pairs. Eight three-symbol laws use lengths 1 through 7 and three four-symbol laws use 1 through 6. The script compares a coefficient recurrence with an affine feasibility calculation. Numerators are scaled by the total symbol weight raised to the word length. Some samples concern the extended formula outside the main theorem.
 - [B](../../experiments/003-probability/check_bounds.py) bounds both roots in dimension two by rational truncation with a geometric remainder. Printed differences and the bounds involving exponentials use floating point for illustration.
