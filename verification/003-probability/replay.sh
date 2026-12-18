@@ -20,7 +20,7 @@ lake exe cache get
 # Put generated objects in the disposable workspace, never in the checkout.
 mkdir -p "$work/olean"
 export LEAN_PATH="$work/olean:$(lake env printenv LEAN_PATH)"
-for module in CyclicResets Normalization Renewal ResetEvents ResetSum Persistence Forcing Divisibility Compound Truncation Variation Prefix; do
+for module in CyclicResets Normalization Renewal ResetEvents ResetSum Persistence Forcing Divisibility Compound Truncation Variation Prefix Certified; do
   file="$src/$module.lean"
   echo "Checking $module"
   lean -R "$src" -o "$work/olean/$module.olean" "$file" 2>&1 | tee "$work/output"

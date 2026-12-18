@@ -288,20 +288,21 @@ open MeasureTheory ProbabilityTheory
 variable {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
   [IsProbabilityMeasure μ] {X : ℕ → Ω → ℝ} {t : ℝ}
 
-/-- Any finite positive-probability cylinder forcing a strict failure
+/-- Any finite cylinder forcing a strict failure
 uniformly over starting states supplies the required geometric step. -/
-private theorem step_of_forcing (hX : iIndepFun X μ) (hm : ∀ i, Measurable (X i))
+theorem ar_cylinder_step (hX : iIndepFun X μ) (hm : ∀ i, Measurable (X i))
     (hd : ∀ i, μ.map (X i) = μ.map (X 0))
     (B : ℕ) (A : Set (ℕ → ℝ)) (hA : MeasurableSet A)
     (dep : ∀ x y : ℕ → ℝ, (∀ i < B, x i = y i) → (x ∈ A ↔ y ∈ A))
-    (pos : 0 < μ.real {ω | (fun i => X i ω) ∈ A})
     (fail : ∀ w ∈ A, ∀ x : ℝ, 0 ≤ x → Reset (ar w t) B x) :
-    ∃ r : ℝ, 0 ≤ r ∧ r < 1 ∧ ∀ n, persist μ X t (B+n) ≤ r * persist μ X t n := by
+    ∀ n, persist μ X t (B+n) ≤
+      (1 - μ.real {ω | (fun i => X i ω) ∈ A}) * persist μ X t n := by
   let W := fun (ω : Ω) (i : ℕ) => X i ω
-  refine ⟨μ.real (W ⁻¹' Aᶜ), measureReal_nonneg, ?_, ?_⟩
-  · rw [Set.preimage_compl, measureReal_compl (hA.preimage (measurable_pi_iff.mpr hm)),
-        measureReal_univ_eq_one]
-    exact sub_lt_self _ pos
+  have hc : μ.real (W ⁻¹' Aᶜ) = 1 - μ.real {ω | (fun i => X i ω) ∈ A} := by
+    rw [Set.preimage_compl, measureReal_compl (hA.preimage (measurable_pi_iff.mpr hm)),
+      measureReal_univ_eq_one]
+    rfl
+  rw [← hc]
   intro n
   have fac := iid_block_factorization hX hm hd id (fun i => n+i) n B
     (fun _ _ _ _ h => h) (fun _ _ _ _ h => Nat.add_left_cancel h)
@@ -320,6 +321,45 @@ private theorem step_of_forcing (hX : iIndepFun X μ) (hm : ∀ i, Measurable (X
     obtain ⟨k, hk, hh⟩ := fail (fun i => X (n+i) ω) ha _
       (ar_state_nonneg (W ω) t (x := 0) le_rfl n)
     exact h ⟨n+k, by omega, (hit_restart _ _ n k).mpr hh⟩
+
+#check CyclicResets.ar_cylinder_step
+#print axioms CyclicResets.ar_cylinder_step
+
+omit [IsProbabilityMeasure μ] in
+/-- Exact probability of the alternating cylinder, including ties at both cuts. -/
+theorem forceSet_mass (hind : iIndepFun X μ) (hm : ∀ i, Measurable (X i))
+    (hd : ∀ i, μ.map (X i) = μ.map (X 0)) (L H : ℝ) (m : ℕ) :
+    μ.real {ω | (fun i => X i ω) ∈ forceSet L H m} =
+      μ.real {ω | X 0 ω ≤ L} * (μ.real {ω | H ≤ X 0 ω} * μ.real {ω | X 0 ω ≤ L}) ^ m := by
+  have hid : ∀ i, IdentDistrib (X i) (X 0) μ μ :=
+    fun i => ⟨(hm i).aemeasurable, (hm 0).aemeasurable, hd i⟩
+  rw [forceSet_as_inter X, measureReal_def,
+    hind.measure_inter_preimage_eq_mul _ (sets := forceCut L H)
+      (fun i _ => measurableSet_forceCut L H i), ENNReal.toReal_prod]
+  induction m with
+  | zero =>
+    simp only [Nat.mul_zero, Nat.add_zero, Finset.prod_range_one, pow_zero, mul_one]
+    rfl
+  | succ m ih =>
+    rw [show 1+2*(m+1) = (1+2*m)+1+1 by omega, Finset.prod_range_succ,
+      Finset.prod_range_succ, ih, (hid _).measure_mem_eq (measurableSet_forceCut L H (1+2*m)),
+      (hid _).measure_mem_eq (measurableSet_forceCut L H (1+2*m+1))]
+    rw [forceCut, if_neg (by omega : ¬ (1+2*m) % 2 = 0),
+      forceCut, if_pos (by omega : (1+2*m+1) % 2 = 0), pow_succ, ← mul_assoc, ← mul_assoc]
+    rfl
+
+#check CyclicResets.forceSet_mass
+#print axioms CyclicResets.forceSet_mass
+
+private theorem step_of_forcing (hX : iIndepFun X μ) (hm : ∀ i, Measurable (X i))
+    (hd : ∀ i, μ.map (X i) = μ.map (X 0))
+    (B : ℕ) (A : Set (ℕ → ℝ)) (hA : MeasurableSet A)
+    (dep : ∀ x y : ℕ → ℝ, (∀ i < B, x i = y i) → (x ∈ A ↔ y ∈ A))
+    (pos : 0 < μ.real {ω | (fun i => X i ω) ∈ A})
+    (fail : ∀ w ∈ A, ∀ x : ℝ, 0 ≤ x → Reset (ar w t) B x) :
+    ∃ r : ℝ, 0 ≤ r ∧ r < 1 ∧ ∀ n, persist μ X t (B+n) ≤ r * persist μ X t n := by
+  refine ⟨_, ?_, sub_lt_self 1 pos, ar_cylinder_step hX hm hd B A hA dep fail⟩
+  exact sub_nonneg.mpr measureReal_le_one
 
 theorem ar_forcing_bound (hX : iIndepFun X μ) (hm : ∀ i, Measurable (X i))
     (hd : ∀ i, μ.map (X i) = μ.map (X 0)) (ht : 0 < t) (ht' : t ≤ 1)

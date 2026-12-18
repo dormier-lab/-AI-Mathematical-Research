@@ -224,3 +224,7 @@
 ## 2026-12-17
 
 - **003 A, round 5.** [Nonperiodic even signs for every expanding parameter](research/003-probability/oscillation.md) **AI-REVIEWED** with a smooth positive part and one atom at zero. [Exact finite checks](verification/003-probability/oscillation.txt). [Prefix recurrence and normalized total variation rate](verification/003-probability/Prefix.lean) **FORMALIZED** for $0<t\le1$. [Local replay](verification/003-probability/prefix-replay.txt) covers twelve modules and 60 axiom reports. Priority and human review remain open.
+
+## 2026-12-18
+
+- **003 A, round 6.** [Sharp cycle bounds and the zero-atom threshold for expanding drift with a log-concave positive density](research/003-probability/transport.md) **AI-REVIEWED**. [Exact finite checks](verification/003-probability/transport.txt). [Explicit total variation bound from forcing probabilities](verification/003-probability/Certified.lean) **FORMALIZED** for $0<t\le1$. [Local replay](verification/003-probability/certified-replay.txt) covers thirteen modules and 65 axiom reports. Priority and human review remain open.

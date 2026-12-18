@@ -2,7 +2,7 @@
 
 ## Lean 4
 
-**Current scope.** See [prefix and normalized rate](#prefix-and-normalized-rate--17-december-2026), [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
+**Current scope.** See [explicit forcing probabilities](#explicit-forcing-probabilities--18-december-2026), [prefix and normalized rate](#prefix-and-normalized-rate--17-december-2026), [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
 
 **Original four supporting checks.** [Successful GitHub Actions job](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49045964225/job/150863337224) at [1df7a41](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/1df7a41c5c7a8fb242786e04acffd4be29abbbb3). [Log excerpt](lean-excerpt.txt). The experimental workflow is isolated on research/003-lean-check. No workflow is needed to replay on a Linux x86-64 machine with curl, git, tar and zstd.
 
@@ -116,11 +116,29 @@ With the same iid assumptions and $0<t\le1$, write $p_n$ for raw survival, $j_i$
 
 Given the first $N-1$ positive intensities, the first two statements determine the retained masses below $N$ by finite sums and an exponential, starting at $p_0=1$. The Lean statements certify identities over the reals. They supply neither a numerical oracle for cycle probabilities nor an algorithm for finding block parameters.
 
+### Explicit forcing probabilities · 18 December 2026
+
+**FORMALIZED** [Forcing.lean](Forcing.lean) and [Certified.lean](Certified.lean) with [thirteen-module replay](certified-replay.txt) at the revision containing the latter file. Forcing imports Persistence and Normalization. Certified imports Prefix, with transitive dependencies as in the replay loop. Same pinned Linux Lean release, mathlib and manifest as above. The twelve-module baseline matched the previous prefix log byte for byte after path normalization. Setup used source archives checked against their PAX revisions, Lake package overrides, ProofWidgets v0.0.74 and the mathlib download and unpack functions. A fresh project object directory was used to compile all thirteen modules with the replay.sh loop. All 65 distinct axiom queries returned exactly propext, Classical.choice and Quot.sound. The pre-existing tactic-style warning in CyclicResets remains. This was a local run.
+
+The iid hypotheses are independence, measurability and equality of pushforward measures. For $0<t\le1$ let $p_n$ be survival from zero, $S=\sum p_i$ and $j_i$ the periodic jump intensities. Given a measurable cylinder $A$ depending on the first $B$ letters that forces a **strict** reset from every nonnegative start, and $0<d\le\Pr(A)$, the bound is
+$
+ 0<S<\infty,\qquad
+ \frac12\sum_n\left|\frac{p_n}{S}-C_u(n)\right|\le (1-d)^k,\qquad
+ u_i=j_i{\bf1}_{i<kB},\quad k\ge0 .
+$
+
+- **ar_cylinder_step** gives $p_{B+n}\le(1-\Pr(A))p_n$ with no positivity assumption on the event mass. The previous existential lemma follows by specialization. **ar_certified_rate** derives nondegeneracy at $B$, iterates the step, then applies the prefix estimate.
+- **forceSet_mass** calculates the alternating event probability. **ar_alternating_rate** takes $B=1+2m$, $L<m(tH-L)$ and $0<d\le l(hl)^m$ with $l=\Pr(X\le L)$ and $h=\Pr(X\ge H)$. Equality at either letter cut is allowed. Equality in the bound on $L$ would fail to certify strict failure.
+- **ar_negative_rate** takes $B=1$ and $0<d\le\Pr(X<0)$. For $d=1$ the bound is zero at every positive $k$ and one at $k=0$.
+
+For example, for equally likely letters $0,1$ at $t=1$, use $L=0,H=1,m=1,d=1/8$. The omitted jumps start at $3k$ and total variation is at most $(7/8)^k$. This substitution illustrates the general theorem. The five Lean declarations do not select optimal thresholds or compute probabilities from distribution data. They concern the contracting range only.
+
 ## Finite checks
 
 **Finite evidence** with Python 3.12.16 and the standard library, run from the project root without optimization. These checks do not replace the proofs.
 
 ~~~sh
+python3 experiments/003-probability/check_transport.py | diff -u verification/003-probability/transport.txt -
 python3 experiments/003-probability/check_oscillation.py | diff -u verification/003-probability/oscillation.txt -
 python3 experiments/003-probability/check_realization.py | diff -u verification/003-probability/realization.txt -
 python3 experiments/003-probability/check_spectrum.py | diff -u verification/003-probability/spectrum.txt -
@@ -131,6 +149,7 @@ python3 experiments/003-probability/check_atomic_threshold.py | diff -u verifica
 python3 experiments/003-probability/check_germs.py
 ~~~
 
+- [Log-concave bounds](../../research/003-probability/transport.md) checks nine polynomial density and drift pairs through order 12 against exact enclosures from iterates 19 and 20. [Output](transport.txt).
 - [Oscillation](../../research/003-probability/oscillation.md) checks the finite positive runs at $t=4$, the atomic log coefficients through degree 256 and the interval estimates at six contraction parameters.
 - [Realization](../../research/003-probability/realization.md) tests a rational squared spectrum with two separated negative orders and the [uniform square tail estimate](../../research/003-probability/spectrum.md) on 2,421 cases including the zero vector.
 - [A](../../experiments/003-probability/check_cycles.py) checks 42,612 words across 11 weighted laws, 74 law/length pairs. Eight three-symbol laws use lengths 1 through 7 and three four-symbol laws use 1 through 6. The script compares a coefficient recurrence with an affine feasibility calculation. Numerators are scaled by the total symbol weight raised to the word length. Some samples concern the extended formula outside the main theorem.
