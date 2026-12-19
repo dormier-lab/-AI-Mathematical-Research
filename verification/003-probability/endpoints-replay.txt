@@ -1,0 +1,262 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Checking CyclicResets
+verification/003-probability/CyclicResets.lean:28:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'CyclicResets.reset_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.extremes_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.extremes_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.extremes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.extremeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Normalization
+'CyclicResets.tail_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.normalize_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Renewal
+'CyclicResets.renewal_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ResetEvents
+'CyclicResets.measurableSet_firstSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.measurableSet_endSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.measurableSet_surviveSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.firstSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.endSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.surviveSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.wrapFirst_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.iid_block_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ResetSum
+'CyclicResets.measurableSet_not_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.measureReal_not_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Persistence
+'CyclicResets.renewal_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.first_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.measurableSet_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.extremes_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.first_hit_renewal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_periodic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Forcing
+'CyclicResets.ar_reset_negative_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_forcing_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_survival_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_safe_of_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_failure_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.exists_forcing_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.measurableSet_forceSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.forceSet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.forceSet_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_cylinder_step.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {X : ℕ → Ω → ℝ} {t : ℝ} (hX : iIndepFun X μ) (hm : ∀ (i : ℕ), Measurable (X i))
+  (hd : ∀ (i : ℕ), Measure.map (X i) μ = Measure.map (X 0) μ) (B : ℕ) (A : Set (ℕ → ℝ)) (hA : MeasurableSet A)
+  (dep : ∀ (x y : ℕ → ℝ), (∀ i < B, x i = y i) → (x ∈ A ↔ y ∈ A))
+  (fail : ∀ w ∈ A, ∀ (x : ℝ), 0 ≤ x → Reset (ar w t) B x) (n : ℕ) :
+  persist μ X t (B + n) ≤ (1 - μ.real {ω | (fun i => X i ω) ∈ A}) * persist μ X t n
+'CyclicResets.ar_cylinder_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.forceSet_mass.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {X : ℕ → Ω → ℝ}
+  (hind : iIndepFun X μ) (hm : ∀ (i : ℕ), Measurable (X i)) (hd : ∀ (i : ℕ), Measure.map (X i) μ = Measure.map (X 0) μ)
+  (L H : ℝ) (m : ℕ) :
+  μ.real {ω | (fun i => X i ω) ∈ forceSet L H m} =
+    μ.real {ω | X 0 ω ≤ L} * (μ.real {ω | H ≤ X 0 ω} * μ.real {ω | X 0 ω ≤ L}) ^ m
+'CyclicResets.forceSet_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_forcing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_tail_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_normalized_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Divisibility
+'CyclicResets.surviveSet_iff_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.positive_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.root_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.normalized_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.rawTail_eq_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_normalized_tail_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.convolutionPower_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.HasProbabilityRoots.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_intensity_le_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_intensity_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_periodic_coefficient.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : ProbabilityTheory.iIndepFun Z μ)
+  (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), MeasureTheory.Measure.map (Z i) μ = MeasureTheory.Measure.map (Z 0) μ) (ht : 0 ≤ t) (ht' : t ≤ 1)
+  (n : ℕ) :
+  have P := PowerSeries.mk (CyclicResets.persist μ Z t);
+  (PowerSeries.coeff n) ((PowerSeries.derivative ℝ) P * P⁻¹) =
+    μ.real {ω | CyclicResets.Safe (CyclicResets.ar (fun i => Z i ω) t) (n + 1)}
+CyclicResets.ar_normalized_tail_id.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : ProbabilityTheory.iIndepFun Z μ)
+  (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), MeasureTheory.Measure.map (Z i) μ = MeasureTheory.Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1)
+  (h : ∃ n, CyclicResets.rawTail μ Z t n < 1) :
+  have p := CyclicResets.rawTail μ Z t;
+  Summable p ∧ 0 < ∑' (i : ℕ), p i ∧ CyclicResets.HasProbabilityRoots fun n => p n / ∑' (i : ℕ), p i
+def CyclicResets.HasProbabilityRoots : (ℕ → ℝ) → Prop :=
+fun p =>
+  (∀ (n : ℕ), 0 ≤ p n) ∧
+    HasSum p 1 ∧ ∀ (r : ℕ), 0 < r → ∃ q, (∀ (n : ℕ), 0 ≤ q n) ∧ HasSum q 1 ∧ PowerSeries.mk q ^ r = PowerSeries.mk p
+CyclicResets.HasProbabilityRoots.convolution {p : ℕ → ℝ} (h : CyclicResets.HasProbabilityRoots p) (r : ℕ) (hr : 0 < r) :
+  ∃ q, (∀ (n : ℕ), 0 ≤ q n) ∧ HasSum q 1 ∧ ∀ (n : ℕ), CyclicResets.convolutionPower q r n = p n
+Checking Compound
+'CyclicResets.exponential_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.exponential_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicResets.ar_compound_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_compound_poisson.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1)
+  (h : ∃ n, rawTail μ Z t n < 1) :
+  have p := rawTail μ Z t;
+  have j := jumpMass μ Z t;
+  have L := ∑' (i : ℕ), j i;
+  j 0 = 0 ∧
+    (∀ (n : ℕ), 0 ≤ j n) ∧
+      Summable j ∧
+        Summable p ∧
+          ∑' (i : ℕ), p i = Real.exp L ∧
+            ∀ (n : ℕ), HasSum (fun k => Real.exp (-L) * (convolutionPower j k n / ↑k.factorial)) (p n / ∑' (i : ℕ), p i)
+'CyclicResets.ar_compound_pgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_compound_pgf.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1) (h : ∃ n, rawTail μ Z t n < 1)
+  (z : ℂ) (hz : ‖z‖ ≤ 1) :
+  have p := rawTail μ Z t;
+  have j := jumpMass μ Z t;
+  (Summable fun n => ↑(j n) * (z ^ n - 1)) ∧
+    HasSum (fun n => ↑(p n / ∑' (i : ℕ), p i) * z ^ n) (Complex.exp (∑' (n : ℕ), ↑(j n) * (z ^ n - 1)))
+Checking Truncation
+CyclicResets.ar_truncation.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1)
+  (h : ∃ n, rawTail μ Z t n < 1) :
+  have p := rawTail μ Z t;
+  have S := ∑' (i : ℕ), p i;
+  have j := jumpMass μ Z t;
+  0 < S ∧
+    Summable p ∧
+      Summable j ∧
+        ∃ B,
+          0 < B ∧
+            ∃ r,
+              0 ≤ r ∧
+                r < 1 ∧
+                  ∀ (k : ℕ),
+                    (∀ (i : ℕ), p (i + k * B) ≤ r ^ k * p i) ∧
+                      ∑' (i : ℕ), p (i + k * B) / S ≤ r ^ k ∧
+                        ∑' (i : ℕ), j (i + k * B) ≤ S - ∑ i ∈ Finset.range (k * B), p i ∧
+                          S - ∑ i ∈ Finset.range (k * B), p i ≤ r ^ k * S
+'CyclicResets.ar_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Variation
+'CyclicResets.cp_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_variation.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1) (h : ∃ n, rawTail μ Z t n < 1)
+  (N : ℕ) :
+  have p := rawTail μ Z t;
+  have j := jumpMass μ Z t;
+  have u := fun i => if i < N then j i else 0;
+  have D := ∑' (i : ℕ), j (i + N);
+  have err := fun n => |p n / ∑' (i : ℕ), p i - cpMass u n|;
+  (∀ (n : ℕ), 0 ≤ cpMass u n) ∧
+    HasSum (cpMass u) 1 ∧ Summable err ∧ (∑' (n : ℕ), err n) / 2 ≤ 1 - Real.exp (-D) ∧ 1 - Real.exp (-D) ≤ D
+'CyclicResets.ar_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_variation_rate.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1)
+  (h : ∃ n, rawTail μ Z t n < 1) :
+  have p := rawTail μ Z t;
+  have S := ∑' (i : ℕ), p i;
+  have j := jumpMass μ Z t;
+  ∃ B,
+    0 < B ∧
+      ∃ r,
+        0 ≤ r ∧
+          r < 1 ∧
+            ∀ (k : ℕ),
+              have u := fun i => if i < k * B then j i else 0;
+              (∑' (n : ℕ), |p n / S - cpMass u n|) / 2 ≤ S - ∑ i ∈ Finset.range (k * B), p i ∧
+                S - ∑ i ∈ Finset.range (k * B), p i ≤ r ^ k * S
+'CyclicResets.ar_variation_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Prefix
+CyclicResets.ar_prefix_recursion.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1) (n : ℕ) :
+  have p := rawTail μ Z t;
+  have j := jumpMass μ Z t;
+  p (n + 1) * (↑n + 1) = ∑ i ∈ Finset.range (n + 1), j (i + 1) * (↑i + 1) * p (n - i)
+'CyclicResets.ar_prefix_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_prefix_certificate.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1) (h : ∃ n, rawTail μ Z t n < 1)
+  (N : ℕ) :
+  have p := rawTail μ Z t;
+  have S := ∑' (i : ℕ), p i;
+  have j := jumpMass μ Z t;
+  have u := fun i => if i < N then j i else 0;
+  have D := ∑' (i : ℕ), j (i + N);
+  (∀ n < N, cpMass u n = p n / Real.exp (∑ i ∈ Finset.range N, j i)) ∧
+    (∑' (n : ℕ), |p n / S - cpMass u n|) / 2 ≤ 1 - Real.exp (-D) ∧ 1 - Real.exp (-D) ≤ ∑' (i : ℕ), p (i + N) / S
+'CyclicResets.ar_prefix_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_normalized_rate.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {Z : ℕ → Ω → ℝ} {t : ℝ} (hZ : iIndepFun Z μ) (hm : ∀ (i : ℕ), Measurable (Z i))
+  (hd : ∀ (i : ℕ), Measure.map (Z i) μ = Measure.map (Z 0) μ) (ht : 0 < t) (ht' : t ≤ 1)
+  (h : ∃ n, rawTail μ Z t n < 1) :
+  have p := rawTail μ Z t;
+  have S := ∑' (i : ℕ), p i;
+  have j := jumpMass μ Z t;
+  ∃ B,
+    0 < B ∧
+      ∃ r,
+        0 ≤ r ∧
+          r < 1 ∧
+            ∀ (k : ℕ),
+              have u := fun i => if i < k * B then j i else 0;
+              (∑' (n : ℕ), |p n / S - cpMass u n|) / 2 ≤ r ^ k
+'CyclicResets.ar_normalized_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Certified
+CyclicResets.ar_certified_rate.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {X : ℕ → Ω → ℝ} {t : ℝ} (hX : iIndepFun X μ) (hm : ∀ (i : ℕ), Measurable (X i))
+  (hd : ∀ (i : ℕ), Measure.map (X i) μ = Measure.map (X 0) μ) (ht : 0 < t) (ht' : t ≤ 1) (B : ℕ) (A : Set (ℕ → ℝ))
+  (hA : MeasurableSet A) (dep : ∀ (x y : ℕ → ℝ), (∀ i < B, x i = y i) → (x ∈ A ↔ y ∈ A))
+  (fail : ∀ w ∈ A, ∀ (x : ℝ), 0 ≤ x → Reset (ar w t) B x) {d : ℝ} (hd0 : 0 < d)
+  (hdA : d ≤ μ.real {ω | (fun i => X i ω) ∈ A}) :
+  have p := rawTail μ X t;
+  have j := jumpMass μ X t;
+  Summable p ∧
+    0 < ∑' (i : ℕ), p i ∧
+      ∀ (k : ℕ),
+        have u := fun i => if i < k * B then j i else 0;
+        (∑' (n : ℕ), |p n / ∑' (i : ℕ), p i - cpMass u n|) / 2 ≤ (1 - d) ^ k
+'CyclicResets.ar_certified_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_alternating_rate.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {X : ℕ → Ω → ℝ} {t : ℝ} (hX : iIndepFun X μ) (hm : ∀ (i : ℕ), Measurable (X i))
+  (hd : ∀ (i : ℕ), Measure.map (X i) μ = Measure.map (X 0) μ) (ht : 0 < t) (ht' : t ≤ 1) {L H d : ℝ} {m : ℕ}
+  (hcut : L < ↑m * (t * H - L)) (hd0 : 0 < d)
+  (hdA : d ≤ μ.real {ω | X 0 ω ≤ L} * (μ.real {ω | H ≤ X 0 ω} * μ.real {ω | X 0 ω ≤ L}) ^ m) :
+  have p := rawTail μ X t;
+  have j := jumpMass μ X t;
+  Summable p ∧
+    0 < ∑' (i : ℕ), p i ∧
+      ∀ (k : ℕ),
+        have u := fun i => if i < k * (1 + 2 * m) then j i else 0;
+        (∑' (n : ℕ), |p n / ∑' (i : ℕ), p i - cpMass u n|) / 2 ≤ (1 - d) ^ k
+'CyclicResets.ar_alternating_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_negative_rate.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {X : ℕ → Ω → ℝ} {t : ℝ} (hX : iIndepFun X μ) (hm : ∀ (i : ℕ), Measurable (X i))
+  (hd : ∀ (i : ℕ), Measure.map (X i) μ = Measure.map (X 0) μ) (ht : 0 < t) (ht' : t ≤ 1) {d : ℝ} (hd0 : 0 < d)
+  (hdA : d ≤ μ.real {ω | X 0 ω < 0}) :
+  have p := rawTail μ X t;
+  have j := jumpMass μ X t;
+  Summable p ∧
+    0 < ∑' (i : ℕ), p i ∧
+      ∀ (k : ℕ),
+        have u := fun i => if i < k then j i else 0;
+        (∑' (n : ℕ), |p n / ∑' (i : ℕ), p i - cpMass u n|) / 2 ≤ (1 - d) ^ k
+'CyclicResets.ar_negative_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Endpoints
+'CyclicResets.fromStart_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_endpoint_partition (w : ℕ → ℝ) {t : ℝ} (ht : 0 < t) {n b : ℕ} (hb : b < 2) (hn : b ≤ n) :
+  (∃ x, feasibleStart w t n x) ↔ ∃! k, k ≤ n ∧ k % 2 = b ∧ firstContact w t n k
+'CyclicResets.ar_endpoint_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_contact_split (w : ℕ → ℝ) {t : ℝ} (ht : 0 < t) {k n : ℕ} (hk : k ≤ n) :
+  firstContact w t n k ↔ splitAtZero w t n k
+'CyclicResets.ar_contact_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicResets.ar_free_split (w : ℕ → ℝ) {t : ℝ} (ht : 0 < t) {n b : ℕ} (hb : b < 2) (hn : b ≤ n) :
+  (∃ x, feasibleStart w t n x) ↔ ∃! k, k ≤ n ∧ k % 2 = b ∧ splitAtZero w t n k
+'CyclicResets.ar_free_split' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,7 +2,7 @@
 
 ## Lean 4
 
-**Current scope.** See [explicit forcing probabilities](#explicit-forcing-probabilities--18-december-2026), [prefix and normalized rate](#prefix-and-normalized-rate--17-december-2026), [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
+**Current scope.** See [feasible starts](#feasible-starts--19-december-2026), [explicit forcing probabilities](#explicit-forcing-probabilities--18-december-2026), [prefix and normalized rate](#prefix-and-normalized-rate--17-december-2026), [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
 
 **Original four supporting checks.** [Successful GitHub Actions job](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49045964225/job/150863337224) at [1df7a41](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/1df7a41c5c7a8fb242786e04acffd4be29abbbb3). [Log excerpt](lean-excerpt.txt). The experimental workflow is isolated on research/003-lean-check. No workflow is needed to replay on a Linux x86-64 machine with curl, git, tar and zstd.
 
@@ -133,11 +133,22 @@ $
 
 For example, for equally likely letters $0,1$ at $t=1$, use $L=0,H=1,m=1,d=1/8$. The omitted jumps start at $3k$ and total variation is at most $(7/8)^k$. This substitution illustrates the general theorem. The five Lean declarations do not select optimal thresholds or compute probabilities from distribution data. They concern the contracting range only.
 
+### Feasible starts · 19 December 2026
+
+**FORMALIZED** word-level part of [the rate argument](../../research/003-probability/rate.md) at the revision containing [Endpoints.lean](Endpoints.lean) and [the fourteen-module transcript](endpoints-replay.txt). Endpoints imports Divisibility, hence Forcing, Persistence, Normalization, ResetEvents, ResetSum, Renewal, CyclicResets and Mathlib. The parameter here is any $t>0$. No distribution assumptions enter.
+
+- **fromStart_step** checks the free-start affine formula against the recurrence (letter index zero updates state zero to state one). **ar_endpoint_partition** identifies a unique earliest zero label of the prescribed parity for a feasible word. The initial state is included in the inequalities. The hypothesis $b<2,\ b\le n$ permits only parity zero for an empty word.
+- **ar_contact_split** characterizes each label $k\le n$ by the weak suffix of length $n-k$ and reversed reciprocal prefix of length $k$, both from zero, with strictness only at positive even reverse distances. **ar_free_split** combines the statements. Uniqueness concerns the label within one parity. Both parities can use the same feasible start.
+- **AI-REVIEWED** only for the subsequent probability identities, comparison of generating series, limit theorem and uniform counterexample. These statements have no Lean declaration in this replay.
+
+Local Linux replay used the pinned Lean release and mathlib revision above. Setup used source archives with PAX revision checks for mathlib and its eight manifest dependencies, Lake path overrides, ProofWidgets v0.0.74 and mathlib cache download and unpack functions. The original thirteen modules were compiled in order in a fresh project object directory. Their path-normalized output matched [the previous log](certified-replay.txt) byte for byte. The same loop then checked Endpoints against those objects. All 69 named axiom reports gave exactly propext, Classical.choice and Quot.sound. The line 28 style warning persists. No uncompiled Lean source remains in this directory.
+
 ## Finite checks
 
 **Finite evidence** with Python 3.12.16 and the standard library, run from the project root without optimization. These checks do not replace the proofs.
 
 ~~~sh
+python3 experiments/003-probability/check_endpoints.py | diff -u verification/003-probability/endpoints.txt -
 python3 experiments/003-probability/check_transport.py | diff -u verification/003-probability/transport.txt -
 python3 experiments/003-probability/check_oscillation.py | diff -u verification/003-probability/oscillation.txt -
 python3 experiments/003-probability/check_realization.py | diff -u verification/003-probability/realization.txt -
@@ -157,3 +168,6 @@ python3 experiments/003-probability/check_germs.py
 - [C](../../experiments/003-probability/check_rademacher.py) verifies the new threshold table and six-coordinate inequalities with rational arithmetic conditional on the cited probability comparisons. It prints a pass message once all assertions succeed.
 - [Thresholds](../../experiments/003-probability/check_atomic_threshold.py) uses scaled integer survival masses and exact rational bisection. The [witnesses](atomic-threshold.txt) on $0,1,3$ at $t=2$ have their first negative coefficient at each even degree 4 through 32. For all nonnegative integer weights totaling eight on $-1,0,1,2,3,4$ at $t=3/2,2,5/2$, the second-order identity agrees in 3,861 cases (3,274 negative, 108 zero, 479 positive).
 - [Germs](../../experiments/003-probability/check_germs.py) uses the uniform alphabet $-1,0,1,2$ and $t=1/2,1,3/2,2$. Each parameter prints 5,460 words passed for lengths 1 through 6. The open-domain trace, closed solutions, alternating cuts, renewal and logarithmic recurrences are compared in exact arithmetic. The first test implementation omitted the positive singleton term in its expanding reference value and failed on $(0,0)$ at $t=3/2$. The reference now computes both parity zeros from the closed solution independently of the open trace. See [derivations](../../research/003-probability/expanding.md).
+
+
+[Endpoint test](../../experiments/003-probability/check_endpoints.py) · [output](endpoints.txt). For each $t=1/2,1,2$ enumerate every length 0 through 7 over $(-1,0,1,2)$ with weights $(1,2,3,1)/7$. Compare both earliest endpoint labels against all reversed-prefix cuts, including singleton intervals. Check the two parity products, the quotient after clearing its denominator, both block inequalities and, for $t\le1$, the odd-degree comparison. Entry $n$ in each printed array is the numerator over $7^n$. Counts of words and singletons are unweighted.

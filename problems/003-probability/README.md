@@ -1,12 +1,13 @@
 # 003 · Probability research
 
-**AI-REVIEWED candidates.** This archive makes no claim to priority, peer review or a resolution accepted by the mathematical community. See the [current evidence](STATE.md), [replay and limits](../../verification/003-probability/README.md) and [handoff](HANDOFF.md).
+**AI-REVIEWED candidates.** This archive makes no claim to priority, peer review or a resolution accepted by the mathematical community. See the [seven-round review](REVIEW.md), [current evidence](STATE.md), [replay and limits](../../verification/003-probability/README.md) and [handoff](HANDOFF.md).
 
 ## A. Persistence tails
 
 [Donnart and Simon](https://arxiv.org/abs/2604.05670v1) ask whether the normalized survival sequence of an autoregressive chain with coefficient in $[-1,0)$ is infinitely divisible. The proposed argument writes the jump intensities as probabilities of solving a finite cyclic recurrence divided by its length. It allows ties. The random variable is the **normalized tail law**, not the time of first failure.
 
 - **FORMALIZED** for the logarithmic derivative, normalization and infinite divisibility via probability convolution roots. [Exact statements and limits](../../verification/003-probability/README.md). The [14 December extension](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) checks compound Poisson masses and the complex PGF on the closed unit disc.
+- [Persistence rate, feasible starts and a counterexample to the zero-start infimum](../../research/003-probability/rate.md)
 - [Ruelle’s Theorem A as an antecedent, boundary terms and a three-point threshold](../../research/003-probability/expanding.md)
 - [Short argument and alternative counting formula](../../proofs/003-probability/cycles.md)
 - [Three-page LaTeX source with references](../../proofs/003-probability/Cyclic_resets.tex)

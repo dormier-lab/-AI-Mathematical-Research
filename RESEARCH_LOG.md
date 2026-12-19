@@ -228,3 +228,7 @@
 ## 2026-12-18
 
 - **003 A, round 6.** [Sharp cycle bounds and the zero-atom threshold for expanding drift with a log-concave positive density](research/003-probability/transport.md) **AI-REVIEWED**. [Exact finite checks](verification/003-probability/transport.txt). [Explicit total variation bound from forcing probabilities](verification/003-probability/Certified.lean) **FORMALIZED** for $0<t\le1$. [Local replay](verification/003-probability/certified-replay.txt) covers thirteen modules and 65 axiom reports. Priority and human review remain open.
+
+## 2026-12-19
+
+- **003 A, round 7.** [Persistence rate for arbitrary iid innovations and a counterexample to the zero-start infimum](research/003-probability/rate.md) **AI-REVIEWED** for $0<t\le1$. [Endpoint partition and reversal](verification/003-probability/Endpoints.lean) **FORMALIZED** for $t>0$. [Local replay](verification/003-probability/endpoints-replay.txt) covers fourteen modules and 69 named axiom reports. [Seven-round review](problems/003-probability/REVIEW.md) records source comparisons, unresolved questions and evidence limits. Priority and human review remain open.
