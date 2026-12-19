@@ -9,7 +9,7 @@ proof and did not author the corner or quota modules.
 ## Verdict and scope
 
 No gap found. The Lean proof is a local replacement for the global
-description by chains of squares in the [odd-grid candidate](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/7773d1453035d5825304bb7219b18386708f3eb5/proofs/001-subquorum-grids/odd-odd-component-port-proof.md).
+description by chains of squares in the [odd-grid candidate](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/7773d1453035d5825304bb7219b18386708f3eb5/proofs/001-subquorum-grids/odd-odd-component-port-proof.md).
 It does not assume that a two-by-three occupied patch is maximal, that it
 is far from the boundary, or that different patches are disjoint.
 The sign is fixed throughout one payment calculation. The second sign

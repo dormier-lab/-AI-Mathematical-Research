@@ -85,7 +85,7 @@ $2/23$. In particular
 \]
 The lower bound used here is the periodic form of the density result
 of [Talia, item 8](https://projectdiderot.com/papers/a8559922-da64-455a-a817-3430172cea89);
-see also the project's [component proof, §§1–5](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/exact-density-independent-rederivation.md).
+see also the project's [component proof, §§1–5](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/exact-density-independent-rederivation.md).
 It also follows from the limiting square lower bound alone: restrict
 a periodic cover to large squares and add the outermost three layers,
 paying only $O(n)$.
@@ -102,7 +102,7 @@ inclusion of feasible families. This finishes Part I.
 ## Part II: rigidity uses periodic equality classification
 
 Suppose equality holds in (1). Then $C_{\rm per}$ has density $2/23$.
-By the project's [periodic equality classification](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/periodic-equality.md),
+By the project's [periodic equality classification](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/periodic-equality.md),
 every doubly periodic minimizer is a translate and signed coordinate
 permutation of the same bar construction. In particular **it has
 coordinate periods 46**, irrespective of which translate and orientation

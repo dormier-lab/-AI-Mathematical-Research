@@ -6,8 +6,8 @@ The local verification records are separate from the official platform check.
 
 ## Refinements over the candidate
 
-The modeling and tiling follow the project's [even-by-even argument](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/main/proofs/001-subquorum-grids/even-even-signal-routing.md)
-and [one-even extension](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/main/proofs/001-subquorum-grids/one-even-dimension.md),
+The modeling and tiling follow the project's [even-by-even argument](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/main/proofs/001-subquorum-grids/even-even-signal-routing.md)
+and [one-even extension](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/main/proofs/001-subquorum-grids/one-even-dimension.md),
 including the references there to Ma–Sahbi–Zhang and Zhang–Ma.
 The following modifications are used in the Lean treatment.
 

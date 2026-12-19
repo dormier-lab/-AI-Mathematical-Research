@@ -1,5 +1,5 @@
 {
-  "fork": "huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture",
+  "fork": "dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture",
   "branch": "feat/lean-proof",
   "head_sha": "aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8",
   "expected_base_sha": "a3a50c998c2228e5d111b0f025d580d6375966de",
@@ -7,7 +7,7 @@
   "run_attempt": 1,
   "event": "push",
   "workflow_id": 451054164,
-  "workflow_url": "https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423",
+  "workflow_url": "https://github.com/dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423",
   "state_at_trigger": "queued",
   "intended_job": "Fork proof precheck",
   "official_result": "success",
@@ -16,7 +16,7 @@
   "proof_pr_submitted": false,
   "checked_base_sha": "a3a50c998c2228e5d111b0f025d580d6375966de",
   "job_id": 150616469088,
-  "job_url": "https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088",
+  "job_url": "https://github.com/dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088",
   "step": {
     "name": "Verified against a3a50c998c2228e5d111b0f025d580d6375966de without trureturing",
     "status": "completed",
