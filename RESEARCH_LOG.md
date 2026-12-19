@@ -80,11 +80,11 @@
 
 - **001:** The full frozen Lean proof passed independent Lean export replay and strict three-axiom NanoDa verification locally; 8,659 declarations checked. Archived exact source/log digests, process measurements and independent proof-body paths. A public verification fork is prepared; enabling its GitHub Actions is awaiting separate authorization. Claim #2 remains open; no PR, trusted receipt or license grant.
 
-- **001:** With the owner's separate authorization, enabled Actions on the new public fork and queued the official [fork precheck](https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423) for the exact audited proof-only head `aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8`. Compared all 55 blob hashes before creating the branch. This is a queued fork run, not a proof PR or receipt; Issue #2 remains open.
+- **001:** With the owner's separate authorization, enabled Actions on the new public fork and queued the official [fork precheck](https://github.com/dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423) for the exact audited proof-only head `aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8`. Compared all 55 blob hashes before creating the branch. This is a queued fork run, not a proof PR or receipt; Issue #2 remains open.
 
 - **001:** Archived a [local Lean supplement](verification/001-subquorum-grids/lean-quota-supplement/README.md) for formulas (4) and (5) and the quota of each maximal ladder. A fresh replay checked 38 project modules and audited 16 statements against the three standard axioms only. This is supplementary evidence and does not change the frozen submission source or include a platform verdict.
 
-- **001:** Official [Fork proof precheck](https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088) passed for `aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8` against the pinned upstream base. Mathesis reported `accepted` in 154.003 seconds with both kernel checks and no OOM kills at the 5 GiB cap. Archived the result and completed the verification section of the PR draft. No trusted upstream receipt, proof PR, or license grant; Issue #2 remains open.
+- **001:** Official [Fork proof precheck](https://github.com/dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088) passed for `aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8` against the pinned upstream base. Mathesis reported `accepted` in 154.003 seconds with both kernel checks and no OOM kills at the 5 GiB cap. Archived the result and completed the verification section of the PR draft. No trusted upstream receipt, proof PR, or license grant; Issue #2 remains open.
 
 - **001:** Recorded the project lead's operator attestation that Claude Opus 5.5 conducted the independent mathematical review and computation checks. It is not a runtime-verified identity. The frozen proof-only head and its precheck were not changed.
 
@@ -205,13 +205,13 @@
 
 - **003 A, round 1.** [Manning overlap, extreme labels and mixed-law corollary](research/003-probability/circular_codes.md). [Six additional supporting Lean checks](verification/003-probability/README.md) at 27822c2788064fdaf5b7d7c22b5575fe52657b8a. The product-measure argument remains outside Lean. Priority open.
 
-- **003 A, 13 December 2026.** [Lean replay](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) at 8d1b486aa1259fb53256c1f25df2e7ec793069e9. Derived the periodic coefficient, block bound and normalized convolution roots from the iid hypotheses. [Statement, dependencies and limits](verification/003-probability/README.md). The full compound Poisson representation and priority remain open.
+- **003 A, 13 December 2026.** [Lean replay](https://github.com/dormier-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) at 8d1b486aa1259fb53256c1f25df2e7ec793069e9. Derived the periodic coefficient, block bound and normalized convolution roots from the iid hypotheses. [Statement, dependencies and limits](verification/003-probability/README.md). The full compound Poisson representation and priority remain open.
 
 - **000 · Long-term research.** Registered [arithmetic tensor geometry](problems/000-arithmetic-tensor-geometry/README.md). Pinned the OpenAI manuscript and separated the shared-label stability estimate from the exact code formula. The extension question is open in this public archive.
 
 ## 2026-12-14
 
-- **003 A, round 2.** [Compound Poisson masses and closed-disc PGF](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) **FORMALIZED**. [Local replay](verification/003-probability/compound-replay.txt) covers nine modules and 53 named axiom lists. [Ruelle specialization, tie corrections and an expanding three-point threshold](research/003-probability/expanding.md) narrow the attribution and rule out any universal initial sign test. Human review and priority remain open.
+- **003 A, round 2.** [Compound Poisson masses and closed-disc PGF](https://github.com/dormier-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) **FORMALIZED**. [Local replay](verification/003-probability/compound-replay.txt) covers nine modules and 53 named axiom lists. [Ruelle specialization, tie corrections and an expanding three-point threshold](research/003-probability/expanding.md) narrow the attribution and rule out any universal initial sign test. Human review and priority remain open.
 
 ## 2026-12-15
 

@@ -12,7 +12,7 @@ Use the group-defect set $X$ of the side reduction. A point of a clean
 square is in exactly one group footprint, which is a straight-bar
 footprint, not a singleton footprint. Assume that the closed
 $\ell^\infty$ square of radius 128 about the origin is in the domain
-and clean. We use the [bar-footprint rigidity proof, steps 1–4](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/bar-footprint-rigidity.md)
+and clean. We use the [bar-footprint rigidity proof, steps 1–4](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/bar-footprint-rigidity.md)
 only through its bounded local forcing rule.
 
 **Local scope of the rule.** A vertical bar with lower endpoint $b$

@@ -6,7 +6,7 @@ submission candidate and do not modify that candidate. There is no claim of
 an official platform receipt or a human-checked proof here.
 
 This supplants the long-string and ladder case analysis in §4 of the
-[project's odd-by-odd candidate](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/main/proofs/001-subquorum-grids/odd-odd-component-port-proof.md)
+[project's odd-by-odd candidate](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/main/proofs/001-subquorum-grids/odd-odd-component-port-proof.md)
 with a local calculation. The equation numbers and the normalization follow
 that text. The supplementary modules were written during the AI-assisted
 formalization; the collision step is shared with the main proof. The

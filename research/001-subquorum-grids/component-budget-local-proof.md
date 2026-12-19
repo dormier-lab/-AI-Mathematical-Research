@@ -1,6 +1,6 @@
 # Local proof of the component inequalities for the rectangular grid
 
-**Status: UNVERIFIED.** This is a proposed replacement for the component analysis in Sections 2–4 of the [odd-grid candidate](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/7773d1453035d5825304bb7219b18386708f3eb5/proofs/001-subquorum-grids/odd-odd-component-port-proof.md). It has not been independently reviewed or compiled as a Lean proof. The conditional reduction in §6 below does not verify its missing premise. No resolution or priority claim is made.
+**Status: UNVERIFIED.** This is a proposed replacement for the component analysis in Sections 2–4 of the [odd-grid candidate](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/7773d1453035d5825304bb7219b18386708f3eb5/proofs/001-subquorum-grids/odd-odd-component-port-proof.md). It has not been independently reviewed or compiled as a Lean proof. The conditional reduction in §6 below does not verify its missing premise. No resolution or priority claim is made.
 
 ## 1. Statement
 

@@ -151,7 +151,7 @@ widths, or a proof concerning the unrestricted limiting density.
 
 Repository snapshot **eed788c9df322b4082abc538c33d4be4911768db**, under
 **experiments/002-exact-distance-domination/boundary/** in
-**huyueyang095-lab/-AI-Mathematical-Research**, 2026-12-12. The two
+**dormier-lab/-AI-Mathematical-Research**, 2026-12-12. The two
 older outputs were reproduced exactly by independent AI review,
 not by human or formal verification.
 

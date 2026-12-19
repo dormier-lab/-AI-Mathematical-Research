@@ -9,7 +9,7 @@ Let $G=P_m\square P_n$. A sub-quorum coloring colors a subset; at each colored v
 ## Verified evidence
 
 - [Exact Lean package](../../proofs/001-subquorum-grids/lean-submission/README.md): `wishpool_solution : wishpool_target_prop`. Freeze 55 proof-only files at `aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8` against upstream `a3a50c998c2228e5d111b0f025d580d6375966de`. Local Lean 4.35.0, independent leanchecker, and strict NanoDa (8,659 declarations); only `propext`, `Classical.choice`, `Quot.sound`.
-- [Official fork precheck job](https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088): accepted for that exact head. It is not a trusted upstream submission verdict or receipt.
+- [Official fork precheck job](https://github.com/dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088): accepted for that exact head. It is not a trusted upstream submission verdict or receipt.
 - [Analytic candidate](../../proofs/001-subquorum-grids/full-candidate.md), [Claude review](../../verification/001-subquorum-grids/claude-independent-review.md), and [proof changes for Lean](../../proofs/001-subquorum-grids/lean-submission/PROOF-CHANGES.md). Ancillary quota supplement and finite-strip certificates through width 18 are not dependencies of the frozen target proof.
 - [Contribution and work-event ledger](../../proofs/001-subquorum-grids/lean-submission/verification/ai-contribution-ledger.md). Missing individual Chrono records and the coordinator's underlying model remain unverified, not inferred.
 

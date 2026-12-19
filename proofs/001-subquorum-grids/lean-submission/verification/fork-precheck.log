@@ -1,4 +1,4 @@
-# Selected lines from the public GitHub job https://github.com/huyueyang095-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088 (ANSI colors removed).
+# Selected lines from the public GitHub job https://github.com/dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/actions/runs/48969386423/job/150616469088 (ANSI colors removed).
 2026-12-12T11:38:52.1559588Z   BASE_SHA: a3a50c998c2228e5d111b0f025d580d6375966de
 2026-12-12T11:40:30.8536660Z docker run --rm --network=none --read-only --cap-drop=ALL \
 2026-12-12T11:40:30.8537507Z   --security-opt=no-new-privileges --security-opt=systempaths=unconfined --security-opt=seccomp=unconfined --security-opt "apparmor=$MATHESIS_APPARMOR_PROFILE" --pids-limit=128 --memory=5g --cpus=2 \

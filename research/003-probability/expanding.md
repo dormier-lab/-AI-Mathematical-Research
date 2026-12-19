@@ -1,6 +1,6 @@
 # 003 A · The endpoint convention and an expanding three-point family
 
-14 December 2026 · Round 2, revised 16 December 2026 · Baseline [326fbe6](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/326fbe6ef60405af7f6fd492938be698b7540269). **AI-REVIEWED** arguments below, with scope in the [work record](PROVENANCE.md). **OPEN** human review and priority. The Lean proof follows the [strict-reset route](../../verification/003-probability/README.md) for $0<t\le1$. It does not formalize the reductions or expanding examples below.
+14 December 2026 · Round 2, revised 16 December 2026 · Baseline [326fbe6](https://github.com/dormier-lab/-AI-Mathematical-Research/commit/326fbe6ef60405af7f6fd492938be698b7540269). **AI-REVIEWED** arguments below, with scope in the [work record](PROVENANCE.md). **OPEN** human review and priority. The Lean proof follows the [strict-reset route](../../verification/003-probability/README.md) for $0<t\le1$. It does not formalize the reductions or expanding examples below.
 
 ## Question and revised attribution
 

@@ -4,7 +4,7 @@
 
 **Current scope.** See [feasible starts](#feasible-starts--19-december-2026), [explicit forcing probabilities](#explicit-forcing-probabilities--18-december-2026), [prefix and normalized rate](#prefix-and-normalized-rate--17-december-2026), [total variation](#total-variation--16-december-2026), [compound Poisson masses and PGF](#compound-poisson-masses-and-pgf) and [convolution roots](#probability-and-convolution-roots).
 
-**Original four supporting checks.** [Successful GitHub Actions job](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49045964225/job/150863337224) at [1df7a41](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/1df7a41c5c7a8fb242786e04acffd4be29abbbb3). [Log excerpt](lean-excerpt.txt). The experimental workflow is isolated on research/003-lean-check. No workflow is needed to replay on a Linux x86-64 machine with curl, git, tar and zstd.
+**Original four supporting checks.** [Successful GitHub Actions job](https://github.com/dormier-lab/-AI-Mathematical-Research/actions/runs/49045964225/job/150863337224) at [1df7a41](https://github.com/dormier-lab/-AI-Mathematical-Research/commit/1df7a41c5c7a8fb242786e04acffd4be29abbbb3). [Log excerpt](lean-excerpt.txt). The experimental workflow is isolated on research/003-lean-check. No workflow is needed to replay on a Linux x86-64 machine with curl, git, tar and zstd.
 
 ~~~sh
 bash verification/003-probability/replay.sh
@@ -21,7 +21,7 @@ Lean 4.24.0, mathlib4 revision f897ebcf72cd16f89ab4577d0c826cd14afaafc7 and its 
 
 ### Round 1 · 13 December 2026
 
-[Successful job](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49086115057/job/150991816856) at [27822c2](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/27822c2788064fdaf5b7d7c22b5575fe52657b8a). Same replay command, toolchain and dependencies. All ten printed axiom lists contain only propext, Classical.choice and Quot.sound. See the [excerpt](lean-excerpt.txt). The earlier tactic-style warning remains.
+[Successful job](https://github.com/dormier-lab/-AI-Mathematical-Research/actions/runs/49086115057/job/150991816856) at [27822c2](https://github.com/dormier-lab/-AI-Mathematical-Research/commit/27822c2788064fdaf5b7d7c22b5575fe52657b8a). Same replay command, toolchain and dependencies. All ten printed axiom lists contain only propext, Classical.choice and Quot.sound. See the [excerpt](lean-excerpt.txt). The earlier tactic-style warning remains.
 
 | Additional declaration | Scope |
 |---|---|
@@ -34,7 +34,7 @@ Lean 4.24.0, mathlib4 revision f897ebcf72cd16f89ab4577d0c826cd14afaafc7 and its 
 
 ### Probability and convolution roots
 
-**FORMALIZED** for the statements below, 13 December 2026. [Fixed source revision](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/8d1b486aa1259fb53256c1f25df2e7ec793069e9) · [Clean replay](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) · [Output excerpt](lean-excerpt.txt). The unchanged supporting files and five additional Lean modules run in dependency order. At that revision the script checks 49 named axiom lists, including 39 additional checks. Each reports only `propext`, `Classical.choice` and `Quot.sound`. The old style warning in CyclicResets.lean is non-fatal.
+**FORMALIZED** for the statements below, 13 December 2026. [Fixed source revision](https://github.com/dormier-lab/-AI-Mathematical-Research/commit/8d1b486aa1259fb53256c1f25df2e7ec793069e9) · [Clean replay](https://github.com/dormier-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) · [Output excerpt](lean-excerpt.txt). The unchanged supporting files and five additional Lean modules run in dependency order. At that revision the script checks 49 named axiom lists, including 39 additional checks. Each reports only `propext`, `Classical.choice` and `Quot.sound`. The old style warning in CyclicResets.lean is non-fatal.
 
 #### Statement audit
 
@@ -64,7 +64,7 @@ Lean and mathlib are pinned above. CyclicResets, Normalization and Renewal impor
 
 ### Compound Poisson masses and PGF
 
-**FORMALIZED** · 14 December 2026 · [Exact source](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) · [Local replay output](compound-replay.txt) · [Compound.lean](Compound.lean). The only new import is Divisibility, with its dependencies above. The same pinned Lean binary (SHA-256 checked), mathlib commit and cache were used. Ran the module loop from replay.sh with a fresh object directory for all nine project modules. The log removes the local checkout prefix. All 53 requested axiom lists contain exactly propext, Classical.choice and Quot.sound. The style warning at CyclicResets.lean:28 persists. This run used the local toolchain, with no new CI result claimed.
+**FORMALIZED** · 14 December 2026 · [Exact source](https://github.com/dormier-lab/-AI-Mathematical-Research/commit/c0a0697623a6d98aebac00b43d998cedcde241c6) · [Local replay output](compound-replay.txt) · [Compound.lean](Compound.lean). The only new import is Divisibility, with its dependencies above. The same pinned Lean binary (SHA-256 checked), mathlib commit and cache were used. Ran the module loop from replay.sh with a fresh object directory for all nine project modules. The log removes the local checkout prefix. All 53 requested axiom lists contain exactly propext, Classical.choice and Quot.sound. The style warning at CyclicResets.lean:28 persists. This run used the local toolchain, with no new CI result claimed.
 
 Under the iid hypotheses above, $0<t\le1$ and some $p_n<1$, put $j_0=0$, $j_n=\Pr(E_n)/n$ for $n>0$, $L=\sum j_n$, $q_n=p_n/\sum p_i$. The quantifier in Safe counts a feasible word once even when the path is nonunique.
 

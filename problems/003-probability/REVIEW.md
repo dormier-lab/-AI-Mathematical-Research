@@ -16,7 +16,7 @@ The [latest replay](../../verification/003-probability/endpoints-replay.txt) che
 
 | Date | Derivation or review | Lean evidence |
 |---|---|---|
-| 13 Dec | [Strict resets and the counting antecedent](../../research/003-probability/circular_codes.md) | [Periodic coefficient, summability and normalized roots](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) |
+| 13 Dec | [Strict resets and the counting antecedent](../../research/003-probability/circular_codes.md) | [Periodic coefficient, summability and normalized roots](https://github.com/dormier-lab/-AI-Mathematical-Research/actions/runs/49109539048/job/151065889864) |
 | 14 Dec | [Ruelle reduction, atomic bridges and arbitrarily late first sign failure on three points](../../research/003-probability/expanding.md) | [Compound Poisson masses and closed-disc PGF](../../verification/003-probability/compound-replay.txt) |
 | 15 Dec | [Mixture test and one isolated forbidden even jump](../../research/003-probability/spectrum.md) | [Truncation](../../verification/003-probability/truncation-replay.txt) |
 | 16 Dec | [Inverse spectrum and sign patterns](../../research/003-probability/realization.md) | [Total variation](../../verification/003-probability/variation-replay.txt) |

@@ -6,7 +6,7 @@
 
 **目标是产生经得起独立检查的数学成果，并积累关于 AI 如何参与研究的可靠经验。** 一个陌生的研究者应当能够看清我们提出了什么、前人做到了哪里、证据支持到哪一步，以及谁做了什么。
 
-**本纲要的负责人为 GitHub 账号 `@huyueyang095-lab` 的持有人。中英文如有歧义，以中文版为准。**
+**本纲要的负责人为 GitHub 账号 `@dormier-lab` 的持有人。中英文如有歧义，以中文版为准。**
 
 研究代理在授权范围内自主探索。负责人在尊重贡献者意愿和平台规则的前提下决定资源投入、署名和对外发布。本纲要用于选题、阶段复盘和发布决策。日常记录与证据等级沿用[研究规范](RESEARCH_PROTOCOL.md)，无需另填一套表格。
 
@@ -30,7 +30,7 @@
 
 ### 4. 公开发布
 
-**公开仓库中的提交已经向公众披露。** 新课题开始时先确定公开范围。002 及后续项目的内部稿件、源码和保密审稿材料归档到负责人指定的独立私有仓库 `huyueyang095-lab/AI-Mathematical-Research-Private`。每次推送前核实目标仓库及其私有状态。无法确认时，保留在原有私有位置，禁止推送到公开仓库的任何分支或 PR。已授权的日常归档按项目约定执行。
+**公开仓库中的提交已经向公众披露。** 新课题开始时先确定公开范围。002 及后续项目的内部稿件、源码和保密审稿材料归档到负责人指定的独立私有仓库 `dormier-lab/AI-Mathematical-Research-Private`。每次推送前核实目标仓库及其私有状态。无法确认时，保留在原有私有位置，禁止推送到公开仓库的任何分支或 PR。已授权的日常归档按项目约定执行。
 
 正式发布前，由负责人核对以下四个问题。
 
@@ -49,7 +49,7 @@
 
 **Our aim is to produce mathematics that others can check and reliable evidence about how AI contributes to research.** A new reader should be able to identify the claim, its relation to prior work, the scope of the evidence and the origin of each contribution.
 
-**The maintainer is the person who owns the GitHub account `@huyueyang095-lab`. If the two versions differ, the Chinese text governs.**
+**The maintainer is the person who owns the GitHub account `@dormier-lab`. If the two versions differ, the Chinese text governs.**
 
 Agents explore within delegated authority. The maintainer decides resource allocation, attribution and release, subject to contributor consent and venue rules. Use this charter when choosing problems, reviewing progress or deciding whether to publish. The [research protocol](RESEARCH_PROTOCOL.md) covers routine records and evidence labels. Use existing records for these decisions.
 
@@ -73,7 +73,7 @@ Agents explore within delegated authority. The maintainer decides resource alloc
 
 ### 4. Public release
 
-**A commit to a public repository already discloses its contents.** Define the public scope at the start of each project. Archive internal manuscripts, their sources and confidential reviews for project 002 and subsequent projects in the maintainer’s designated private repository `huyueyang095-lab/AI-Mathematical-Research-Private`. Verify the destination and its private visibility before each push. If either is uncertain, keep the materials in their existing private location. Never send these materials to any branch or pull request of a public repository. Follow existing project authorizations for routine archiving.
+**A commit to a public repository already discloses its contents.** Define the public scope at the start of each project. Archive internal manuscripts, their sources and confidential reviews for project 002 and subsequent projects in the maintainer’s designated private repository `dormier-lab/AI-Mathematical-Research-Private`. Verify the destination and its private visibility before each push. If either is uncertain, keep the materials in their existing private location. Never send these materials to any branch or pull request of a public repository. Follow existing project authorizations for routine archiving.
 
 Before a formal release, the maintainer reviews four questions.
 

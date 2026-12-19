@@ -5,7 +5,7 @@ review is neither human verification nor a formal proof. The result is
 unconditional for rectangles with both dimensions at least 24; it does
 not establish a limiting coefficient of 20.
 
-On 2026-12-12 I checked the versions at [the original archived snapshot](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/tree/d2c4d310c1ad3edc424383480a307602924d5134/experiments/002-exact-distance-domination/boundary) (SHA-256):
+On 2026-12-12 I checked the versions at [the original archived snapshot](https://github.com/dormier-lab/-AI-Mathematical-Research/tree/d2c4d310c1ad3edc424383480a307602924d5134/experiments/002-exact-distance-domination/boundary) (SHA-256):
 
 * **boundary_reserve.md**: 3f9af0b21ff3154fe0bc7328930e3d45964e9225bee51c14538c3232aa3a8fcd
 * **boundary_reserve.py**: b57d9f2c5d3d763fcdf0e02ad964ecc558073549e141c090fefd48286c99be32

@@ -78,7 +78,7 @@ different groups separately. Since group areas are 46 and 13,
 \[
  W=46\frac{|D|-L}{4}+13L-n^2,\qquad 2W=E(D)+3L.
 \]
-By [finite bar stability](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/finite-bar-stability.md),
+By [finite bar stability](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/finite-bar-stability.md),
 $L\le3E(D)$, hence $W\le5E(D)$. Mark as defects the sites in $Q_n$
 in a singleton footprint or in at least two group footprints.
 Their set $X$ has size at most $13L+W\le44E(D)$. In particular
@@ -98,7 +98,7 @@ exactly one such group's footprint. These are local assertions: the
 four-site component and the absence of further adjacent members are
 decided in a bounded neighborhood, and all covering centers of any
 target lie within three. Thus the limit is a full-plane tiling by bar
-footprints. The [bar-footprint rigidity theorem](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/bar-footprint-rigidity.md)
+footprints. The [bar-footprint rigidity theorem](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/bar-footprint-rigidity.md)
 classifies **all** such tilings without a periodicity hypothesis.
 The fixed central ball must eventually agree with its limit, a
 contradiction. Two adjacent good sites have the same phase on the
@@ -138,8 +138,8 @@ $\mu(x)=|\{u\in D:x-u\in K\}|$ on the whole lattice. Put
  J_Q=\sum_{x\in Q}(\mu(x)-2)_+ .
 \]
 The following transfer rules are the bounded transfers of the
-[component proof, §§2–5](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/exact-density-independent-rederivation.md)
-with the [finite-boundary checks, §1](https://github.com/huyueyang095-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/experiments/002-exact-distance-domination/boundary/boundary_lower.md).
+[component proof, §§2–5](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/proofs/002-exact-distance-domination/exact-density-independent-rederivation.md)
+with the [finite-boundary checks, §1](https://github.com/dormier-lab/-AI-Mathematical-Research/blob/eed788c9df322b4082abc538c33d4be4911768db/experiments/002-exact-distance-domination/boundary/boundary_lower.md).
 We spell out the bookkeeping needed here. Let $T(u,v)$ be the total
 sent from selected $u$ to selected $v$, zero otherwise.
 
