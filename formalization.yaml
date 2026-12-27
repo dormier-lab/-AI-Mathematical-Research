@@ -1,0 +1,89 @@
+version: "v0.4"
+project:
+  name: "Sub-quorum coloring and dissociation numbers of rectangular grids"
+  description: >-
+    For every pair of positive integers m and n, the maximum number of colors
+    in a sub-quorum coloring of the grid P_m □ P_n equals the maximum number
+    of vertices in an induced subgraph of maximum degree at most one.
+    Both equal max(A(m,n), A(n,m)), where A(h,w) =
+    ceil(h/2) ceil(2w/3) + floor(h/2) floor(w/3).
+    The statement includes the rectangular case of Conjecture 7.2 of
+    Ma, Sahbi and Zhang, and also paths and the single vertex.
+  authors: ["Yueyang Hu"]
+  responsible_maintainers: ["Yueyang Hu"]
+  license: CC-BY-4.0
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05C15"]
+sources:
+  - title: "Sub-quorum colorings of graphs"
+    id: "https://arxiv.org/abs/2609.25128v1"
+    authors: ["Rafik Sahbi"]
+    type: paper
+    location: "Grid conjecture following Figure 3, p. 8"
+    relationship: other
+    note: "Original question underlying the Lean4Human target. This source supplies the conjecture, not a proof of the general upper bound."
+  - title: "Sub-quorum colorings of graphs"
+    id: "https://arxiv.org/abs/2609.25128v4"
+    authors: ["Haobo Ma", "Rafik Sahbi", "Wenlin Zhang"]
+    type: paper
+    location: "Definitions 2.1–2.2 and Section 7, especially Conjecture 7.2"
+    relationship: background
+    note: "Terminology, periodic lower construction and prior strip results. Conjecture 7.2 assumes m,n at least two."
+  - title: "Project 001 — Conjecture 7.2, complete AI-reviewed candidate"
+    id: "https://github.com/dormier-lab/-AI-Mathematical-Research/blob/1a57815424d5f075b20afe6a77622f7e1f04d658/proofs/001-subquorum-grids/full-candidate.md"
+    type: other
+    relationship: adapts
+    note: "The project's analytic candidate and its linked parity arguments. The Lean proof refines parts of that argument and also covers paths. See README.md."
+  - title: "Sub-quorum colorings — grid absorption and row-profile arguments"
+    id: "https://github.com/the-omega-institute/subquorum-colorings/tree/48728b42d39ab3de5de251c61da5a404ec418a69/docs"
+    type: other
+    relationship: background
+    note: "The Omega Institute. GRID_ABSORPTION_PROOF.md and GRID_PROFILE_PROOF.md informed tiling, attachment and incidence arguments."
+related_formalizations:
+  - id: "https://github.com/lean4human/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/blob/a3a50c998c2228e5d111b0f025d580d6375966de/lean/targets/proposition/Target.lean"
+    relationship: builds-on
+    note: "F467 supplied the statement. Its proposition body is preserved here, with new imports and module visibility."
+  - id: "https://github.com/dormier-lab/L4H-20261211-184607-F467-SahbiRectangularGridSubQuorumConjecture/tree/aaaa8ea767a3bad6ff116cd846fbadc4cd2dd0e8/lean/proofs/proposition"
+    relationship: adapts
+    note: "Same project, same proof. This port reorganizes imports and duplicates the statement for independent comparison. No independent rediscovery is claimed."
+status:
+  scope: "All positive side lengths. The Lean statement is the claim under review."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: wishpool_solution
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+automation:
+  methods:
+    - method: agent
+      models: ["gpt-6.3-astra"]
+      framework: "ChatGPT collaboration"
+      tool_setup: "The coordinator recorded six formalization workers dispatched with this model. Earlier Astra work included mathematical arguments and computations. Individual early deployments are incompletely documented."
+    - method: agent
+      models: ["Claude Opus 5.5"]
+      tool_setup: "Operator-attested independent review of the analytic candidate and computational checks. No independent runtime verification of that version."
+    - method: agent
+      framework: "ChatGPT Dot"
+      tool_setup: "Coordination, delegation, evidence collection, archiving and fork precheck. Underlying model unavailable."
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: "Adaptation to explicit Lean modules, verification setup and preparation of the Palomar package. No specific deployment identifier is inferred."
+  notes: >-
+    Yueyang Hu initiated and led the project, coordinated independent review,
+    set acceptance criteria and is responsible for maintenance. The mathematical
+    arguments and Lean development relied substantially on agents. The byline
+    does not claim that Hu wrote the proof manually or personally checked each step.
+    Historical child session IDs and individual public work events remain unverified.
+fidelity:
+  divergences: "The v4 conjecture has m,n ≥ 2. This statement also covers side length 1. No zero side length is included."
+review:
+  status: agent-reviewed
+  notes: >-
+    The analytic candidate received separate AI review. The previous formalization
+    passed a fork precheck. Neither establishes human peer review or a trusted
+    upstream proof receipt. The adapted version requires its own verification.
