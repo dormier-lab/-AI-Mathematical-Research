@@ -1,6 +1,6 @@
 # 001: Sub-quorum coloring of rectangular grids
 
-**Current status: see [STATE](STATE.md) and [HANDOFF](HANDOFF.md).** The frozen Lean theorem is FORMALIZED and passed the official fork precheck. Upstream submission remains blocked; no resolution announcement or priority claim. The analytic draft is separately AI-REVIEWED.
+**Current status: see [STATE](STATE.md) and [HANDOFF](HANDOFF.md).** The frozen Lean theorem is FORMALIZED and passed the official fork precheck. The standalone port is registered as PALOMAR-2027-01-01-000202 v1 ([Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000202&version=1)), with independent mechanical verification. Lean4Human submission remains blocked; no human peer review, resolution announcement or priority claim. The analytic draft is separately AI-REVIEWED.
 
 ## Statement
 
