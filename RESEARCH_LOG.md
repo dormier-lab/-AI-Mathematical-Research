@@ -232,3 +232,7 @@
 ## 2026-12-19
 
 - **003 A, round 7.** [Persistence rate for arbitrary iid innovations and a counterexample to the zero-start infimum](research/003-probability/rate.md) **AI-REVIEWED** for $0<t\le1$. [Endpoint partition and reversal](verification/003-probability/Endpoints.lean) **FORMALIZED** for $t>0$. [Local replay](verification/003-probability/endpoints-replay.txt) covers fourteen modules and 69 named axiom reports. [Seven-round review](problems/003-probability/REVIEW.md) records source comparisons, unresolved questions and evidence limits. Priority and human review remain open.
+
+## 2027-01-01
+
+- **001 registration milestone.** The owner authorized registration of the separately verified Palomar port. [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000202&version=1) (PALOMAR-2027-01-01-000202 v1); [official verification run 52109812357](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/52109812357) (Success); [archived source at `8248edf7f83820d88333c0f1a04f1bfb94450627`](https://github.com/PalomarArchive/dormier-lab---AI-Mathematical-Research--aaec238f2261/tree/8248edf7f83820d88333c0f1a04f1bfb94450627). The original and archived port files match and the exact F467 proposition is retained. The proof is **FORMALIZED**, Palomar **REGISTERED**, and Lean4Human **BLOCKED** pending both disclosure questions in Issue #2. The frozen Lean4Human head remains unchanged. This is not a human review, priority decision, or upstream acceptance.
